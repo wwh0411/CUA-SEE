@@ -1,0 +1,56 @@
+{
+  "id": "synthetic-writer-001-e1",
+  "snapshot": "libreoffice_writer",
+  "source": "benchmark_evolution",
+  "instruction": "Create the Quarterly Review report with the supplied body paragraph and add a footnote after the phrase net retention containing Source: internal Q4 dashboard.",
+  "selected_candidate": {"candidate_type": "coverage"},
+  "benchmark_gate": {
+    "schema_version": "benchmark_growth_gate.v2",
+    "policy_version": "benchmark-objectives-v3",
+    "growth_mode": "coverage",
+    "difficulty_growth": false,
+    "difficulty_non_regression": true,
+    "coverage_growth": true
+  },
+  "measurable_obligations": [
+    {
+      "id": "heading",
+      "lineage_key": "writer.report_heading",
+      "operation": "set_paragraph_text",
+      "target_type": "document_paragraph",
+      "verifier_key": "heading_text",
+      "strength": {"target_count": 1, "distinct_value_count": 1}
+    },
+    {
+      "id": "body",
+      "lineage_key": "writer.report_body",
+      "operation": "set_paragraph_text",
+      "target_type": "document_paragraph",
+      "verifier_key": "body_text",
+      "strength": {"target_count": 1, "distinct_value_count": 1}
+    },
+    {
+      "id": "footnote",
+      "lineage_key": "writer.report_footnote",
+      "operation": "insert_footnote",
+      "target_type": "document_footnote",
+      "verifier_key": "footnote_text",
+      "strength": {"target_count": 1, "distinct_value_count": 1, "invariant_count": 1}
+    }
+  ],
+  "taxonomy_coverage": {
+    "coverage_delta": [
+      {"category": "References/Footnotes", "operation": "Insert a footnote at the current cursor position"}
+    ]
+  },
+  "capability_coverage": {"coverage_delta": []},
+  "evaluator": {
+    "status": "proposal_pending_verifier",
+    "requirements": [
+      {"verifier_key": "heading_text", "requirement": "Check the report heading"},
+      {"verifier_key": "body_text", "requirement": "Check the supplied body paragraph"},
+      {"verifier_key": "footnote_text", "requirement": "Check footnote anchor and exact text"}
+    ]
+  }
+}
+

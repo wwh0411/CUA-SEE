@@ -1,0 +1,24 @@
+{
+  "id": "synthetic-writer-001",
+  "snapshot": "libreoffice_writer",
+  "instruction": "Create a short report with the heading Quarterly Review and the supplied body paragraph.",
+  "measurable_obligations": [
+    {
+      "id": "heading",
+      "lineage_key": "writer.report_heading",
+      "operation": "set_paragraph_text",
+      "target_type": "document_paragraph",
+      "verifier_key": "heading_text",
+      "strength": {"target_count": 1, "distinct_value_count": 1}
+    },
+    {
+      "id": "body",
+      "lineage_key": "writer.report_body",
+      "operation": "set_paragraph_text",
+      "target_type": "document_paragraph",
+      "verifier_key": "body_text",
+      "strength": {"target_count": 1, "distinct_value_count": 1}
+    }
+  ]
+}
+

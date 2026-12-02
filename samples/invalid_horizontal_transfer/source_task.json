@@ -1,0 +1,16 @@
+{
+  "id": "synthetic-export-001",
+  "snapshot": "libreoffice_writer",
+  "instruction": "Export the open document as report.pdf.",
+  "measurable_obligations": [
+    {
+      "id": "pdf-export",
+      "lineage_key": "writer.pdf_export",
+      "operation": "export_pdf",
+      "target_type": "filesystem_artifact",
+      "verifier_key": "pdf_exists",
+      "strength": {"target_count": 1, "distinct_value_count": 1, "invariant_count": 1}
+    }
+  ]
+}
+

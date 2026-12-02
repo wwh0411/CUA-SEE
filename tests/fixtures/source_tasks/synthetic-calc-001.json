@@ -1,0 +1,24 @@
+{
+  "id": "synthetic-calc-001",
+  "snapshot": "libreoffice_calc",
+  "instruction": "Enter January and February revenue and calculate their total in B4.",
+  "measurable_obligations": [
+    {
+      "id": "monthly-values",
+      "lineage_key": "calc.monthly_revenue_values",
+      "operation": "set_cell_value",
+      "target_type": "spreadsheet_cell",
+      "verifier_key": "monthly_values",
+      "strength": {"target_count": 2, "distinct_value_count": 2, "precision_digits": 0}
+    },
+    {
+      "id": "total-formula",
+      "lineage_key": "calc.total_formula",
+      "operation": "set_formula",
+      "target_type": "spreadsheet_cell",
+      "verifier_key": "total_formula",
+      "strength": {"target_count": 1, "dependency_depth": 1, "precision_digits": 0}
+    }
+  ]
+}
+

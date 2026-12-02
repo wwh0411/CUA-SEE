@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnostic Task Evolver"
+  short_description: "Evolve one diagnostic benchmark task."
+  default_prompt: "Evolve this task from its diagnostic dispatch row."

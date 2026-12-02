@@ -1,0 +1,52 @@
+{
+  "id": "synthetic-calc-001-e1",
+  "snapshot": "libreoffice_calc",
+  "source": "benchmark_evolution",
+  "instruction": "Enter January through April revenue to two decimal places, calculate the exact total in B6, and calculate the four-month average in B7.",
+  "selected_candidate": {"candidate_type": "difficulty"},
+  "benchmark_gate": {
+    "schema_version": "benchmark_growth_gate.v2",
+    "policy_version": "benchmark-objectives-v3",
+    "growth_mode": "difficulty",
+    "difficulty_growth": true,
+    "difficulty_non_regression": true,
+    "coverage_growth": false
+  },
+  "measurable_obligations": [
+    {
+      "id": "monthly-values",
+      "lineage_key": "calc.monthly_revenue_values",
+      "operation": "set_cell_value",
+      "target_type": "spreadsheet_cell",
+      "verifier_key": "monthly_values",
+      "strength": {"target_count": 4, "distinct_value_count": 4, "precision_digits": 2}
+    },
+    {
+      "id": "total-formula",
+      "lineage_key": "calc.total_formula",
+      "operation": "set_formula",
+      "target_type": "spreadsheet_cell",
+      "verifier_key": "total_formula",
+      "strength": {"target_count": 1, "dependency_depth": 1, "precision_digits": 2}
+    },
+    {
+      "id": "average-formula",
+      "lineage_key": "calc.average_formula",
+      "operation": "set_formula",
+      "target_type": "spreadsheet_cell",
+      "verifier_key": "average_formula",
+      "strength": {"target_count": 1, "dependency_depth": 1, "precision_digits": 2}
+    }
+  ],
+  "taxonomy_coverage": {"coverage_delta": []},
+  "capability_coverage": {"coverage_delta": []},
+  "evaluator": {
+    "status": "proposal_pending_verifier",
+    "requirements": [
+      {"verifier_key": "monthly_values", "requirement": "Check B2:B5 exact values and two-decimal formatting"},
+      {"verifier_key": "total_formula", "requirement": "Check B6 formula and result"},
+      {"verifier_key": "average_formula", "requirement": "Check B7 formula and result"}
+    ]
+  }
+}
+

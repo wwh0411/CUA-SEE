@@ -1,0 +1,6 @@
+{
+  "traj": [
+    {"task_goal": "Enter January and February revenue and calculate their total in B4.", "action": {"action_type": "type"}},
+    {"action": {"action_type": "finished"}}
+  ]
+}

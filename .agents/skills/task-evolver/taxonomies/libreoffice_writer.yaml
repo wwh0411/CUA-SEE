@@ -1,0 +1,936 @@
+# Feature Taxonomy: LibreOffice Writer
+# Scope: Full software (all menus, toolbars, panels, dialogs, features)
+# Generated: 2026-06-26
+# Sources:
+#   - https://help.libreoffice.org/latest/en-US/text/swriter/main0503.html
+#   - https://books.libreoffice.org/en/WG252/WG2501-IntroducingWriter.html
+#   - https://books.libreoffice.org/en/WG252/WG2504-FormattingText.html
+#   - https://books.libreoffice.org/en/WG252/WG2505-FormattingPagesBasics.html
+#   - https://books.libreoffice.org/en/WG252/WG2514-MailMerge.html
+#   - https://books.libreoffice.org/en/WG72/WG7215-TOCsIndexesBiblios.html
+#   - https://help.libreoffice.org/latest/en-US/text/swriter/main0100.html
+#   - https://help.libreoffice.org/latest/en-US/text/swriter/main0200.html
+#   - https://help.libreoffice.org/latest/en-US/text/swriter/track_changes_toolbar.html
+#   - https://help.libreoffice.org/latest/en-US/text/swriter/guide/main.html
+#   - https://books.libreoffice.org/en/GS248/GS24802-GettingStartedWithWriter.html
+
+File_Operations:
+  description: "Creating, opening, saving, exporting, printing, and managing documents and templates"
+  subcategories:
+    New_And_Open:
+      description: "Creating new documents and opening existing ones"
+      operations:
+        - "Create a new empty Writer document via File > New > Text Document"
+        - "Create a new document from a template via File > Templates > Open Template"
+        - "Open an existing document via File > Open"
+        - "Open a recently used file from File > Recent Documents"
+        - "Open a remote file via File > Open Remote File (FTP, WebDAV, SSH, Google Drive, OneDrive)"
+        - "Reload the current document from disk via File > Reload"
+        - "Close the current document via File > Close"
+    Save_And_Copy:
+      description: "Saving documents in various formats and locations"
+      operations:
+        - "Save the current document via File > Save (Ctrl+S)"
+        - "Save with a new name or format via File > Save As"
+        - "Save a copy without changing the active file via File > Save a Copy"
+        - "Save all open documents via File > Save All"
+        - "Save document to a remote server via File > Save Remote"
+        - "Enable automatic saving at a timed interval via Tools > Options > Load/Save"
+        - "Configure backup copy creation in Tools > Options > Load/Save > General"
+    Templates:
+      description: "Working with document templates"
+      operations:
+        - "Save the current document as a template via File > Templates > Save as Template"
+        - "Open the Templates dialog via File > Templates > Manage Templates"
+        - "Edit an existing template via File > Templates > Edit Template"
+        - "Set a document as the default template via File > Templates > Set as Default Template"
+        - "Organize templates into categories via the Manage Templates dialog"
+        - "Open a document using a template wizard (e.g., letter, fax, agenda)"
+    Document_Properties:
+      description: "Managing document metadata and version history"
+      operations:
+        - "View and edit document metadata via File > Properties (title, author, subject, keywords)"
+        - "View document statistics (word count, character count) via File > Properties > Statistics"
+        - "Save a new version of the document via File > Versions"
+        - "Compare two versions using the Versions dialog"
+        - "Add a version comment when saving a version"
+    Print_And_Preview:
+      description: "Previewing and printing documents"
+      operations:
+        - "Preview the document before printing via File > Print Preview"
+        - "Print the document via File > Print (Ctrl+P)"
+        - "Set the number of copies and page range in the Print dialog"
+        - "Print to a specific printer using the printer dropdown in Print dialog"
+        - "Print a brochure (2-up booklet layout) via Print dialog > Page Layout"
+        - "Select paper tray or paper size in Print dialog > Paper"
+        - "Print in reverse page order via Print dialog options"
+        - "Send the document as an email attachment via File > Send"
+
+Text_Editing:
+  description: "Core text input, selection, clipboard operations, search/replace, and auto-entry features"
+  subcategories:
+    Typing_And_Insertion:
+      description: "Entering and inserting content into the document"
+      operations:
+        - "Type text at the cursor position"
+        - "Insert a special character via Insert > Special Character"
+        - "Insert a non-breaking space with Ctrl+Shift+Space"
+        - "Insert a non-breaking hyphen with Ctrl+Shift+Minus"
+        - "Insert an en dash or em dash via AutoCorrect or special character dialog"
+        - "Toggle insert/overwrite mode with the Insert key"
+        - "Insert a manual line break with Shift+Enter"
+        - "Insert a column break with Ctrl+Shift+Enter"
+        - "Use direct cursor to click anywhere on a page and start typing"
+    Selection:
+      description: "Selecting text with keyboard and mouse"
+      operations:
+        - "Select a word by double-clicking it"
+        - "Select a paragraph by triple-clicking it"
+        - "Select all text in the document with Ctrl+A"
+        - "Extend a selection using Shift+arrow keys or Shift+Click"
+        - "Select non-consecutive text regions while holding Ctrl"
+        - "Select a vertical block of text using Alt+Click and drag"
+        - "Activate extending selection mode with F8"
+    Clipboard:
+      description: "Cut, copy, paste, and clipboard management"
+      operations:
+        - "Cut selected text to clipboard with Ctrl+X"
+        - "Copy selected text to clipboard with Ctrl+C"
+        - "Paste clipboard content at cursor with Ctrl+V"
+        - "Paste without formatting using Ctrl+Shift+V > Unformatted Text"
+        - "Paste Special to choose paste format via Edit > Paste Special"
+        - "Move text by drag-and-drop"
+    Undo_Redo:
+      description: "Reversing and reapplying edits"
+      operations:
+        - "Undo the last action with Ctrl+Z"
+        - "Redo an undone action with Ctrl+Y"
+        - "Open the undo history dropdown on the Standard toolbar to undo multiple steps"
+    Find_And_Replace:
+      description: "Searching and replacing text and formatting"
+      operations:
+        - "Open Find toolbar with Ctrl+F to search for text"
+        - "Open Find & Replace dialog with Ctrl+H"
+        - "Search with wildcards using Other Options > Regular Expressions in Find & Replace"
+        - "Find text with specific formatting by enabling Format option in Find & Replace"
+        - "Replace all occurrences at once with Replace All"
+        - "Find the next or previous occurrence with Find Next / Find Previous"
+        - "Match case or whole words only in the Find & Replace dialog"
+        - "Search for and replace paragraph styles via the Style dropdown in Find & Replace"
+    AutoCorrect_And_AutoText:
+      description: "Automatic text correction and reusable text snippets"
+      operations:
+        - "Enable or disable AutoCorrect while typing via Tools > AutoCorrect > While Typing"
+        - "Open AutoCorrect Options dialog via Tools > AutoCorrect > AutoCorrect Options"
+        - "Add a custom AutoCorrect replacement entry"
+        - "Undo a single AutoCorrect substitution with Ctrl+Z immediately after it occurs"
+        - "Create an AutoText entry via Tools > AutoText > New"
+        - "Insert an AutoText entry by typing its shortcut and pressing F3"
+        - "Organize AutoText entries via Tools > AutoText"
+        - "Enable Word Completion via Tools > AutoCorrect > Word Completion tab"
+        - "Accept a Word Completion suggestion with Enter or Tab"
+
+Character_Formatting:
+  description: "Formatting individual characters and text runs — font, size, style, color, spacing, and effects"
+  subcategories:
+    Font_And_Size:
+      description: "Changing typeface and size of text"
+      operations:
+        - "Change the font face using the Font Name box in the Formatting toolbar"
+        - "Change the font size using the Font Size box in the Formatting toolbar"
+        - "Increase font size one step with the Increase Font Size button"
+        - "Decrease font size one step with the Decrease Font Size button"
+        - "Open the Character dialog via Format > Character to set font properties"
+        - "Preview font changes in the Character dialog before applying"
+    Text_Styles_And_Effects:
+      description: "Applying bold, italic, underline, and other text effects"
+      operations:
+        - "Apply bold formatting with Ctrl+B"
+        - "Apply italic formatting with Ctrl+I"
+        - "Apply underline with Ctrl+U"
+        - "Apply double underline via Format > Character > Font Effects tab"
+        - "Apply strikethrough via Format > Character > Font Effects tab"
+        - "Apply overline via Format > Character > Font Effects tab"
+        - "Apply outline (contour) effect via Format > Character > Font Effects tab"
+        - "Apply shadow effect via Format > Character > Font Effects tab"
+        - "Set superscript with Ctrl+Shift+P"
+        - "Set subscript with Ctrl+Shift+B"
+    Color_And_Highlighting:
+      description: "Changing text color and background highlight"
+      operations:
+        - "Change font color using the Font Color button dropdown in the Formatting toolbar"
+        - "Apply a character background color via Format > Character > Highlighting tab"
+        - "Apply character highlighting using the Highlighting Color button in the toolbar"
+        - "Remove character background color by selecting None in the color palette"
+    Case_Changes:
+      description: "Changing the case of selected text"
+      operations:
+        - "Convert selected text to UPPERCASE via Format > Text > UPPERCASE"
+        - "Convert selected text to lowercase via Format > Text > lowercase"
+        - "Convert to Title Case via Format > Text > Capitalize Every Word"
+        - "Convert to Sentence case via Format > Text > Sentence case"
+        - "Toggle case via Format > Text > Toggle Case"
+    Character_Spacing_And_Position:
+      description: "Adjusting spacing between characters and their vertical position"
+      operations:
+        - "Adjust character spacing (expand/condense) via Format > Character > Position tab"
+        - "Enable or disable pair kerning via Format > Character > Position tab"
+        - "Set character scaling (width percentage) via Format > Character > Position tab"
+        - "Set character rotation angle via Format > Character > Position tab"
+    Clear_Formatting:
+      description: "Removing direct character formatting"
+      operations:
+        - "Clear direct character formatting with Ctrl+M"
+        - "Reset font to default via Format > Clear Direct Formatting"
+
+Paragraph_Formatting:
+  description: "Formatting whole paragraphs — alignment, indents, spacing, borders, tabs, and flow control"
+  subcategories:
+    Alignment:
+      description: "Controlling horizontal text alignment"
+      operations:
+        - "Align text to the left margin with Ctrl+L"
+        - "Center text horizontally with Ctrl+E"
+        - "Align text to the right margin with Ctrl+R"
+        - "Justify text to both margins with Ctrl+J"
+        - "Set last-line justification behavior via Format > Paragraph > Alignment tab"
+    Indentation:
+      description: "Setting paragraph indents"
+      operations:
+        - "Increase paragraph indent with Tab (at line start) or the Increase Indent button"
+        - "Decrease paragraph indent with the Decrease Indent button"
+        - "Set precise left and right indents via Format > Paragraph > Indents & Spacing tab"
+        - "Set a first-line indent in the Indents & Spacing tab"
+        - "Set a hanging indent (negative first-line indent) in the Indents & Spacing tab"
+        - "Drag indent markers on the horizontal ruler"
+    Line_And_Paragraph_Spacing:
+      description: "Controlling vertical spacing"
+      operations:
+        - "Set line spacing (single, 1.5, double, or custom) via Format > Paragraph > Indents & Spacing"
+        - "Set spacing above a paragraph in the Indents & Spacing tab"
+        - "Set spacing below a paragraph in the Indents & Spacing tab"
+        - "Use proportional line spacing (percentage of font size)"
+        - "Use fixed line height (exact value) in the Indents & Spacing tab"
+    Tab_Stops:
+      description: "Defining and managing tab stops"
+      operations:
+        - "Set a tab stop by clicking on the horizontal ruler"
+        - "Remove a tab stop by dragging it off the ruler"
+        - "Open the Tabs dialog via Format > Paragraph > Tabs tab"
+        - "Set tab stop type (left, right, center, decimal) in the Tabs dialog"
+        - "Set a tab fill character (dot leader) in the Tabs dialog"
+        - "Clear all tab stops for a paragraph via the Tabs dialog"
+    Paragraph_Borders_And_Background:
+      description: "Adding borders and background to paragraphs"
+      operations:
+        - "Add a border around a paragraph via Format > Paragraph > Borders tab"
+        - "Set border line style, width, and color in the Borders tab"
+        - "Set border shadow in the Borders tab"
+        - "Add a background color to a paragraph via Format > Paragraph > Area tab"
+        - "Add a background image to a paragraph via Format > Paragraph > Area tab"
+    Text_Flow_And_Breaks:
+      description: "Controlling how paragraphs break across pages and columns"
+      operations:
+        - "Keep paragraph with the next paragraph via Format > Paragraph > Text Flow tab"
+        - "Keep lines together (prevent widow/orphan lines) via Text Flow tab"
+        - "Insert a page break before a paragraph via Text Flow tab"
+        - "Set the number of orphan/widow lines in Text Flow tab"
+        - "Allow hyphenation for a paragraph in the Text Flow tab"
+
+Page_Layout:
+  description: "Controlling the overall layout of pages — size, margins, orientation, columns, headers, footers, and numbering"
+  subcategories:
+    Page_Style_And_Size:
+      description: "Setting up page style, paper size, and orientation"
+      operations:
+        - "Open the Page Style dialog via Format > Page Style"
+        - "Set paper size (A4, Letter, etc.) in the Page tab of the Page Style dialog"
+        - "Set page orientation to Portrait or Landscape in the Page Style dialog"
+        - "Apply a different page style to a section by inserting a page break with style change"
+        - "Set a custom paper size in the Page Style dialog"
+    Margins:
+      description: "Setting page margins"
+      operations:
+        - "Set top, bottom, left, and right margins in the Page Style dialog > Page tab"
+        - "Drag margin markers on the ruler to adjust margins visually"
+        - "Set gutter margin for binding in the Page Style dialog"
+        - "Set mirrored margins (inner/outer) for book-style printing"
+    Columns:
+      description: "Creating multi-column page or section layouts"
+      operations:
+        - "Set the number of columns for a page style in the Columns tab of Page Style dialog"
+        - "Set column width and spacing in the Columns tab"
+        - "Add a vertical separator line between columns"
+        - "Insert a manual column break with Insert > More Breaks > Insert Column Break"
+        - "Apply columns to a selected text section only via Format > Columns"
+    Headers_And_Footers:
+      description: "Adding and configuring headers and footers"
+      operations:
+        - "Enable a header via Insert > Header and Footer > Header > (Style Name)"
+        - "Enable a footer via Insert > Header and Footer > Footer > (Style Name)"
+        - "Toggle different content on the first page via the page style settings"
+        - "Toggle different content on left/right pages in the page style settings"
+        - "Insert a page number field into a header or footer"
+        - "Insert a chapter name or number field into a header or footer"
+        - "Edit header/footer content by clicking in the header/footer area"
+        - "Format the header/footer area (margins, borders) via Insert > Header and Footer > Header/Footer > Edit"
+    Page_Numbering_And_Line_Numbering:
+      description: "Controlling page number formats and line numbers"
+      operations:
+        - "Restart page numbering at a specific value by inserting a page break with page number"
+        - "Choose page number format (1, i, a, etc.) in the Page Style dialog or page break dialog"
+        - "Enable line numbering via Format > Line Numbering"
+        - "Set line numbering interval and position in the Line Numbering dialog"
+    Page_Background_And_Watermark:
+      description: "Setting page backgrounds and watermarks"
+      operations:
+        - "Set a page background color in the Page Style dialog > Area tab"
+        - "Set a page background image via the Page Style dialog > Area tab"
+        - "Insert a watermark image via Format > Watermark"
+        - "Configure watermark transparency and angle in the Watermark dialog"
+    Title_Page_And_Breaks:
+      description: "Inserting special pages and breaks"
+      operations:
+        - "Insert a title page via Insert > Title Page"
+        - "Insert a manual page break with Ctrl+Enter"
+        - "Insert a page break with a style change via Insert > More Breaks > Insert Page Break"
+        - "Insert a manual column break via Insert > More Breaks > Insert Column Break"
+
+Styles_System:
+  description: "Creating, applying, and managing all style types — paragraph, character, page, frame, and list styles"
+  subcategories:
+    Applying_Styles:
+      description: "Applying existing styles to content"
+      operations:
+        - "Apply a paragraph style using the Paragraph Styles dropdown in the Formatting toolbar"
+        - "Apply a paragraph style from the Styles deck in the Sidebar"
+        - "Apply a character style via Format > Character > Style or Styles deck"
+        - "Apply a page style by inserting a page break and selecting the style"
+        - "Apply a frame style when a frame is selected via the Frame toolbar"
+        - "Apply a list style via the Styles deck > List Styles"
+        - "Use the Style Inspector (Sidebar) to see which styles are applied at the cursor"
+    Creating_And_Editing_Styles:
+      description: "Creating new styles and modifying existing ones"
+      operations:
+        - "Create a new paragraph style by right-clicking in the Styles deck and choosing New"
+        - "Edit an existing style by right-clicking it in the Styles deck and choosing Edit Style"
+        - "Update a style to match current formatting via Styles > Update Style"
+        - "Set a style to inherit from a parent style in the Organizer tab of the style dialog"
+        - "Define a 'next style' for automatic style progression (e.g., Heading 1 → Text Body)"
+        - "Set shortcut keys for a style via Tools > Customize > Keyboard"
+    Style_Management:
+      description: "Organizing, loading, and deleting styles"
+      operations:
+        - "Delete a custom style via right-click > Delete in the Styles deck"
+        - "Load styles from another document via Styles > Load Styles from Template"
+        - "Manage all styles in the Style dialog (Styles > Manage Styles)"
+        - "Reset a paragraph to its style's default by clearing direct formatting with Ctrl+M"
+        - "Show or filter styles by category in the Styles deck dropdown"
+    Heading_Styles:
+      description: "Using and customizing heading styles for document structure"
+      operations:
+        - "Apply Heading 1 through Heading 10 styles to structure the document"
+        - "Promote or demote a heading level in Outline view with Tab/Shift+Tab"
+        - "Configure heading numbering via Tools > Chapter Numbering"
+        - "Modify the Heading style font, size, and spacing via Edit Style"
+
+Tables:
+  description: "Inserting, editing, formatting, and calculating data in tables"
+  subcategories:
+    Inserting_Tables:
+      description: "Creating new tables in the document"
+      operations:
+        - "Insert a table via Table > Insert Table and set rows and columns"
+        - "Insert a table using the Insert Table grid on the Standard toolbar"
+        - "Convert selected text to a table via Table > Convert > Text to Table"
+        - "Insert a table with a header row (repeat as table header on each page)"
+    Table_Structure:
+      description: "Modifying table rows, columns, and cells"
+      operations:
+        - "Insert a row above or below the current row via Table > Insert > Rows Above/Below"
+        - "Insert a column to the left or right via Table > Insert > Columns Before/After"
+        - "Delete the current row via Table > Delete > Rows"
+        - "Delete the current column via Table > Delete > Columns"
+        - "Delete the entire table via Table > Delete > Table"
+        - "Merge selected cells via Table > Merge Cells"
+        - "Split a cell into multiple rows or columns via Table > Split Cells"
+        - "Split a table into two tables via Table > Split Table"
+        - "Set row height precisely via Table > Size > Row Height"
+        - "Set column width precisely via Table > Size > Column Width"
+        - "Distribute rows evenly via Table > Size > Distribute Rows Equally"
+        - "Distribute columns evenly via Table > Size > Distribute Columns Equally"
+        - "Select the entire table with Table > Select > Table"
+    Table_Formatting:
+      description: "Applying borders, backgrounds, and alignment to tables"
+      operations:
+        - "Open the Table Properties dialog via Table > Properties"
+        - "Set table alignment (left, right, center, full width) in Table Properties > Table tab"
+        - "Set cell borders via the Borders tab in Table Properties"
+        - "Apply a border preset to selected cells using the Borders toolbar"
+        - "Set cell background color in Table Properties > Background tab"
+        - "Set text alignment within cells (vertical and horizontal)"
+        - "Apply an AutoFormat (predefined table style) via Table > AutoFormat Styles"
+        - "Set table caption via Insert > Caption"
+    Table_Calculations:
+      description: "Using formulas and sorting in tables"
+      operations:
+        - "Insert a formula in a table cell via Table > Formula"
+        - "Sum a column or row using the Sum function in a table formula"
+        - "Reference a cell by address (e.g., <A1>) in a table formula"
+        - "Sort table data via Table > Sort"
+        - "Set sort keys and sort order (ascending/descending) in the Sort dialog"
+        - "Protect cells from editing via Table > Properties > Text Flow > Protect"
+        - "Convert a table to text via Table > Convert > Table to Text"
+
+Lists_And_Outlines:
+  description: "Creating and managing bulleted lists, numbered lists, multilevel lists, and outline structure"
+  subcategories:
+    Bullets_And_Numbering:
+      description: "Creating simple bulleted and numbered lists"
+      operations:
+        - "Toggle a bulleted list with the Unordered List button in the Formatting toolbar"
+        - "Toggle a numbered list with the Ordered List button in the Formatting toolbar"
+        - "Open List Bullet or List Number paragraph styles from the Styles deck"
+        - "Change the bullet character via Format > Bullets and Numbering > Bullets tab"
+        - "Change the number format (1, a, i, etc.) via Format > Bullets and Numbering > Numbering Style tab"
+        - "Set start number for a numbered list via Format > Bullets and Numbering > Options tab"
+        - "Remove list formatting from a paragraph with the list toggle button"
+    Multilevel_Lists:
+      description: "Working with nested and multilevel list structures"
+      operations:
+        - "Promote a list item to a higher level with Shift+Tab in the list"
+        - "Demote a list item to a lower level with Tab in the list"
+        - "Configure all levels of a multilevel list via Format > Bullets and Numbering > Position tab"
+        - "Apply a multilevel list style from the List Styles in the Styles deck"
+        - "Continue numbering from a previous list via right-click > List > Continue Previous Numbering"
+        - "Restart numbering for a list item via right-click > List > Restart Numbering"
+        - "Move a list item up or down without changing level via the Bullets and Numbering toolbar"
+    Outline_View:
+      description: "Working in document outline mode"
+      operations:
+        - "Switch to Outline view via View > Outline"
+        - "Promote or demote headings in Outline view using Tab/Shift+Tab"
+        - "Move a heading and its content up or down in Outline view"
+        - "Show or hide body text under headings in Outline view"
+        - "Show only headings up to a specified level in Outline view"
+        - "Fold or unfold content under a heading in Normal view with the triangle marker"
+
+Images_And_Frames:
+  description: "Inserting, anchoring, positioning, formatting, and captioning images and text frames"
+  subcategories:
+    Inserting_Images:
+      description: "Adding images from various sources"
+      operations:
+        - "Insert an image from a file via Insert > Image"
+        - "Insert an image from the Gallery via the Gallery Sidebar deck"
+        - "Insert a screenshot or scanned image via Insert > Media > Scan"
+        - "Paste an image from the clipboard"
+        - "Drag and drop an image file from the file manager into the document"
+        - "Embed vs. link an image file using the Link checkbox in the Insert Image dialog"
+    Image_Formatting:
+      description: "Adjusting appearance and properties of images"
+      operations:
+        - "Resize an image by dragging its handles"
+        - "Set an exact image size via Format > Image > Position and Size"
+        - "Crop an image via Format > Image > Crop Image"
+        - "Adjust image brightness and contrast via the Image toolbar"
+        - "Set image color mode (greyscale, watermark, etc.) via the Image toolbar"
+        - "Apply a border to an image via Format > Image > Borders tab"
+        - "Flip or rotate an image via Format > Image > Image tab or the rotation handle"
+        - "Open the Image toolbar when an image is selected for quick formatting"
+    Anchor_And_Wrap:
+      description: "Controlling how images are anchored and text wraps around them"
+      operations:
+        - "Set image anchor type (To Character, To Paragraph, To Page, As Character) via Format > Image > Type tab"
+        - "Set text wrapping (None, Wrap, Through, Contour) via Format > Image > Wrap tab"
+        - "Define spacing between image and surrounding text in the Wrap tab"
+        - "Edit the contour wrap outline via Format > Wrap > Edit Contour"
+        - "Position an image at exact coordinates via Format > Image > Position and Size"
+    Captions:
+      description: "Adding captions to images and other objects"
+      operations:
+        - "Insert a caption via Insert > Caption or right-click > Insert Caption"
+        - "Choose caption category (Figure, Table, Drawing) in the Caption dialog"
+        - "Set caption numbering format in the Caption dialog"
+        - "Enable automatic captioning for inserted objects via Tools > Options > LibreOffice Writer > AutoCaption"
+    Text_Frames:
+      description: "Working with text frames for complex layouts"
+      operations:
+        - "Insert a text frame via Insert > Frame > Frame"
+        - "Draw a text frame by selecting the Frame tool and dragging"
+        - "Link text frames so text flows from one frame to another"
+        - "Set frame size and position via Format > Frame and Object > Properties"
+        - "Set frame borders, background, and columns in the Frame Properties dialog"
+        - "Set frame anchor and wrap type in the Frame Properties dialog > Type tab"
+
+Drawing_Objects:
+  description: "Creating and editing vector shapes, lines, text boxes, callouts, and Fontwork"
+  subcategories:
+    Basic_Drawing:
+      description: "Inserting and editing shapes and lines"
+      operations:
+        - "Open the Drawing toolbar via View > Toolbars > Drawing"
+        - "Draw a rectangle or square with the Rectangle tool"
+        - "Draw an ellipse or circle with the Ellipse tool"
+        - "Draw a straight line with the Line tool"
+        - "Draw a freehand curve with the Freeform Line tool"
+        - "Insert a predefined basic shape from the Basic Shapes palette"
+        - "Insert a block arrow from the Block Arrows palette"
+        - "Insert a flowchart symbol from the Flowchart palette"
+        - "Insert a star or banner shape from the Stars and Banners palette"
+        - "Insert a callout shape from the Callouts palette"
+        - "Delete a drawing object by selecting it and pressing Delete"
+    Drawing_Object_Properties:
+      description: "Formatting shapes and lines"
+      operations:
+        - "Set fill color of a shape via Format > Object > Area tab"
+        - "Set line/border color and width of a shape via Format > Object > Borders tab"
+        - "Apply a gradient, hatching, or bitmap fill to a shape"
+        - "Set transparency of a shape"
+        - "Set line arrow style (start/end arrowheads) for a line"
+        - "Group multiple drawing objects via right-click > Group > Group"
+        - "Ungroup a grouped object via right-click > Group > Ungroup"
+        - "Arrange drawing objects (bring to front, send to back) via right-click > Arrange"
+        - "Align multiple selected drawing objects via right-click > Align Objects"
+    Text_Boxes:
+      description: "Working with text boxes"
+      operations:
+        - "Insert a text box using the Text Box tool on the Drawing toolbar"
+        - "Type text inside a text box"
+        - "Format text inside a text box with character and paragraph formatting"
+        - "Resize a text box by dragging its handles"
+    Fontwork:
+      description: "Creating decorative text effects with Fontwork"
+      operations:
+        - "Insert a Fontwork object via Insert > Fontwork Gallery"
+        - "Choose a Fontwork style from the Fontwork Gallery dialog"
+        - "Edit the Fontwork text by double-clicking the object"
+        - "Change the Fontwork shape via the Fontwork toolbar"
+        - "Adjust Fontwork character spacing and height on the Fontwork toolbar"
+
+Sections:
+  description: "Inserting and managing named sections for layout control, protection, and linking"
+  subcategories:
+    Inserting_Sections:
+      description: "Creating sections in the document"
+      operations:
+        - "Insert a section via Insert > Section"
+        - "Name a section in the Insert Section dialog"
+        - "Set the number of columns for a section in the Insert Section dialog > Columns tab"
+        - "Set a section background color or image in the Insert Section dialog > Area tab"
+        - "Insert a section linked to an external file via the Link checkbox in Insert Section dialog"
+    Managing_Sections:
+      description: "Editing, protecting, and deleting sections"
+      operations:
+        - "Open the Sections dialog via Format > Sections"
+        - "Protect a section from editing by enabling Write Protection in the Sections dialog"
+        - "Password-protect a section in the Sections dialog"
+        - "Hide a section conditionally using a variable in the Sections dialog > Hide field"
+        - "Remove a section (while keeping its content) via Format > Sections > Remove"
+        - "Update a linked section content via Format > Sections > Update"
+
+Fields_And_References:
+  description: "Inserting dynamic fields, cross-references, footnotes, endnotes, bookmarks, and hyperlinks"
+  subcategories:
+    Common_Fields:
+      description: "Inserting standard dynamic fields"
+      operations:
+        - "Insert a Page Number field via Insert > Header and Footer > Page Number"
+        - "Insert a Page Count field via Insert > Field > Page Count"
+        - "Insert a Date (fixed or auto-updating) field via Insert > Field > Date"
+        - "Insert a Time field via Insert > Field > Time"
+        - "Insert an Author field via Insert > Field > Author"
+        - "Insert a Document Title field via Insert > Field > Title"
+        - "Insert a Subject or Keywords field via Insert > Field > More Fields > DocInformation"
+        - "Edit a field by double-clicking it to open the Edit Fields dialog"
+        - "Update all fields in the document via Tools > Update > Update All"
+    Cross_References_And_Bookmarks:
+      description: "Linking to other parts of the document"
+      operations:
+        - "Insert a bookmark via Insert > Bookmark"
+        - "Navigate to a bookmark via the Navigator or Insert > Bookmark list"
+        - "Insert a cross-reference to a heading, figure, or bookmark via Insert > Cross-reference"
+        - "Choose cross-reference format (page number, text, chapter number) in the Cross-reference dialog"
+        - "Update cross-references when document changes via Tools > Update > Update All"
+        - "Insert a hyperlink to a URL, file, or location via Insert > Hyperlink (Ctrl+K)"
+        - "Edit or remove a hyperlink via right-click > Edit Hyperlink / Remove Hyperlink"
+    Footnotes_And_Endnotes:
+      description: "Adding footnotes and endnotes"
+      operations:
+        - "Insert a footnote via Insert > Footnote and Endnote > Footnote"
+        - "Insert an endnote via Insert > Footnote and Endnote > Endnote"
+        - "Choose automatic or custom footnote numbering in the Insert Footnote dialog"
+        - "Navigate between footnote mark and footnote text by clicking the reference mark"
+        - "Format footnote text area separator via Format > Page Style > Footnote tab"
+        - "Convert a footnote to an endnote or vice versa via right-click > Footnote/Endnote"
+        - "Delete a footnote by deleting its reference mark in the body text"
+    Conditional_And_Input_Fields:
+      description: "Advanced field types for dynamic and interactive content"
+      operations:
+        - "Insert a conditional text field that shows different content based on a condition"
+        - "Insert a hidden text field that is conditionally shown"
+        - "Insert an input field (user prompt) via Insert > Field > More Fields > Functions"
+        - "Insert a Set Variable field to define a variable"
+        - "Insert a Show Variable field to display a variable's value"
+        - "Insert a Number Range field for automatic figure/table numbering"
+
+TOC_And_Indexes:
+  description: "Generating and managing tables of contents, alphabetic indexes, figure/table lists, and bibliographies"
+  subcategories:
+    Table_Of_Contents:
+      description: "Creating and configuring a table of contents"
+      operations:
+        - "Insert a table of contents via Insert > Table of Contents and Index > Table of Contents, Index or Bibliography"
+        - "Select TOC type as 'Table of Contents' in the Type tab"
+        - "Set the number of heading levels to include in the TOC"
+        - "Include additional paragraph styles in the TOC via the Additional Styles option"
+        - "Mark a manual TOC entry via Insert > Table of Contents and Index > Index Entry"
+        - "Update the TOC via right-click > Update Index"
+        - "Edit TOC settings by right-clicking and choosing Edit Index"
+        - "Delete the TOC via right-click > Delete Index"
+        - "Set TOC columns layout in the Columns tab of the TOC dialog"
+        - "Set the scope to 'This chapter' to create a per-chapter TOC"
+        - "Customize per-level TOC entry structure in the Entries tab (tabs, page numbers, hyperlinks)"
+        - "Set TOC background and border via the Styles and Area tabs"
+    Alphabetic_Index:
+      description: "Creating and configuring alphabetic indexes"
+      operations:
+        - "Mark an index entry via Insert > Table of Contents and Index > Index Entry"
+        - "Mark all similar text occurrences using 'Apply to all similar texts' in the Index Entry dialog"
+        - "Set main entry and subentry (two-level key) in the Index Entry dialog"
+        - "Generate alphabetic index via Insert > Table of Contents and Index with type 'Alphabetical Index'"
+        - "Load index entries from a concordance file"
+        - "Configure separator between letter groups in the index"
+        - "Combine identical index entries in the index settings"
+        - "Update the index via right-click > Update Index"
+    Bibliography:
+      description: "Managing citations and bibliography"
+      operations:
+        - "Open the bibliography database via Tools > Bibliography Database"
+        - "Add a new bibliographic entry in the Bibliography Database dialog"
+        - "Edit or delete an existing bibliographic entry"
+        - "Insert a citation in the document via Insert > Table of Contents and Index > Bibliography Entry"
+        - "Insert a bibliography list via Insert > Table of Contents and Index with type 'Bibliography'"
+        - "Choose citation style (APA, MLA, Chicago) in the bibliography dialog"
+        - "Set bibliography sorting (by content or document position)"
+        - "Format bibliography entries using the Entries tab"
+        - "Update the bibliography via right-click > Update Index"
+    Other_Indexes_And_Captions:
+      description: "Figure lists, table lists, and user-defined indexes"
+      operations:
+        - "Insert a List of Figures via Insert > Table of Contents and Index with type 'Illustration Index'"
+        - "Insert a List of Tables via Insert > Table of Contents and Index with type 'Index of Tables'"
+        - "Insert a user-defined custom index"
+        - "Insert a figure caption via Insert > Caption"
+        - "Set auto-caption behavior for images, tables, and OLE objects"
+        - "Update all indexes via Tools > Update > Update All"
+
+Track_Changes_And_Comments:
+  description: "Recording edits, reviewing tracked changes, adding comments, and comparing documents"
+  subcategories:
+    Recording_Changes:
+      description: "Enabling and configuring change tracking"
+      operations:
+        - "Enable Track Changes recording via Edit > Track Changes > Record Changes (Ctrl+Shift+C)"
+        - "Show or hide tracked changes via Edit > Track Changes > Show Changes"
+        - "Protect the Track Changes setting with a password via Edit > Track Changes > Protect"
+        - "Configure Track Changes appearance via Tools > Options > LibreOffice Writer > Changes"
+        - "Set the author name used for tracked changes in Tools > Options > LibreOffice > User Data"
+    Reviewing_Changes:
+      description: "Navigating, accepting, and rejecting tracked changes"
+      operations:
+        - "Open the Manage Changes dialog via Edit > Track Changes > Manage Track Changes"
+        - "Accept a single tracked change via the Accept button in the Manage Changes dialog"
+        - "Reject a single tracked change via the Reject button in the Manage Changes dialog"
+        - "Accept all changes at once via Edit > Track Changes > Accept All"
+        - "Reject all changes at once via Edit > Track Changes > Reject All"
+        - "Navigate to the next tracked change via Edit > Track Changes > Next"
+        - "Navigate to the previous tracked change via Edit > Track Changes > Previous"
+        - "Filter changes in the Manage Changes dialog by author, date, or comment"
+        - "Add a comment to a tracked change in the Manage Changes dialog"
+    Comparing_And_Merging:
+      description: "Comparing and merging document versions"
+      operations:
+        - "Compare the current document with another version via Edit > Track Changes > Compare Document"
+        - "Merge changes from a copy into the current document via Edit > Track Changes > Merge Document"
+    Comments_And_Annotations:
+      description: "Adding and managing margin comments"
+      operations:
+        - "Insert a comment via Insert > Comment (Ctrl+Alt+C)"
+        - "View the author and date of a comment by hovering over it"
+        - "Edit a comment by clicking in the comment bubble"
+        - "Delete a comment by right-clicking it and choosing Delete Comment"
+        - "Delete all comments via Edit > Track Changes > Delete All Comments"
+        - "Navigate between comments using Edit > Track Changes > Next Comment / Previous Comment"
+        - "Show or hide all comments via View > Comments"
+        - "Reply to a comment (nested comment) by right-clicking > Reply to Comment"
+
+Mail_Merge:
+  description: "Creating personalized form letters, mailing labels, and envelopes using data sources"
+  subcategories:
+    Data_Sources:
+      description: "Connecting and managing data sources for mail merge"
+      operations:
+        - "Open the Data Sources panel via View > Data Sources (F4)"
+        - "Register a data source (spreadsheet, database, CSV) via Tools > Macros or the wizard"
+        - "Add a mail merge data source via the Mail Merge Wizard"
+        - "Create a new address list directly in the Mail Merge Wizard"
+        - "Edit an existing data source in the Address Data Source Wizard"
+        - "Filter records to be merged using the Filter Records option in the wizard"
+    Merge_Fields:
+      description: "Inserting merge fields into documents"
+      operations:
+        - "Insert a mail merge field by dragging a field name from the Data Sources panel"
+        - "Insert a merge field via Insert > Field > More Fields > Database tab"
+        - "Insert an address block field via the Mail Merge Wizard"
+        - "Insert a salutation field via the Mail Merge Wizard"
+        - "Insert a conditional hidden paragraph to suppress blank lines"
+        - "Preview merged data in the document using the Mail Merge toolbar"
+    Output_And_Execution:
+      description: "Executing a mail merge and choosing output"
+      operations:
+        - "Run a mail merge using the Mail Merge Wizard via Tools > Mail Merge Wizard"
+        - "Send merged output to the printer"
+        - "Save merged output as individual files or a single document"
+        - "Send merged output as individual emails"
+        - "Create mailing labels via File > New > Labels and use the mail merge data source"
+        - "Create envelopes via Insert > Envelope"
+        - "Select specific records to merge using Ctrl+Click or a range in the merge dialog"
+
+Macros_And_Automation:
+  description: "Recording, editing, organizing, and running macros and scripts for document automation"
+  subcategories:
+    Recording_Macros:
+      description: "Capturing user actions as macros"
+      operations:
+        - "Enable macro recording via Tools > Options > LibreOffice > Advanced > Enable Macro Recording"
+        - "Start recording a macro via Tools > Macros > Record Macro"
+        - "Stop recording and name the macro"
+        - "Assign a recorded macro to a keyboard shortcut via Tools > Customize > Keyboard"
+        - "Assign a macro to a toolbar button via Tools > Customize > Toolbars"
+        - "Assign a macro to a menu item via Tools > Customize > Menus"
+    Basic_IDE:
+      description: "Editing and debugging macros in the Basic IDE"
+      operations:
+        - "Open the Basic IDE via Tools > Macros > Organize Basic Dialogs or Alt+F11"
+        - "Create a new module in the Basic IDE"
+        - "Write or edit a macro in the Basic IDE code editor"
+        - "Run the current macro from the Basic IDE with F5"
+        - "Set a breakpoint in the Basic IDE for debugging"
+        - "Step through code line by line in the Basic IDE with F8"
+        - "Watch variable values in the Basic IDE Watch window"
+        - "Create a custom dialog (form) in the Basic IDE Dialog Editor"
+    Organizing_And_Running_Macros:
+      description: "Managing macro libraries and running macros"
+      operations:
+        - "Run a macro via Tools > Macros > Run Macro"
+        - "Organize macros into libraries and modules via Tools > Macros > Organize Basic Macros"
+        - "Copy a macro library between documents"
+        - "Delete a macro or module via Tools > Macros > Organize Basic Macros"
+        - "Import or export a macro library"
+    Script_Languages:
+      description: "Using alternative scripting languages"
+      operations:
+        - "Create a Python script for LibreOffice automation"
+        - "Create a JavaScript or BeanShell script via Tools > Macros > Organize Scripts"
+        - "Assign a Python macro to an event via Tools > Customize > Events"
+        - "Assign a macro to a document event (e.g., On Open, On Save) via Tools > Customize > Events"
+
+Tools_And_Proofing:
+  description: "Spell checking, grammar, thesaurus, hyphenation, word count, language settings, and autocorrect configuration"
+  subcategories:
+    Spell_Check:
+      description: "Checking spelling manually and automatically"
+      operations:
+        - "Run a manual spell check via Tools > Spelling (F7)"
+        - "Enable automatic spell checking (red wavy underlines) via Tools > Automatic Spell Checking"
+        - "Right-click a misspelled word to see spelling suggestions"
+        - "Add a word to the user dictionary via the Spelling dialog > Add to Dictionary"
+        - "Ignore a spelling error for the current session in the Spelling dialog"
+        - "Change the language for spell checking via the language selector in the Status bar"
+    Grammar_Check:
+      description: "Checking grammar"
+      operations:
+        - "Enable grammar checking via Tools > Options > Language Settings > Language > Grammar"
+        - "Run a grammar check combined with spell check via Tools > Spelling"
+        - "Right-click a grammar error (blue underline) to see suggestions"
+    Thesaurus_And_Synonyms:
+      description: "Looking up synonyms and related words"
+      operations:
+        - "Open the Thesaurus for the selected word via Tools > Thesaurus (Ctrl+F7)"
+        - "Select a synonym from the Thesaurus dialog to replace the word"
+        - "Browse alternative meanings in the Thesaurus dialog"
+    Hyphenation:
+      description: "Configuring automatic and manual hyphenation"
+      operations:
+        - "Enable automatic hyphenation for a paragraph via Format > Paragraph > Text Flow tab"
+        - "Set hyphenation zone and minimum characters in the Text Flow tab"
+        - "Run manual hyphenation for the document via Tools > Language > Hyphenation"
+        - "Insert a soft hyphen at a specific point with Ctrl+Minus"
+        - "Prevent hyphenation for a specific word by placing a no-break hyphen"
+    Language_Settings:
+      description: "Configuring document and paragraph language"
+      operations:
+        - "Set the default document language via Tools > Options > Language Settings > Languages"
+        - "Set the language for selected text via Tools > Language > For Selection"
+        - "Set language for a paragraph style"
+        - "Enable or disable checking for a specific language selection"
+        - "Add a custom dictionary for a specific language"
+        - "Manage installed language dictionaries via Tools > Options > Language Settings > User-Defined Dictionaries"
+    Word_Count_And_Statistics:
+      description: "Counting words and characters"
+      operations:
+        - "View word and character count via Tools > Word Count"
+        - "View document statistics (pages, paragraphs, lines) via File > Properties > Statistics tab"
+        - "See the word count for a selection in the Word Count dialog"
+        - "View real-time word count in the Status bar"
+    AutoCorrect_Configuration:
+      description: "Configuring AutoCorrect options"
+      operations:
+        - "Configure replace table entries via Tools > AutoCorrect > AutoCorrect Options > Replace tab"
+        - "Configure exceptions (abbreviations) via the Exceptions tab"
+        - "Configure automatic options (capitalize first letter, replace dashes) via Options tab"
+        - "Configure localized options via Localized Options tab"
+        - "Configure Word Completion settings via the Word Completion tab"
+
+View_And_Navigation:
+  description: "Controlling document display, zoom, views, sidebars, and the Navigator"
+  subcategories:
+    View_Modes:
+      description: "Switching between different document view modes"
+      operations:
+        - "Switch to Normal (Print Layout) view via View > Normal"
+        - "Switch to Web Layout view via View > Web"
+        - "Switch to Full Screen view via View > Full Screen"
+        - "Switch to Outline view via View > Outline"
+        - "Show or hide formatting marks (non-printing characters) via View > Formatting Marks (Ctrl+F10)"
+    Zoom:
+      description: "Adjusting the document zoom level"
+      operations:
+        - "Set zoom level via View > Zoom > Zoom Factor"
+        - "Use the zoom slider in the Status bar"
+        - "Zoom to fit the entire page width via View > Zoom > Page Width"
+        - "Zoom to fit the entire page via View > Zoom > Entire Page"
+        - "Show two pages side by side via View > Zoom > Two Pages"
+    Rulers_And_Guides:
+      description: "Using rulers and layout aids"
+      operations:
+        - "Show or hide the horizontal ruler via View > Rulers > Rulers"
+        - "Show or hide the vertical ruler via View > Rulers > Vertical Ruler"
+        - "Show or hide text boundaries via View > View Boundaries"
+        - "Show or hide table borders via View > View > Table Boundaries"
+    Navigator:
+      description: "Navigating document structure with the Navigator"
+      operations:
+        - "Open the Navigator via View > Navigator (F5)"
+        - "Click a heading in the Navigator to jump to that section"
+        - "Navigate between objects (images, tables, sections) using the Navigator categories"
+        - "Use the Previous/Next Page buttons at the bottom of the Navigator"
+        - "Use the Navigate By dropdown in the Navigator toolbar to cycle between object types"
+        - "Reorganize headings by dragging them in the Navigator"
+        - "Use the page number box in the Status bar to jump to a specific page"
+    Sidebars:
+      description: "Using the sidebar and its decks"
+      operations:
+        - "Open or close the Sidebar via View > Sidebar (Ctrl+F5)"
+        - "Switch to the Properties deck in the Sidebar for quick formatting"
+        - "Switch to the Styles deck to apply or manage styles"
+        - "Switch to the Navigator deck from the Sidebar"
+        - "Switch to the Gallery deck to insert images from the gallery"
+        - "Switch to the Page deck to adjust page settings from the Sidebar"
+        - "Open the Style Inspector deck to examine applied styles at the cursor"
+        - "Open the Manage Changes deck to review tracked changes from the Sidebar"
+        - "Open the Accessibility Check deck to review accessibility issues"
+    Multiple_Windows:
+      description: "Working with multiple views and windows"
+      operations:
+        - "Open a new window for the same document via Window > New Window"
+        - "Tile or arrange open document windows via Window menu"
+        - "Split the document view horizontally or vertically via View > Split Window"
+
+Collaboration_And_Protection:
+  description: "Document security, passwords, read-only mode, digital signatures, forms, and accessibility"
+  subcategories:
+    Document_Protection:
+      description: "Protecting the entire document with passwords"
+      operations:
+        - "Set a password to open the document via File > Save As > Password"
+        - "Set a password to restrict editing via File > Properties or Save As options"
+        - "Encrypt the document with OpenPGP via File > Save As > OpenPGP Encryption"
+        - "Remove password protection by saving without a password"
+    Section_And_Field_Protection:
+      description: "Protecting specific parts of the document"
+      operations:
+        - "Protect a section from editing via Format > Sections > (select section) > Write Protection"
+        - "Protect the entire document's formatting via Format > Document > Protect Document"
+        - "Protect form fields so only form controls can be filled in"
+    Digital_Signatures:
+      description: "Applying and verifying digital signatures"
+      operations:
+        - "Sign the document digitally via File > Digital Signatures > Sign Document"
+        - "Add another digital signature to an already-signed document"
+        - "View and verify existing digital signatures via File > Digital Signatures"
+        - "Remove a digital signature from the document"
+    Forms_And_Content_Controls:
+      description: "Creating interactive fill-in forms"
+      operations:
+        - "Activate Form Design mode via the Form Controls toolbar or View > Toolbars > Form Controls"
+        - "Insert a text input field control via the Form Controls toolbar"
+        - "Insert a checkbox control via the Form Controls toolbar"
+        - "Insert a dropdown list (list box or combo box) control"
+        - "Insert a radio button (option button) control"
+        - "Insert a push button control and assign a macro"
+        - "Set form control properties (label, default value, data binding) via right-click > Control Properties"
+        - "Insert a content control (rich text, plain text, checkbox, date picker) via Insert > Content Control"
+        - "Protect the form so only form fields are editable"
+    Accessibility:
+      description: "Checking and improving document accessibility"
+      operations:
+        - "Open the Accessibility Check panel via Tools > Accessibility Check or the Sidebar"
+        - "View a list of accessibility issues in the Accessibility Check deck"
+        - "Add alternative text to an image via right-click > Image > Options tab > Description"
+        - "Set a document language for screen reader compatibility"
+        - "Add row/column headers to tables for accessibility"
+
+Export_And_Print:
+  description: "Exporting to PDF, EPUB, HTML; configuring and executing print jobs"
+  subcategories:
+    PDF_Export:
+      description: "Exporting documents to PDF format"
+      operations:
+        - "Export to PDF using default settings via File > Export as PDF"
+        - "Open the full PDF Export dialog via File > Export as PDF > PDF Options"
+        - "Set PDF version (PDF 1.4, PDF/A-1, PDF/A-2, PDF/UA) in the PDF Export dialog"
+        - "Set the page range to export in the PDF Export dialog > General tab"
+        - "Embed or subset fonts in the PDF"
+        - "Set image resolution and compression for images in the PDF"
+        - "Include or exclude bookmarks in the PDF > Initial View tab"
+        - "Include clickable hyperlinks and cross-references in the PDF"
+        - "Set PDF document properties (title, author, keywords) in the Security/General tab"
+        - "Set a PDF open password or copy/print restrictions in the Security tab"
+        - "Enable tagged PDF for accessibility (PDF/UA) in the PDF Export dialog"
+        - "Include digital signature in the PDF export via the Digital Signatures tab"
+    Other_Export_Formats:
+      description: "Exporting to other file formats"
+      operations:
+        - "Export to EPUB format via File > Export as EPUB"
+        - "Export to HTML format via File > Save As > HTML Document"
+        - "Export to Microsoft Word format (.docx) via File > Save As > Word Document"
+        - "Export to plain text via File > Save As > Plain Text"
+        - "Export to Rich Text Format (RTF) via File > Save As"
+        - "Export to OpenDocument Text (.odt) via File > Save As"
+    Print_Configuration:
+      description: "Setting up the print job"
+      operations:
+        - "Open the Print dialog via File > Print (Ctrl+P)"
+        - "Select a printer from the Printer dropdown in the Print dialog"
+        - "Set number of copies in the Print dialog"
+        - "Set page range (all, current, selection, specific pages) in the Print dialog"
+        - "Set paper size and orientation in the Print dialog"
+        - "Configure duplex (two-sided) printing in the Print dialog"
+        - "Print in reverse order in the Print dialog options"
+        - "Print multiple pages per sheet (N-up printing) in the Print dialog > Page Layout"
+        - "Print only odd or even pages via the Print dialog options"
+        - "Print a brochure layout via Print dialog > Page Layout > Brochure"
+        - "Preview the print output in the Print Preview via File > Print Preview"
+        - "Select paper tray in the Print dialog > Paper/Output settings"

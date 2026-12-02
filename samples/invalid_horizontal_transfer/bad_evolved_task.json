@@ -1,0 +1,34 @@
+{
+  "id": "synthetic-export-001-e1",
+  "snapshot": "libreoffice_writer",
+  "source": "benchmark_evolution",
+  "instruction": "Export the open document as quarterly-report-2026.pdf.",
+  "selected_candidate": {"candidate_type": "difficulty"},
+  "benchmark_gate": {
+    "schema_version": "benchmark_growth_gate.v2",
+    "policy_version": "benchmark-objectives-v3",
+    "growth_mode": "difficulty",
+    "difficulty_growth": true,
+    "difficulty_non_regression": true,
+    "coverage_growth": false
+  },
+  "measurable_obligations": [
+    {
+      "id": "renamed-pdf-export",
+      "lineage_key": "writer.pdf_export",
+      "operation": "export_pdf",
+      "target_type": "filesystem_artifact",
+      "verifier_key": "pdf_exists",
+      "strength": {"target_count": 1, "distinct_value_count": 1, "invariant_count": 1}
+    }
+  ],
+  "taxonomy_coverage": {"coverage_delta": []},
+  "capability_coverage": {"coverage_delta": []},
+  "evaluator": {
+    "status": "proposal_pending_verifier",
+    "requirements": [
+      {"verifier_key": "pdf_exists", "requirement": "Check quarterly-report-2026.pdf exists"}
+    ]
+  }
+}
+

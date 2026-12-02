@@ -1,0 +1,1328 @@
+# Feature Taxonomy: Google Chrome
+# Scope: full
+# Generated: 2026-06-26
+# Sources:
+#   - https://support.google.com/chrome/answer/157179 (Chrome Keyboard Shortcuts)
+#   - https://en.wikipedia.org/wiki/Google_Chrome (Wikipedia — Google Chrome)
+#   - https://www.google.com/chrome/browser-tools/ (Chrome Browser Tools page)
+#   - https://support.google.com/chrome/answer/114662 (Chrome Site Permissions)
+#   - https://developer.chrome.com/docs/devtools/overview (DevTools Overview)
+#   - https://developer.chrome.com/blog/chrome-at-io26 (Chrome at Google I/O 2026)
+#   - https://nira.com/chrome-settings/ (Chrome Settings Guide)
+#   - https://crosscheck.cloud/blogs/chrome-devtools-complete-guide-qa-developers/ (DevTools Complete Guide)
+
+Navigation_and_Browsing:
+  description: "Core page navigation, zoom, scrolling, and link actions within loaded webpages"
+  subcategories:
+    Page_Navigation:
+      description: "Move backward, forward, reload, or stop loading a page"
+      operations:
+        - "Click the Back button (or press Alt+Left / ⌘+[) to go to the previous page"
+        - "Click the Forward button (or press Alt+Right / ⌘+]) to go to the next page"
+        - "Right-click the Back button to see the full backward history stack for the current tab"
+        - "Right-click the Forward button to see the full forward history stack for the current tab"
+        - "Click the Reload button (or press F5 / Ctrl+R / ⌘+R) to refresh the page"
+        - "Press Ctrl+Shift+R (⌘+Shift+R) to hard-reload the page and bypass the cache"
+        - "Press Shift+F5 to hard-reload the page (Windows alternative)"
+        - "Press Esc to stop the page from loading"
+        - "Click the X in place of the Reload button while a page is loading to cancel"
+    Zoom_and_View:
+      description: "Adjust zoom level and enter special viewing modes"
+      operations:
+        - "Press Ctrl++ (⌘++) to zoom in on the page"
+        - "Press Ctrl+- (⌘+-) to zoom out on the page"
+        - "Press Ctrl+0 (⌘+0) to reset zoom to 100%"
+        - "Use three-dot menu > Zoom to set zoom with + / - buttons"
+        - "Press F11 to toggle full-screen mode"
+        - "Click the Reading Mode icon in the address bar to enter distraction-free reading view"
+        - "Adjust Reading Mode font size with the size slider"
+        - "Change Reading Mode font style (sans-serif, serif, monospace)"
+        - "Change Reading Mode background (Light, Dark, Sepia, Yellow)"
+        - "Adjust Reading Mode line spacing"
+        - "Adjust Reading Mode letter spacing"
+    Scrolling:
+      description: "Scroll through page content using keyboard or mouse"
+      operations:
+        - "Press Space or PgDn to scroll down one viewport"
+        - "Press Shift+Space or PgUp to scroll up one viewport"
+        - "Press the Home key to jump to the top of the page"
+        - "Press the End key to jump to the bottom of the page"
+        - "Press the Down arrow to scroll down a small increment"
+        - "Press the Up arrow to scroll up a small increment"
+    Link_Actions:
+      description: "Open links in different contexts"
+      operations:
+        - "Click a link to open it in the same tab"
+        - "Ctrl+click (⌘+click) a link to open it in a new background tab"
+        - "Ctrl+Shift+click (⌘+Shift+click) a link to open it in a new foreground tab"
+        - "Shift+click a link to open it in a new window"
+        - "Right-click a link and select Open link in new tab"
+        - "Right-click a link and select Open link in new window"
+        - "Right-click a link and select Open link in incognito window"
+        - "Drag a link to the tab bar to open it in a new tab"
+        - "Drag a link to the address bar to navigate to it in the current tab"
+
+Tabs_and_Windows:
+  description: "Create, organize, group, and manage browser tabs and windows"
+  subcategories:
+    Tab_Operations:
+      description: "Basic tab lifecycle management"
+      operations:
+        - "Press Ctrl+T (⌘+T) to open a new blank tab"
+        - "Press Ctrl+W (⌘+W) to close the current tab"
+        - "Press Ctrl+Shift+T (⌘+Shift+T) to reopen the last closed tab"
+        - "Right-click a tab and select Duplicate to clone it"
+        - "Right-click a tab and select Pin to pin it to the left of the tab strip"
+        - "Right-click a pinned tab and select Unpin"
+        - "Right-click a tab and select Mute site to silence audio from that tab"
+        - "Right-click a muted tab and select Unmute site"
+        - "Right-click a tab and select Move tab to new window"
+        - "Press Ctrl+Tab (Ctrl+PgDn) to move to the next tab"
+        - "Press Ctrl+Shift+Tab (Ctrl+PgUp) to move to the previous tab"
+        - "Press Ctrl+1 through Ctrl+8 (⌘+1–8) to jump to a tab by position"
+        - "Press Ctrl+9 (⌘+9) to jump to the rightmost tab"
+        - "Drag a tab left or right to reorder it in the tab strip"
+        - "Press Ctrl+Shift+PgUp to move the current tab one position to the left"
+        - "Press Ctrl+Shift+PgDn to move the current tab one position to the right"
+        - "Click the Tab Search button (down-arrow at end of tab strip) to search open tabs"
+        - "Type in the Tab Search box to filter and jump to a specific open tab"
+    Tab_Groups:
+      description: "Group tabs together with labels and colors"
+      operations:
+        - "Right-click a tab and select Add tab to new group"
+        - "Type a name for the newly created tab group"
+        - "Choose a color for the tab group from the color palette"
+        - "Drag an additional tab onto a group label to add it to the group"
+        - "Right-click a tab inside a group and select Remove from group"
+        - "Click a tab group label to collapse all tabs in the group"
+        - "Click a collapsed tab group label to expand it"
+        - "Right-click a group label and select Close group to close all tabs in it"
+        - "Right-click a group label and select Move group to new window"
+        - "Right-click a group label and select Ungroup to disband the group"
+        - "Right-click a group label and select Save group to bookmark it for later"
+        - "Open a saved tab group from Bookmarks or the Tab Groups panel"
+    Window_Operations:
+      description: "Create and manage separate browser windows"
+      operations:
+        - "Press Ctrl+N (⌘+N) to open a new regular browser window"
+        - "Press Ctrl+Shift+N (⌘+Shift+N) to open a new incognito window"
+        - "Press Ctrl+Shift+W (⌘+Shift+W) to close the current window"
+        - "Press Alt+F4 (Windows) or ⌘+Q (Mac) to quit Chrome entirely"
+        - "Drag a tab out of the tab strip to detach it into its own window"
+        - "Drag a tab from one window into another window's tab strip to merge it"
+        - "Use OS-level window snapping to place two Chrome windows side-by-side"
+    Vertical_Tabs:
+      description: "Switch to a vertical tab sidebar layout"
+      operations:
+        - "Enable vertical tabs via three-dot menu > Vertical tabs"
+        - "Collapse the vertical tab sidebar by clicking the collapse button"
+        - "Expand the vertical tab sidebar by clicking the expand button"
+        - "Pin the vertical tab sidebar open so it stays visible"
+        - "Disable vertical tabs via three-dot menu > Vertical tabs (toggle off)"
+    Incognito_Mode:
+      description: "Browse privately without saving local session data"
+      operations:
+        - "Open a new incognito window with Ctrl+Shift+N (⌘+Shift+N)"
+        - "Browse without saving history, cookies, site data, or form input"
+        - "Enable IP Protection in Incognito via Incognito window settings"
+        - "Manage which extensions are active in incognito via Settings > Extensions"
+        - "Close all incognito tabs by closing the incognito window"
+
+Address_Bar_Omnibox:
+  description: "Chrome's combined address and search bar (Omnibox)"
+  subcategories:
+    Navigation:
+      description: "Navigate directly to URLs"
+      operations:
+        - "Press Ctrl+L (⌘+L), F6, or Alt+D to focus the address bar"
+        - "Type a full URL and press Enter to navigate to it"
+        - "Type a partial URL and press Ctrl+Enter to auto-add www. and .com"
+        - "Type a URL and press Alt+Enter (⌘+Enter) to open it in a new tab"
+        - "Press Esc while in the address bar to revert to the current page URL"
+    Search:
+      description: "Search the web from the address bar"
+      operations:
+        - "Type a search query and press Enter to search with the default engine"
+        - "Press Ctrl+K or Ctrl+E (⌘+K) to enter search mode with current text selected"
+        - "Type a math expression (e.g., 15*8) to see an instant calculator result"
+        - "Type a unit conversion (e.g., 5 miles in km) to see an instant result"
+        - "Type a currency conversion (e.g., 100 USD in EUR) for an instant result"
+        - "Type a weather query (e.g., weather Paris) for an instant weather card"
+        - "Type a word definition query (e.g., define ephemeral) for an instant definition"
+    Suggestions_and_Autocomplete:
+      description: "Interact with Omnibox dropdown suggestions"
+      operations:
+        - "Press the Down arrow to navigate into the suggestion list"
+        - "Press the Up arrow to navigate back up the suggestion list"
+        - "Press Enter to open the highlighted suggestion"
+        - "Press Delete while a history suggestion is highlighted to remove it"
+        - "Hover over a suggestion to preview its URL in the status bar"
+        - "Click a suggestion to open it immediately"
+    Scope_Shortcuts:
+      description: "Use @ prefixes to search within specific Chrome data sources"
+      operations:
+        - "Type @bookmarks in the address bar to restrict search to bookmarks only"
+        - "Type @history in the address bar to restrict search to browsing history only"
+        - "Type @tabs in the address bar to search and jump to a specific open tab"
+        - "Type @gemini in the address bar to open a Gemini AI query"
+    Voice_Search:
+      description: "Use the microphone for voice-driven search"
+      operations:
+        - "Click the microphone icon in the address bar to activate voice search"
+        - "Speak a query aloud to search the web via voice"
+    AI_Mode:
+      description: "Use AI Mode for complex multi-part queries"
+      operations:
+        - "Type a complex, multi-part question into the address bar to trigger AI Mode"
+        - "View the AI-generated answer in the search results page"
+        - "Ask a follow-up question in the AI Mode conversation panel"
+
+Bookmarks:
+  description: "Save, organize, import/export, and manage bookmarked pages"
+  subcategories:
+    Adding_Bookmarks:
+      description: "Save the current page or all open tabs"
+      operations:
+        - "Click the star icon in the address bar to bookmark the current page"
+        - "Press Ctrl+D (⌘+D) to bookmark the current page"
+        - "Edit the bookmark name in the save dialog before confirming"
+        - "Choose the destination folder in the save dialog"
+        - "Press Ctrl+Shift+D (⌘+Shift+D) to bookmark all open tabs as a new folder"
+        - "Add the current page to the Reading List via the star icon > Add to reading list"
+    Bookmark_Bar:
+      description: "Manage the bookmarks bar displayed below the address bar"
+      operations:
+        - "Press Ctrl+Shift+B (⌘+Shift+B) to show or hide the bookmarks bar"
+        - "Drag a bookmark on the bar to reorder it"
+        - "Right-click a bookmark on the bar and select Edit to rename or change its URL"
+        - "Right-click a bookmark on the bar and select Delete to remove it"
+        - "Right-click a bookmark folder on the bar and select Open all to open all its pages"
+        - "Right-click a bookmark folder and select Open all in new window"
+        - "Right-click a bookmark folder and select Open all in incognito window"
+    Bookmark_Manager:
+      description: "Advanced organization via the full Bookmark Manager"
+      operations:
+        - "Press Ctrl+Shift+O (⌘+Option+B) to open the Bookmark Manager"
+        - "Search for a bookmark by typing in the search box"
+        - "Create a new folder via the three-dot menu > Add new folder"
+        - "Drag a bookmark into a different folder"
+        - "Right-click a bookmark and select Edit to rename it or change its URL"
+        - "Right-click a bookmark and select Delete to remove it"
+        - "Select multiple bookmarks by clicking checkboxes and delete them in bulk"
+        - "Import bookmarks from an HTML file (three-dot menu > Import bookmarks)"
+        - "Export all bookmarks as an HTML file (three-dot menu > Export bookmarks)"
+        - "Sort bookmarks by name via three-dot menu > Sort by name"
+        - "Drag a folder to reorder it within the Bookmark Manager sidebar"
+    Reading_List:
+      description: "Save pages for offline reading later"
+      operations:
+        - "Open the Reading List from the side panel"
+        - "Click a saved Reading List item to open it"
+        - "Mark a Reading List item as read by clicking the checkmark"
+        - "Remove an item from the Reading List by hovering and clicking the X"
+        - "View unread vs. read items in the Reading List"
+
+History:
+  description: "View, search, and delete your browsing history"
+  subcategories:
+    Viewing_History:
+      description: "Browse and search history entries"
+      operations:
+        - "Press Ctrl+H (⌘+Y on Mac) to open the full History page"
+        - "Browse history entries grouped by date in the list"
+        - "Click a history entry to revisit that page"
+        - "Type a keyword in the history search bar to filter entries"
+        - "Search history by site name, page title, or URL fragment"
+    Managing_History:
+      description: "Delete specific or all history entries"
+      operations:
+        - "Click the checkbox next to a history item to select it"
+        - "Select multiple entries and click Delete to remove them"
+        - "Click the three-dot menu next to an entry and select Remove from history"
+        - "Click More > Delete all from (time period) to clear a day's history"
+        - "Press Ctrl+Shift+Delete (⌘+Shift+Delete) to open the Clear Browsing Data dialog"
+        - "Set the time range in the Clear Browsing Data dialog (last hour, day, week, 4 weeks, all time)"
+        - "Clear Browsing History from the Clear Browsing Data dialog"
+        - "Clear cookies and other site data from the Clear Browsing Data dialog"
+        - "Clear cached images and files from the Clear Browsing Data dialog"
+
+Downloads:
+  description: "Manage files downloaded from the web"
+  subcategories:
+    Viewing_Downloads:
+      description: "Access the downloads list and status"
+      operations:
+        - "Press Ctrl+J (⌘+Shift+J on Mac) to open the Downloads page"
+        - "View the download progress bar in the downloads shelf or toolbar bubble"
+        - "View completed downloads in the chronological list"
+        - "Click on a file name in the downloads list to open it"
+    Managing_Downloads:
+      description: "Control active downloads and manage completed ones"
+      operations:
+        - "Click Pause to pause an active download"
+        - "Click Resume to resume a paused download"
+        - "Click Cancel (X) to cancel an in-progress download"
+        - "Click Open file to open a completed download in the default application"
+        - "Click Show in folder to open the containing folder in the file explorer"
+        - "Right-click a completed download and select Copy download link"
+        - "Click Remove from list to remove the entry (does not delete the file)"
+        - "Clear all completed downloads from the list via Clear all"
+        - "Navigate to Settings > Downloads to change the default save location"
+        - "Toggle Ask where to save each file before downloading in Settings > Downloads"
+
+Extensions:
+  description: "Install and manage browser extensions from the Chrome Web Store"
+  subcategories:
+    Installation:
+      description: "Find and install extensions"
+      operations:
+        - "Navigate to chromewebstore.google.com to browse the Chrome Web Store"
+        - "Search for an extension by name or category in the Web Store"
+        - "Click Add to Chrome on an extension listing to begin installation"
+        - "Review permissions requested by an extension before confirming installation"
+        - "Click Add extension to confirm and install"
+        - "Drag a .crx file onto the Extensions page to install it"
+        - "Enable Developer Mode and click Load unpacked to install from a local folder"
+    Management:
+      description: "Enable, disable, and configure installed extensions"
+      operations:
+        - "Navigate to chrome://extensions to open the Extensions management page"
+        - "Toggle the enable/disable switch on an extension card"
+        - "Click Remove on an extension card to uninstall it"
+        - "Click Details on an extension card to view permissions, size, and options"
+        - "Open the extension's Options page from the Details screen"
+        - "Click the Extensions puzzle-piece icon in the toolbar to see installed extensions"
+        - "Pin an extension to the toolbar by clicking the pin icon"
+        - "Unpin an extension from the toolbar"
+        - "Click Update (in developer mode) to force-check for extension updates"
+        - "Allow or block an extension in Incognito mode from its Details page"
+        - "Allow an extension access to file URLs from its Details page"
+    Shortcut_Configuration:
+      description: "Assign keyboard shortcuts to extension actions"
+      operations:
+        - "Navigate to chrome://extensions/shortcuts"
+        - "Click the shortcut field for an extension and press the desired key combo"
+        - "Remove an existing shortcut by clicking the X on the shortcut field"
+        - "Set shortcut scope to In Chrome or Global (works outside Chrome)"
+    Developer_Mode:
+      description: "Advanced extension development tools"
+      operations:
+        - "Enable Developer Mode toggle on the Extensions page"
+        - "Click Load unpacked to load an extension from a local directory"
+        - "Click Pack extension to create a .crx from a local directory"
+        - "Click the Reload icon on an unpacked extension after code changes"
+        - "Click the service worker link to inspect an extension's background script"
+        - "Click Errors on an extension card to view runtime errors"
+
+Settings:
+  description: "All configurable options accessible via chrome://settings"
+  subcategories:
+    You_and_Google:
+      description: "Account, sync, and personalization options"
+      operations:
+        - "Sign in to Chrome with a Google Account"
+        - "Turn on Chrome Sync to synchronize data across devices"
+        - "Click Manage what you sync to choose specific data types"
+        - "Enable syncing of Bookmarks"
+        - "Enable syncing of Passwords"
+        - "Enable syncing of History"
+        - "Enable syncing of Open Tabs"
+        - "Enable syncing of Extensions"
+        - "Enable syncing of Settings"
+        - "Sign out of Chrome and disable sync"
+        - "Enable or disable autocomplete of searches and URLs"
+        - "Enable or disable sending usage statistics to Google"
+        - "Enable or disable help improve Chrome's features and performance"
+    Appearance:
+      description: "Customize Chrome's visual interface"
+      operations:
+        - "Click Get themes to open Chrome Web Store Themes gallery"
+        - "Install a theme from the Chrome Web Store"
+        - "Click Reset to default to remove the current theme"
+        - "Switch color scheme to Light"
+        - "Switch color scheme to Dark"
+        - "Set color scheme to Use device theme (follows system dark/light mode)"
+        - "Show or hide the Home button in the toolbar"
+        - "Set a custom URL for the Home button"
+        - "Show or hide the Bookmarks bar"
+        - "Set the default page zoom percentage"
+        - "Change the default font size (Very Small / Small / Medium / Large / Very Large)"
+        - "Customize font families: Standard, Serif, Sans-serif, Fixed-width, Math"
+        - "Enable or disable showing the system title bar and borders"
+    Search_Engine:
+      description: "Control which search engine the Omnibox uses by default"
+      operations:
+        - "Select a search engine from the dropdown (Google, Bing, DuckDuckGo, Yahoo, etc.)"
+        - "Click Manage search engines and site search"
+        - "Add a custom search engine with a name, keyword shortcut, and URL template"
+        - "Edit an existing custom search engine's name, keyword, or URL"
+        - "Delete a custom search engine"
+        - "Set a custom search engine as the default"
+        - "Use a search engine keyword in the address bar (e.g., type g then Space)"
+    Default_Browser:
+      description: "Set Chrome as the system's default browser"
+      operations:
+        - "Click Make default to set Chrome as the default browser"
+        - "Confirm in the OS dialog to change the default browser"
+    On_Startup:
+      description: "Configure behavior when Chrome launches"
+      operations:
+        - "Select Open the New Tab page on startup"
+        - "Select Continue where you left off on startup"
+        - "Select Open a specific page or set of pages on startup"
+        - "Add a startup URL to the custom startup page list"
+        - "Remove a startup URL from the list"
+        - "Edit an existing startup URL"
+    Languages:
+      description: "Language and spell-check preferences"
+      operations:
+        - "Add a language to Chrome's language list"
+        - "Remove a language from the list"
+        - "Reorder languages by dragging to set preference priority"
+        - "Change Chrome's display language and relaunch"
+        - "Enable or disable spell check globally"
+        - "Add a word to the custom spell check dictionary"
+        - "Remove a word from the custom spell check dictionary"
+        - "Enable Enhanced spell check (sends typed text to Google)"
+        - "Enable or disable grammar check"
+    Downloads_Settings:
+      description: "Configure how and where files are downloaded"
+      operations:
+        - "Click Change to set a new default download folder"
+        - "Toggle Ask where to save each file before downloading"
+        - "Toggle Show downloads when they're done in the toolbar notification"
+    Accessibility_Settings:
+      description: "Accessibility-specific settings inside Chrome"
+      operations:
+        - "Enable Live Captions for automatic captioning of audio"
+        - "Enable Image Descriptions for screen-reader users"
+        - "Enable Navigate pages with a text cursor (caret browsing)"
+        - "Show accessibility features in the right-click context menu"
+    System_Settings:
+      description: "Integration with the operating system"
+      operations:
+        - "Enable or disable Use hardware acceleration when available"
+        - "Enable or disable Continue running background apps when Chrome is closed"
+        - "Click Open your computer's proxy settings to configure a proxy"
+    Reset_and_Cleanup:
+      description: "Restore Chrome to default state"
+      operations:
+        - "Click Restore settings to their original defaults to reset all Chrome settings"
+        - "Confirm the reset in the dialog to proceed"
+        - "Run Chrome Cleanup Tool to find and remove harmful software (Windows only)"
+
+Profiles_and_Sync:
+  description: "Manage multiple Chrome user profiles and cross-device data sync"
+  subcategories:
+    Profile_Management:
+      description: "Create and switch between browser profiles"
+      operations:
+        - "Click the profile avatar icon in the top-right to open the profile menu"
+        - "Click Add to create a new Chrome profile"
+        - "Sign into the new profile with a Google Account"
+        - "Click a profile name in the menu to switch to it"
+        - "Right-click a profile in the manager and select Edit to rename it"
+        - "Choose an avatar for the profile"
+        - "Choose a theme color for the profile"
+        - "Open the profile in a new window by clicking the Open new window button"
+        - "Delete a profile and all its local data via the profile manager"
+        - "Customize a profile's name and picture from Settings > Profile"
+    Guest_Mode:
+      description: "Browse temporarily without saving anything"
+      operations:
+        - "Click Open Guest Window from the profile menu"
+        - "Browse without Chrome saving any history, cookies, or form data"
+        - "Close the Guest window to erase all Guest session data automatically"
+    Sync:
+      description: "Synchronize Chrome data across signed-in devices"
+      operations:
+        - "Turn on sync with a Google Account via Settings > You and Google"
+        - "Open Manage what you sync to choose individual sync categories"
+        - "Review and delete synced data at myaccount.google.com"
+        - "Set up a Sync Passphrase to encrypt synced data end-to-end"
+        - "Turn off sync for the current profile"
+        - "View other open tabs from synced devices via the three-dot menu > Open tabs from other devices"
+
+Password_Manager:
+  description: "Save, view, edit, and use passwords with Chrome's built-in password manager"
+  subcategories:
+    Saving_Passwords:
+      description: "Store new credentials when logging in"
+      operations:
+        - "Accept Chrome's Save Password prompt after submitting a login form"
+        - "Click Never to prevent Chrome from saving a password for a site"
+        - "Click the X to dismiss the save prompt without any action"
+        - "Manually add a password via Settings > Autofill > Password Manager > Add"
+    Viewing_and_Editing:
+      description: "Access and modify stored passwords"
+      operations:
+        - "Open Password Manager via Settings > Autofill > Password Manager"
+        - "Search saved passwords by site name or username"
+        - "Click an entry to expand and view details"
+        - "Click the eye icon to reveal a masked password"
+        - "Click the copy icon to copy a saved username to clipboard"
+        - "Click the copy icon to copy a saved password to clipboard"
+        - "Click Edit on a saved entry to change the username or password"
+        - "Click Delete on a saved entry to remove it"
+        - "View the Notes field for a saved credential"
+        - "Add or edit a note on a saved credential"
+    Security_Check:
+      description: "Audit saved passwords for security issues"
+      operations:
+        - "Click Check passwords to run Chrome's Password Checkup"
+        - "View the list of passwords found in known data breaches"
+        - "Navigate to a compromised site from the checkup list to change the password"
+        - "View the list of reused passwords"
+        - "View the list of weak passwords"
+    Password_Generation:
+      description: "Create strong passwords automatically"
+      operations:
+        - "Accept the Suggest strong password prompt on a sign-up form"
+        - "Right-click a password field and select Suggest strong password"
+        - "View and copy the suggested password before accepting it"
+    Autofill_Login:
+      description: "Fill saved credentials into login forms"
+      operations:
+        - "Click a username field to reveal saved credentials for the site"
+        - "Click a suggested credential to autofill the form"
+        - "Select from multiple saved accounts for the same site"
+        - "Use Touch ID or Windows Hello to authenticate before autofilling"
+    Never_Saved_Sites:
+      description: "Manage sites excluded from password saving"
+      operations:
+        - "View the list of never-save sites in Password Manager settings"
+        - "Click the X next to a never-save site to allow saving again"
+
+Autofill:
+  description: "Save and automatically fill addresses and payment methods in forms"
+  subcategories:
+    Addresses:
+      description: "Store and autofill physical addresses"
+      operations:
+        - "Accept Chrome's prompt to save an address after submitting a form"
+        - "Manually add an address via Settings > Autofill > Addresses > Add"
+        - "Click an existing address to edit name, organization, street, city, state, zip, country, phone, email"
+        - "Delete a saved address"
+        - "Click an address or zip-code field in a form to trigger address autofill suggestions"
+        - "Select the correct address entry from the autofill dropdown"
+    Payment_Methods:
+      description: "Store and autofill credit/debit card information"
+      operations:
+        - "Accept Chrome's prompt to save a credit card after a successful checkout"
+        - "Manually add a credit card via Settings > Autofill > Payment methods > Add"
+        - "Edit a saved card's cardholder name, number, expiration date"
+        - "Delete a saved payment method"
+        - "Click a card number field at checkout to trigger card autofill suggestions"
+        - "Select the correct card from the autofill dropdown"
+        - "Enter the card's CVC code when prompted to verify before autofilling"
+        - "Enable a virtual card through Google Pay for safer online checkout"
+        - "Use Google Pay to complete payment via the autofill interface"
+
+PDF_Viewer:
+  description: "View and interact with PDF files opened directly in Chrome"
+  subcategories:
+    Navigation:
+      description: "Move through PDF pages"
+      operations:
+        - "Scroll the mouse wheel or drag the scrollbar to move through pages"
+        - "Click the up/down arrow buttons in the toolbar to go to the previous/next page"
+        - "Type a page number into the page counter field and press Enter to jump to it"
+        - "Click the side panel toggle to show the thumbnail/table-of-contents panel"
+        - "Click a page thumbnail in the side panel to jump to that page"
+        - "Click a chapter entry in the table of contents to jump to that section"
+    Zoom_and_View:
+      description: "Control zoom level and layout in the PDF viewer"
+      operations:
+        - "Click the Zoom in (+) button in the PDF toolbar"
+        - "Click the Zoom out (-) button in the PDF toolbar"
+        - "Type a percentage in the zoom field and press Enter"
+        - "Select Fit to page from the zoom dropdown"
+        - "Select Fit to width from the zoom dropdown"
+        - "Click Rotate clockwise to rotate the PDF 90 degrees"
+        - "Toggle Two-page view for a side-by-side page layout"
+    Search:
+      description: "Find text within the PDF"
+      operations:
+        - "Press Ctrl+F (⌘+F) to open the Find in PDF search box"
+        - "Type a search term to highlight all text matches in the PDF"
+        - "Click the down arrow to jump to the next match"
+        - "Click the up arrow to jump to the previous match"
+        - "Press Esc to close the find box"
+    Download_and_Print:
+      description: "Save or print the PDF from the viewer"
+      operations:
+        - "Click the Download button in the PDF toolbar to save the file"
+        - "Click the Print button in the PDF toolbar to open the print dialog"
+    Annotations_ChromeOS:
+      description: "Annotate PDFs (ChromeOS / Chromebook only)"
+      operations:
+        - "Click the Annotate button to enter annotation mode"
+        - "Draw freehand on the PDF with a stylus or mouse"
+        - "Add a text annotation box to a page"
+        - "Highlight selected text in the PDF"
+        - "Erase annotations using the eraser tool"
+        - "Save annotations into the PDF file"
+
+Print:
+  description: "Print webpages and documents from Chrome"
+  subcategories:
+    Accessing_Print_Dialog:
+      description: "Open the print dialog"
+      operations:
+        - "Press Ctrl+P (⌘+P) to open the Print dialog"
+        - "Select File > Print from the application menu (if available)"
+        - "Right-click anywhere on the page and select Print"
+    Printer_and_Destination:
+      description: "Choose where to send the print job"
+      operations:
+        - "Select a physical printer from the Destination dropdown"
+        - "Select Save as PDF to save a PDF copy"
+        - "Click More settings to see additional printer-specific options"
+    Page_and_Layout:
+      description: "Configure page layout and range"
+      operations:
+        - "Set the number of copies"
+        - "Select All pages or enter a custom page range"
+        - "Set layout to Portrait or Landscape"
+        - "Select paper size (Letter, Legal, A4, A3, etc.)"
+        - "Set margins (Default, None, Minimum, Custom)"
+        - "Enter custom margin values in millimeters or inches"
+        - "Set print scale as a percentage or Fit to page"
+    Color_and_Graphics:
+      description: "Control color, sides, and graphic options"
+      operations:
+        - "Switch between Color and Black and white printing"
+        - "Enable or disable Two-sided printing (duplex)"
+        - "Toggle Headers and footers (date, page title, URL)"
+        - "Toggle Background graphics (CSS backgrounds and colors)"
+    Save_as_PDF:
+      description: "Export the current page as a PDF file"
+      operations:
+        - "Select Save as PDF in the Destination dropdown"
+        - "Click Save and choose a file path"
+        - "Press Ctrl+P and immediately click Save (Ctrl+S in the dialog)"
+
+Developer_Tools:
+  description: "Chrome DevTools for web debugging, profiling, and development"
+  subcategories:
+    Opening_DevTools:
+      description: "Launch and configure the DevTools panel"
+      operations:
+        - "Press F12 or Ctrl+Shift+I (⌘+Option+I) to open DevTools"
+        - "Press Ctrl+Shift+J (⌘+Option+J) to open DevTools with Console focused"
+        - "Right-click any page element and select Inspect"
+        - "Dock DevTools to the bottom of the window"
+        - "Dock DevTools to the right of the window"
+        - "Dock DevTools to the left of the window"
+        - "Undock DevTools into a separate window"
+        - "Switch DevTools theme between Light and Dark"
+        - "Open DevTools Settings with F1 to configure experiments and preferences"
+    Elements_Panel:
+      description: "Inspect and live-edit the DOM and CSS"
+      operations:
+        - "Click the Inspect cursor icon and click a page element to inspect it"
+        - "Expand and collapse DOM nodes in the Elements tree"
+        - "Double-click an element's text to edit it inline"
+        - "Double-click an attribute to edit its name or value"
+        - "Drag DOM nodes to reorder them"
+        - "Right-click a node > Add attribute to add a new HTML attribute"
+        - "Right-click a node > Delete element to remove it from the DOM"
+        - "Right-click a node > Edit as HTML to edit the full outer HTML"
+        - "Right-click a node > Force state to trigger :hover, :focus, :active, :visited"
+        - "Right-click a node > Copy > Copy selector"
+        - "Right-click a node > Copy > Copy outerHTML"
+        - "Right-click a node > Copy > Copy JS path"
+        - "Scroll to a DOM node by right-clicking > Scroll into view"
+        - "View and edit CSS properties in the Styles pane on the right"
+        - "Check or uncheck a CSS property checkbox to toggle it"
+        - "Click the + icon to add a new CSS rule for the selected element"
+        - "Click a color swatch to open the inline color picker"
+        - "Click a box model dimension in the Computed pane to scroll to the rule"
+        - "View computed (resolved) CSS values in the Computed tab"
+        - "View inherited CSS properties in the Computed tab"
+        - "Set a DOM breakpoint on subtree modification"
+        - "Set a DOM breakpoint on attribute modification"
+        - "Set a DOM breakpoint on node removal"
+    Console_Panel:
+      description: "Run JavaScript and view logged messages"
+      operations:
+        - "Click the Console tab or press Ctrl+` to focus the Console"
+        - "Type a JavaScript expression and press Enter to evaluate it"
+        - "View console.log() output messages"
+        - "View console.warn() warning messages"
+        - "View console.error() error messages"
+        - "View console.table() output rendered as a table"
+        - "Click the filter icon and select Error/Warning/Info to filter by severity"
+        - "Type a keyword in the filter box to search console messages"
+        - "Click the Clear console button or press Ctrl+L to clear all messages"
+        - "Enable Preserve Log to keep messages after page navigation"
+        - "Enable Show timestamps on all console entries"
+        - "Click the eye icon to create a Live Expression that re-evaluates continuously"
+        - "Right-click a log entry > Save as to export the console output"
+    Sources_Panel:
+      description: "Browse source files and debug JavaScript"
+      operations:
+        - "Click the Sources tab to open the source file browser"
+        - "Expand the file tree to find a JavaScript or CSS file"
+        - "Press Ctrl+P (⌘+P) in DevTools to open a file by name (Quick Open)"
+        - "Click a line number in the gutter to set a line breakpoint"
+        - "Right-click a line number > Add conditional breakpoint"
+        - "Right-click a line number > Add logpoint to log without pausing"
+        - "Check or uncheck a breakpoint in the Breakpoints panel to enable/disable it"
+        - "Press F8 or click the Resume button to continue script execution when paused"
+        - "Press F10 or Step over to execute the next line without entering a function"
+        - "Press F11 or Step into to enter a function call"
+        - "Press Shift+F11 or Step out to exit the current function"
+        - "Click the Restart frame button to re-execute the current call frame"
+        - "Hover over a variable when paused to see its current value"
+        - "Add a variable or expression to the Watch panel"
+        - "View the current call stack in the Call Stack panel"
+        - "Click a frame in the call stack to jump to that scope"
+        - "View local, closure, and global scope variables in the Scope panel"
+        - "Click the pretty-print { } button to format minified code"
+        - "Click the plus icon to create a new Snippet"
+        - "Run a Snippet with Ctrl+Enter"
+        - "Enable Local Overrides to persist file edits across page reloads"
+        - "Add a workspace folder to map DevTools edits to the local filesystem"
+        - "Add a framework to the Ignore List to skip it during step-debugging"
+    Network_Panel:
+      description: "Monitor, filter, and analyze all network requests"
+      operations:
+        - "Click the Network tab to view the network request list"
+        - "Reload the page to capture all requests from navigation"
+        - "Click a request row to open its detail pane"
+        - "View request Headers, Payload, Response, Initiator, and Timing tabs"
+        - "Filter requests by type using the filter bar (XHR, JS, CSS, Img, Media, WS, Other)"
+        - "Type a keyword in the filter box to search requests by URL"
+        - "Enable Invert to negate the current filter"
+        - "Select a throttling preset (Fast 3G, Slow 3G, Offline) to simulate slow networks"
+        - "Enable Disable cache (only while DevTools is open)"
+        - "Enable Preserve log to keep requests across navigation"
+        - "Block a URL pattern via right-click > Block request URL"
+        - "Right-click a request > Copy as cURL (bash)"
+        - "Right-click a request > Copy as fetch"
+        - "Right-click a request > Replay XHR to re-send it"
+        - "Right-click a request > Override headers to modify request headers"
+        - "Export all requests as a HAR file via the download arrow icon"
+        - "View the Waterfall timing chart in the request list"
+        - "Click the Timing tab in a request to view TTFB, download time, etc."
+    Performance_Panel:
+      description: "Profile rendering and JavaScript execution performance"
+      operations:
+        - "Click Record and interact with the page to capture a performance trace"
+        - "Click the reload icon to record a trace starting from page load"
+        - "Click Stop to end the recording"
+        - "View the FPS chart to identify frame-rate drops"
+        - "View the CPU usage chart"
+        - "View the Network activity chart in the trace"
+        - "View screenshots timeline during the recording"
+        - "Examine the flame chart to identify expensive JavaScript functions"
+        - "Click a task in the flame chart to see its source location"
+        - "Identify Long Tasks (tasks > 50ms) shown in red in the trace"
+        - "View Core Web Vitals markers (LCP, INP, CLS) in the trace"
+        - "Enable CPU throttling to simulate slower devices"
+        - "Save a performance trace as a JSON file"
+        - "Load a previously saved performance trace JSON file"
+    Memory_Panel:
+      description: "Detect memory leaks and analyze JavaScript heap usage"
+      operations:
+        - "Select Heap snapshot and click Take snapshot"
+        - "Browse object types in the snapshot to find retained memory"
+        - "Take two snapshots and use Comparison view to find added/removed objects"
+        - "Select Allocation instrumentation on timeline and click Start to track allocations"
+        - "Select Allocation sampling for a low-overhead memory profile"
+        - "Filter snapshot by class name"
+        - "Identify Detached DOM nodes causing memory leaks in the snapshot"
+    Application_Panel:
+      description: "Inspect web application storage, caches, and service workers"
+      operations:
+        - "View Local Storage key-value pairs for the current origin"
+        - "Edit a Local Storage value by double-clicking"
+        - "Delete a Local Storage key"
+        - "View Session Storage key-value pairs"
+        - "Browse IndexedDB databases, object stores, and records"
+        - "Delete IndexedDB records"
+        - "View all cookies for the current site in the Cookies panel"
+        - "Delete a specific cookie"
+        - "Delete all cookies for the origin"
+        - "View Cache Storage contents (service worker caches)"
+        - "Delete a cache or individual cached response"
+        - "View the Web App Manifest details"
+        - "View registered Service Workers"
+        - "Click Update to force update a service worker"
+        - "Click Unregister to remove a service worker"
+        - "Click the Push button to simulate a push notification to the service worker"
+        - "Click Clear site data to wipe all storage, cookies, and caches for the origin"
+        - "View and clear Background Fetch, Background Sync, and Notifications records"
+    Security_Panel:
+      description: "Inspect the security posture of the current page"
+      operations:
+        - "View whether the page connection is Secure or Not secure"
+        - "Click View certificate to open the SSL/TLS certificate details dialog"
+        - "Identify mixed content (HTTP sub-resources on an HTTPS page)"
+        - "View security details for each origin loaded on the page"
+    Lighthouse_Panel:
+      description: "Run automated audits for performance, accessibility, SEO, and more"
+      operations:
+        - "Select categories to audit (Performance, Accessibility, Best Practices, SEO, PWA)"
+        - "Select device mode (Mobile or Desktop)"
+        - "Click Analyze page load to run the Lighthouse audit"
+        - "View the overall Lighthouse score for each category"
+        - "Expand audit results to see failing checks and recommendations"
+        - "Click a failing audit item to see its description and how to fix it"
+        - "Export the Lighthouse report as an HTML file"
+        - "Export the Lighthouse report as a JSON file"
+        - "Open the report in the Lighthouse Viewer website"
+    Recorder_Panel:
+      description: "Record, replay, and export user flows"
+      operations:
+        - "Click Create a new recording and give it a name"
+        - "Click Start recording and perform page interactions to capture steps"
+        - "Click End recording to stop capturing"
+        - "Click Replay to replay the full recorded user flow"
+        - "Click on an individual step to expand and edit its details"
+        - "Delete an unwanted step from the recording"
+        - "Export the recording as a Puppeteer script"
+        - "Export the recording as a JSON file"
+        - "Import a JSON recording file"
+    Device_Mode:
+      description: "Emulate mobile devices and custom viewports"
+      operations:
+        - "Click the device icon in DevTools or press Ctrl+Shift+M (⌘+Shift+M) to toggle Device Mode"
+        - "Select a device preset from the dropdown (iPhone, Pixel, iPad, Galaxy, etc.)"
+        - "Set a custom viewport width and height"
+        - "Toggle portrait and landscape orientation"
+        - "Enable touch simulation to simulate touch events with the mouse"
+        - "Set a custom device pixel ratio (DPR)"
+        - "Select a CPU throttle preset to simulate a slower mobile processor"
+        - "Select a network throttle preset for mobile connection simulation"
+        - "Click Add device to add a custom device preset"
+    Sensors:
+      description: "Emulate device sensors and geographic location"
+      operations:
+        - "Open the Sensors drawer (three-dot menu > More tools > Sensors)"
+        - "Override the device's geolocation with custom latitude and longitude"
+        - "Set geolocation to Location unavailable to simulate GPS failure"
+        - "Override device orientation (alpha, beta, gamma values)"
+        - "Set the idle detection state to Active or Locked"
+        - "Select a prebuilt city location from the geolocation presets"
+    Performance_Insights:
+      description: "AI-assisted performance debugging (2026)"
+      operations:
+        - "Click the AI sparkle icon next to a slow network request for AI analysis"
+        - "Click the AI sparkle icon on a performance panel issue for AI-generated fix suggestions"
+        - "Use Console Insights to get an AI explanation of a console error"
+        - "Ask the AI assistant in DevTools to explain a CSS styling issue"
+
+Privacy_and_Security:
+  description: "Manage privacy settings, security options, and permissions"
+  subcategories:
+    Safe_Browsing:
+      description: "Protect against phishing, malware, and dangerous downloads"
+      operations:
+        - "Enable Standard protection (checks against a local list of unsafe sites)"
+        - "Enable Enhanced protection (sends URLs to Google in real time)"
+        - "Turn off Safe Browsing (not recommended)"
+        - "Click Details on a Safe Browsing warning to learn more about the threat"
+        - "Click Proceed anyway on a Safe Browsing warning to accept the risk"
+        - "Report a phishing or malware site via the padlock menu > Report"
+    Clear_Browsing_Data:
+      description: "Delete stored browsing data"
+      operations:
+        - "Press Ctrl+Shift+Delete (⌘+Shift+Delete) to open the Clear Browsing Data dialog"
+        - "Select time range: Last hour, Last 24 hours, Last 7 days, Last 4 weeks, or All time"
+        - "Check Browsing history and click Clear data"
+        - "Check Cookies and other site data and click Clear data"
+        - "Check Cached images and files and click Clear data"
+        - "Switch to Advanced tab and check Download history"
+        - "Switch to Advanced tab and check Passwords and other sign-in data"
+        - "Switch to Advanced tab and check Autofill form data"
+        - "Switch to Advanced tab and check Site settings"
+        - "Switch to Advanced tab and check Hosted app data"
+    HTTPS_and_Certificates:
+      description: "Manage secure connections and certificates"
+      operations:
+        - "Click the padlock icon in the address bar to view connection info"
+        - "Click Connection is secure > Certificate is valid to open certificate viewer"
+        - "View certificate chain, validity dates, and fingerprint in the viewer"
+        - "Enable Always use secure connections to auto-upgrade HTTP to HTTPS"
+        - "Select a DNS-over-HTTPS provider for Secure DNS"
+        - "Enable HTTPS-First mode to always try HTTPS before HTTP"
+        - "Click Manage certificates (Windows) to open OS certificate manager"
+    Cookies_and_Site_Data:
+      description: "Control cookie storage and tracking behavior"
+      operations:
+        - "Set global cookie policy to Allow all cookies"
+        - "Set global cookie policy to Block third-party cookies"
+        - "Set global cookie policy to Block all cookies"
+        - "Add a site to the cookie Allow list"
+        - "Add a site to the cookie Block list"
+        - "Add a site to the Block third-party cookies list"
+        - "View and delete cookies stored for the current site via the padlock menu"
+        - "Click See all site data and permissions to view every site's stored data"
+        - "Delete all stored data for a specific site from the site data list"
+    Site_Permissions:
+      description: "Set global defaults and per-site exceptions for browser permissions"
+      operations:
+        - "Open Settings > Privacy and security > Site Settings"
+        - "Set global Location default to Ask / Allow / Block"
+        - "Set global Camera default to Ask / Allow / Block"
+        - "Set global Microphone default to Ask / Allow / Block"
+        - "Set global Notifications default to Ask / Allow / Block"
+        - "Set global JavaScript default to Allow / Block"
+        - "Set global Pop-ups and redirects default to Block / Allow"
+        - "Set global Intrusive ads default to Block / Allow"
+        - "Set global Automatic downloads default to Ask / Allow / Block"
+        - "Set global Clipboard access default to Ask / Allow / Block"
+        - "Set global Images default to Show / Block"
+        - "Set global Bluetooth access default"
+        - "Set global USB devices default"
+        - "Set global Serial ports default"
+        - "Set global HID devices default"
+        - "Set global MIDI device control default"
+        - "Set global Motion sensors default"
+        - "Set global Augmented reality default"
+        - "Set global Virtual reality default"
+        - "Set global Local network access default"
+        - "Set global Third-party sign-in default"
+        - "Set global Payment handlers default"
+        - "Set global Protected content IDs default"
+        - "Add a site exception to Allow a permission that is globally blocked"
+        - "Add a site exception to Block a permission that is globally allowed"
+        - "Click Reset permissions for a site to clear all its custom overrides"
+        - "Click the padlock icon on any site and change a specific permission inline"
+    Privacy_Sandbox:
+      description: "Manage Google's privacy-preserving advertising APIs"
+      operations:
+        - "Enable or disable the Topics API in Privacy Sandbox settings"
+        - "Enable or disable Protected Audience API"
+        - "Enable or disable Attribution Reporting API"
+        - "View current ad interest topics assigned to your browsing"
+        - "Remove a specific ad interest topic"
+        - "Opt out of all Privacy Sandbox trials"
+    IP_Protection:
+      description: "Route third-party requests through privacy proxies in Incognito"
+      operations:
+        - "Enable IP Protection in Incognito via the Incognito window settings icon"
+        - "Disable IP Protection from the same settings panel"
+
+Accessibility:
+  description: "Features that make Chrome usable for people with disabilities"
+  subcategories:
+    Live_Captions:
+      description: "Automatically caption audio and video content"
+      operations:
+        - "Enable Live Captions via Settings > Accessibility > Live Caption"
+        - "View the live caption overlay box at the bottom of the screen"
+        - "Drag the caption box to reposition it on screen"
+        - "Resize the caption box by dragging its edges"
+        - "Pause caption display by clicking the pause icon on the caption box"
+        - "Enable Live Translate to translate captions in real time to a chosen language"
+        - "Select the caption translation target language"
+    Screen_Reader_Support:
+      description: "Compatibility with assistive screen reading technologies"
+      operations:
+        - "Use Chrome with NVDA screen reader (Windows)"
+        - "Use Chrome with JAWS screen reader (Windows)"
+        - "Use Chrome with VoiceOver (Mac/iOS)"
+        - "Use Chrome with ChromeVox (ChromeOS)"
+        - "Enable AI-generated image descriptions for blind users via Settings > Accessibility"
+    Visual_Display:
+      description: "Adjust display settings for low vision or color differences"
+      operations:
+        - "Enable High Contrast mode via OS settings (Chrome applies automatically)"
+        - "Enable Forced Colors mode for high-contrast rendering"
+        - "Increase the page zoom via Ctrl++ (⌘++) to make content larger"
+        - "Increase the minimum font size in Settings > Appearance > Customize fonts"
+    Keyboard_Navigation:
+      description: "Control Chrome entirely with a keyboard"
+      operations:
+        - "Press F7 to enable Caret Browsing (move cursor through text with arrow keys)"
+        - "Use Tab to move forward through interactive elements on a page"
+        - "Use Shift+Tab to move backward through interactive elements"
+        - "Press Space or Enter to activate a focused link or button"
+        - "Use keyboard shortcuts for all major Chrome features (see Keyboard_Shortcuts_Reference)"
+        - "Navigate the address bar suggestions with arrow keys"
+
+Reading_Mode:
+  description: "Distraction-free reading experience for articles and long-form content"
+  subcategories:
+    Enabling_Reading_Mode:
+      description: "Activate and use the reading mode panel"
+      operations:
+        - "Click the Reading Mode icon (book/lines icon) in the address bar toolbar"
+        - "Open Reading Mode from the Side Panel selector"
+        - "Scroll through the article text in the reading mode panel"
+        - "Click a link within the reading mode panel to navigate"
+        - "Close the Reading Mode panel"
+    Customization:
+      description: "Adjust the appearance of reading mode"
+      operations:
+        - "Change the font style (default, sans-serif, serif, monospace)"
+        - "Increase font size with the + button"
+        - "Decrease font size with the - button"
+        - "Switch background to Light theme"
+        - "Switch background to Dark theme"
+        - "Switch background to Sepia theme"
+        - "Switch background to Yellow theme"
+        - "Adjust line spacing with the slider"
+        - "Adjust letter spacing with the slider"
+
+Side_Panel:
+  description: "Chrome's collapsible side panel providing quick access to multiple tools"
+  subcategories:
+    Panel_Controls:
+      description: "Open, close, and navigate the side panel"
+      operations:
+        - "Click the Side Panel button (icon on the right of the toolbar) to open or close the panel"
+        - "Select a panel view from the dropdown at the top of the side panel"
+        - "Resize the side panel by dragging the divider between it and the page"
+    Panel_Views:
+      description: "Individual modes accessible within the side panel"
+      operations:
+        - "Open Bookmarks view in the side panel"
+        - "Open Reading List view in the side panel"
+        - "Open History view in the side panel"
+        - "Open Gemini / Search Companion in the side panel"
+        - "Ask Gemini a question about the current page in the side panel"
+        - "Open Shopping tools for price comparison and price history"
+        - "Open Google Lens search results in the side panel"
+        - "Open Reading Mode view in the side panel"
+
+Notifications_and_Permissions:
+  description: "Manage notification subscriptions and browser permission prompts"
+  subcategories:
+    Notification_Subscriptions:
+      description: "Control which sites can send push notifications"
+      operations:
+        - "Click Allow on a site's notification permission prompt"
+        - "Click Block on a site's notification permission prompt"
+        - "Click X to dismiss the notification prompt without deciding"
+        - "Set global Notifications default to Block in Settings > Site Settings"
+        - "View the list of sites allowed to send notifications in Site Settings"
+        - "Click the X next to a site in the allow list to revoke notification permission"
+        - "Navigate to a site's permissions by clicking the padlock icon to block notifications"
+    Permission_Prompts:
+      description: "Respond to browser permission requests from websites"
+      operations:
+        - "Click Allow this time to grant a one-time permission for location/camera/microphone"
+        - "Click Allow while visiting the site to grant permission for future visits"
+        - "Click Never allow to permanently block a permission for a site"
+        - "View and edit all per-site permission overrides in Settings > Privacy and security > Site Settings"
+        - "Click Reset permissions on a site's settings page to restore all permissions to defaults"
+
+Media:
+  description: "Audio, video, casting, and picture-in-picture features"
+  subcategories:
+    Cast:
+      description: "Stream content to Chromecast and Google TV devices"
+      operations:
+        - "Click the three-dot menu > Cast to open the Cast dialog"
+        - "Select a Chromecast or Google TV device from the list"
+        - "Select Cast tab to stream the current browser tab"
+        - "Select Cast desktop to mirror the entire desktop"
+        - "Click the Cast icon in the toolbar when it appears to manage an active cast"
+        - "Stop an active cast session by clicking the active Cast button and selecting Stop"
+    Picture_in_Picture:
+      description: "Watch a video in a floating overlay window"
+      operations:
+        - "Right-click a video element and select Picture in Picture from the context menu"
+        - "Click the PiP icon that appears in the corner of a playing video"
+        - "Click the PiP button in the media session controls in the Chrome toolbar"
+        - "Move the floating PiP window by clicking and dragging its title bar"
+        - "Resize the PiP window by dragging a corner"
+        - "Play or pause from the PiP window's overlay controls"
+        - "Click Back to tab icon in the PiP window to return the video to the tab"
+        - "Click X on the PiP window to close it"
+    Media_Session_Controls:
+      description: "Control media playback from Chrome's UI"
+      operations:
+        - "View the media session HUD that appears in the toolbar when audio/video is playing"
+        - "Click Play/Pause in the media HUD"
+        - "Use the seek bar in the media HUD to jump to a position"
+        - "Click Next track or Previous track (when supported by the site)"
+        - "Mute a tab by right-clicking it and selecting Mute site"
+        - "Unmute a tab by right-clicking it and selecting Unmute site"
+        - "Use OS-level media keys (play/pause/skip) to control Chrome's active media"
+
+Sharing:
+  description: "Share the current page URL and content with others"
+  subcategories:
+    Share_Page:
+      description: "Share the current URL via different methods"
+      operations:
+        - "Click the Share icon in the address bar area to open the share menu"
+        - "Select Copy link to copy the current page URL to clipboard"
+        - "Select QR Code to generate and display a scannable QR code for the URL"
+        - "Select Send to your devices to push the tab to another Chrome device signed in to the same account"
+        - "Use the OS share sheet (macOS Share, Windows Nearby Share) via the share menu"
+    Clipboard_Actions:
+      description: "Copy page content and links to clipboard"
+      operations:
+        - "Click in the address bar and press Ctrl+A then Ctrl+C to copy the URL"
+        - "Right-click a hyperlink and select Copy link address"
+        - "Right-click an image and select Copy image address (URL)"
+        - "Right-click an image and select Copy image to copy the image data"
+        - "Right-click selected text and select Copy"
+
+Find_in_Page:
+  description: "Search for text within the currently loaded webpage"
+  subcategories:
+    Basic_Search:
+      description: "Open the find bar and locate text matches"
+      operations:
+        - "Press Ctrl+F (⌘+F) to open the Find bar"
+        - "Type a search term to highlight all matching text on the page"
+        - "View the match counter (e.g., 3 of 12 matches)"
+        - "Press Enter or click the down-arrow to jump to the next match"
+        - "Press Shift+Enter or click the up-arrow to jump to the previous match"
+        - "Press Ctrl+G or F3 to jump to next match without typing"
+        - "Press Ctrl+Shift+G or Shift+F3 to jump to previous match"
+        - "Press Esc or click X to close the Find bar"
+    Options:
+      description: "Refine the text search behavior"
+      operations:
+        - "Click the Match Case icon (Aa) to make the search case-sensitive"
+        - "Click the Match Whole Word icon to find only exact whole-word matches"
+
+Translation:
+  description: "Translate web pages and selected text into other languages"
+  subcategories:
+    Page_Translation:
+      description: "Translate the entire page using Google Translate"
+      operations:
+        - "Click the Translate icon in the address bar when visiting a foreign-language page"
+        - "Chrome automatically shows the translation bar for detected foreign-language pages"
+        - "Click Translate to translate the full page to your preferred language"
+        - "Click Show original to revert the page to its original language"
+        - "Click More options (three dots) > Change languages to adjust source/target"
+        - "Click More options > Never translate [language] to skip this language"
+        - "Click More options > Never translate this site"
+        - "Click More options > Always translate [language] to auto-translate in future"
+        - "Dismiss the translation bar by clicking X"
+    Text_Selection_Translation:
+      description: "Translate a highlighted text snippet"
+      operations:
+        - "Select text on a page, then right-click and choose Translate selection to English"
+        - "View the translated result in the popup bubble"
+    Google_Lens_Translation:
+      description: "Translate text found in images or video"
+      operations:
+        - "Right-click an image and select Search image with Google > Translate text in image"
+        - "View translated text overlaid on the original image in the side panel"
+
+New_Tab_Page:
+  description: "Interact with and customize the New Tab Page (NTP)"
+  subcategories:
+    Shortcuts_and_Content:
+      description: "Use and manage shortcut tiles on the NTP"
+      operations:
+        - "Click a Most Visited or custom shortcut tile to open that page"
+        - "Click the Add shortcut button (+) to add a custom shortcut tile"
+        - "Enter a name and URL for the new shortcut tile"
+        - "Drag shortcut tiles to reorder them"
+        - "Right-click a shortcut tile and select Remove to delete it"
+        - "Right-click a shortcut tile and select Edit shortcut to rename or change its URL"
+        - "Toggle between Most visited mode and custom shortcuts in the Customize panel"
+    Appearance_Customization:
+      description: "Customize the NTP background and color scheme"
+      operations:
+        - "Click the Customize Chrome (pencil) button in the bottom-right of the NTP"
+        - "Select a pre-built background image from Chrome's gallery"
+        - "Click Upload an image to use a personal photo as the NTP background"
+        - "Enable Daily refresh to automatically rotate the background daily"
+        - "Click Create with AI to generate a custom theme/background using Gemini"
+        - "Enter a text prompt for the AI-generated NTP background"
+        - "Select a solid color as the background"
+        - "Choose a Chrome frame/toolbar color from the color picker"
+        - "Reset NTP appearance to the Chrome default"
+
+Themes_and_Appearance:
+  description: "Customize Chrome's visual theme and color scheme"
+  subcategories:
+    Themes:
+      description: "Install and manage Chrome visual themes"
+      operations:
+        - "Open the Chrome Web Store Themes section"
+        - "Search for a theme by name or style"
+        - "Click Add to Chrome to install a theme"
+        - "Click Reset to default in Settings > Appearance to uninstall the current theme"
+        - "Create an AI-generated custom theme from the NTP Customize Chrome panel"
+    Color_Scheme:
+      description: "Switch between light and dark browser UI modes"
+      operations:
+        - "Set Chrome color scheme to Light in Settings > Appearance"
+        - "Set Chrome color scheme to Dark in Settings > Appearance"
+        - "Set Chrome color scheme to Device (follow OS dark/light mode)"
+        - "Choose a custom toolbar and frame color from the NTP customization panel"
+
+Task_Manager:
+  description: "Monitor tab and extension resource usage and terminate runaway processes"
+  subcategories:
+    Viewing_Resources:
+      description: "Inspect per-process resource consumption"
+      operations:
+        - "Press Shift+Esc (Windows/Linux) to open Chrome's Task Manager"
+        - "Access Task Manager via three-dot menu > More tools > Task Manager"
+        - "View CPU usage percentage for each tab and extension"
+        - "View memory usage (RAM) for each process"
+        - "View network usage for each process"
+        - "View GPU memory usage for each process"
+        - "Click a column header to sort the list by that metric"
+    Process_Management:
+      description: "Terminate misbehaving processes"
+      operations:
+        - "Click a row to select a tab or extension process"
+        - "Click End process to force-kill the selected process"
+        - "Select multiple processes and click End process to kill them all"
+
+Performance_Mode:
+  description: "Optimize Chrome's use of memory and battery"
+  subcategories:
+    Memory_Saver:
+      description: "Reduce RAM by automatically sleeping inactive tabs"
+      operations:
+        - "Enable Memory Saver in Settings > Performance"
+        - "Disable Memory Saver in Settings > Performance"
+        - "Click Add to the exception list to keep a specific site always active"
+        - "Remove a site from the Memory Saver exception list"
+        - "Identify sleeping tabs by the sleep chip icon shown on their tab"
+        - "Click a sleeping tab to reload it and restore it to full activity"
+    Energy_Saver:
+      description: "Reduce power draw to extend battery life"
+      operations:
+        - "Enable Energy Saver in Settings > Performance"
+        - "Set Energy Saver to activate When on battery power"
+        - "Set Energy Saver to activate When battery is at 20% or less"
+        - "Disable Energy Saver"
+    Preloading:
+      description: "Speed up page loads by preloading resources"
+      operations:
+        - "Enable Preload pages for faster browsing and searching in Settings > Privacy and security"
+        - "Set preload level to Standard (preloads pages you are likely to visit)"
+        - "Set preload level to Extended (preloads more pages)"
+        - "Disable preloading"
+
+AI_Features:
+  description: "AI-powered features in Chrome, powered by Google Gemini (2025–2026)"
+  subcategories:
+    Gemini_Side_Panel:
+      description: "Converse with Gemini within the browser"
+      operations:
+        - "Open the Gemini panel from the side panel view selector"
+        - "Ask Gemini to summarize the content of the current page"
+        - "Ask Gemini a question about something on the current page"
+        - "Ask Gemini a general question not related to the page"
+        - "Type / in the Gemini chat to browse and select saved skills"
+        - "Create a new Gemini skill by following the save-skill prompt"
+        - "Connect Gemini to Google Calendar to check your schedule"
+        - "Connect Gemini to Gmail to draft or summarize emails"
+        - "Connect Gemini to Google Keep to create or view notes"
+    Tab_Organization:
+      description: "AI-assisted tab grouping"
+      operations:
+        - "Right-click any tab > Organize similar tabs to trigger AI tab grouping"
+        - "Review AI-suggested tab group names and accept them"
+        - "Review AI-suggested tab group colors and accept them"
+        - "Dismiss AI tab organization suggestions"
+    Writing_Assistance:
+      description: "AI help with text writing on web pages"
+      operations:
+        - "Right-click a text input field and select Help me write"
+        - "Enter a prompt to have Gemini generate text in the field"
+        - "Accept, refine, or discard the generated text"
+        - "Use AI to rephrase or change the tone of selected text"
+    Page_Summary:
+      description: "AI-generated summaries for long content"
+      operations:
+        - "Open the AI summary panel from the side panel for a long article"
+        - "View the bullet-point summary of page content"
+        - "Ask follow-up questions about the page summary"
+        - "Dismiss the summary panel"
+
+Google_Lens_Integration:
+  description: "Visual search powered by Google Lens within the browser"
+  subcategories:
+    Image_Search:
+      description: "Search the web using images on the page"
+      operations:
+        - "Right-click an image and select Search image with Google"
+        - "View visual search results in the side panel"
+        - "Click a search result in the side panel to open it"
+    Region_Search:
+      description: "Search using a screenshot of any part of the page"
+      operations:
+        - "Click the Google Lens icon in the toolbar"
+        - "Drag to select a rectangular region of the page to search"
+        - "View search results for the captured region in the side panel"
+        - "Adjust the selection rectangle to refine the search"
+    Text_in_Image:
+      description: "Copy or translate text found in images"
+      operations:
+        - "Use Google Lens on an image to detect and select text"
+        - "Copy text extracted from an image"
+        - "Translate text found in an image via Lens"
+
+Keyboard_Shortcuts_Reference:
+  description: "Built-in keyboard shortcuts for controlling Chrome (Windows/Linux and Mac)"
+  subcategories:
+    Tab_and_Window_Shortcuts:
+      description: "Shortcuts for managing tabs and windows"
+      operations:
+        - "Ctrl+T / ⌘+T: Open a new tab"
+        - "Ctrl+W / ⌘+W: Close the current tab"
+        - "Ctrl+Shift+T / ⌘+Shift+T: Reopen the last closed tab"
+        - "Ctrl+N / ⌘+N: Open a new window"
+        - "Ctrl+Shift+N / ⌘+Shift+N: Open a new incognito window"
+        - "Ctrl+Shift+W / ⌘+Shift+W: Close the current window"
+        - "Ctrl+Tab / Ctrl+PgDn: Switch to next tab"
+        - "Ctrl+Shift+Tab / Ctrl+PgUp: Switch to previous tab"
+        - "Ctrl+1 to Ctrl+8 / ⌘+1 to ⌘+8: Jump to tab by position"
+        - "Ctrl+9 / ⌘+9: Jump to the last/rightmost tab"
+        - "Alt+F4 (Windows) / ⌘+Q (Mac): Close window / Quit Chrome"
+    Navigation_Shortcuts:
+      description: "Shortcuts for page navigation"
+      operations:
+        - "Alt+Left / ⌘+[: Go back"
+        - "Alt+Right / ⌘+]: Go forward"
+        - "F5 / Ctrl+R / ⌘+R: Reload page"
+        - "Ctrl+Shift+R / ⌘+Shift+R: Hard reload (bypass cache)"
+        - "Esc: Stop loading page"
+        - "Ctrl+L / ⌘+L / F6 / Alt+D: Focus the address bar"
+        - "Ctrl+Enter: Add www. prefix and .com suffix to typed text and navigate"
+        - "Alt+Enter / ⌘+Enter: Open address bar URL in a new tab"
+        - "Ctrl+K / Ctrl+E / ⌘+K: Enter search mode in address bar"
+    Page_Content_Shortcuts:
+      description: "Shortcuts for interacting with the current page"
+      operations:
+        - "Ctrl+F / ⌘+F: Open Find bar"
+        - "Ctrl+G / F3: Find next match"
+        - "Ctrl+Shift+G / Shift+F3: Find previous match"
+        - "Ctrl+P / ⌘+P: Print the current page"
+        - "Ctrl+S / ⌘+S: Save the current page"
+        - "Ctrl+U / ⌘+U: View page source"
+        - "Ctrl++ / ⌘++: Zoom in"
+        - "Ctrl+- / ⌘+-: Zoom out"
+        - "Ctrl+0 / ⌘+0: Reset zoom to 100%"
+        - "Space / PgDn: Scroll down one viewport"
+        - "Shift+Space / PgUp: Scroll up one viewport"
+        - "Home: Jump to top of page"
+        - "End: Jump to bottom of page"
+        - "F11: Toggle full-screen mode"
+        - "F7: Toggle Caret Browsing"
+    Feature_Access_Shortcuts:
+      description: "Shortcuts to open specific Chrome features"
+      operations:
+        - "Ctrl+H / ⌘+Y: Open History"
+        - "Ctrl+J / ⌘+Shift+J: Open Downloads"
+        - "Ctrl+Shift+O / ⌘+Option+B: Open Bookmark Manager"
+        - "Ctrl+Shift+B / ⌘+Shift+B: Toggle Bookmarks bar"
+        - "Ctrl+D / ⌘+D: Bookmark current page"
+        - "Ctrl+Shift+D / ⌘+Shift+D: Bookmark all open tabs"
+        - "Ctrl+Shift+Delete / ⌘+Shift+Delete: Open Clear Browsing Data dialog"
+        - "Shift+Esc: Open Chrome Task Manager (Windows)"
+        - "F12 / Ctrl+Shift+I / ⌘+Option+I: Open DevTools"
+        - "Ctrl+Shift+J / ⌘+Option+J: Open DevTools Console"
+        - "Ctrl+Shift+M / ⌘+Shift+M: Toggle Device Mode in DevTools"
+        - "Alt+F / Alt+E: Open the three-dot Chrome menu (Windows)"
+        - "⌘+,: Open Settings (Mac)"

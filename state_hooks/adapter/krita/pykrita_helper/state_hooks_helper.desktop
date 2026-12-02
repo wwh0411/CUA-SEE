@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=state_hooks_helper
+X-Python-2-Compatible=false
+X-Krita-Manual=README.md
+Name=OS-Gym State Hooks Helper
+Comment=Exposes a TCP eval server for the OS-Gym state_hooks Krita adapter

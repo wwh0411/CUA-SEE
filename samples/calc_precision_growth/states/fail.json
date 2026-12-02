@@ -1,0 +1,11 @@
+{
+  "cells": {
+    "B2": {"value": 1234.5, "format": "General"},
+    "B3": {"value": 1450.25, "format": "0.00"},
+    "B4": {"value": 1675.75, "format": "0.00"},
+    "B5": {"value": 1800.0, "format": "0.00"},
+    "B6": {"formula": "=SUM(B2:B4)", "value": 4360.5},
+    "B7": {"formula": "=AVERAGE(B2:B5)", "value": 1540.125}
+  }
+}
+

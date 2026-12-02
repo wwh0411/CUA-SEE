@@ -1,0 +1,842 @@
+# Feature Taxonomy: VLC Media Player
+# Scope: Full software — all menus, features, settings, and user-interactive controls
+# Generated: 2026-06-26
+# Sources:
+#   - https://wiki.videolan.org/Documentation:Play_HowTo/Basic_Use/Menus/
+#   - https://vlc-user-documentation.readthedocs.io/en/latest/gettingstarted/interface/windows_and_linux/menu_bar.html
+#   - https://vlc-user-documentation.readthedocs.io/en/latest/settings/preferences.html
+#   - https://vlc-user-documentation.readthedocs.io/en/latest/settings/adjustmentsandeffects.html
+#   - https://www.videolan.org/vlc/features.html
+#   - https://wiki.videolan.org/Documentation:Video_and_Audio_Filters/
+#   - https://wiki.videolan.org/Documentation:Streaming_HowTo/VLM/
+#   - https://en.wikipedia.org/wiki/VLC_media_player
+
+MediaMenu:
+  description: "Opening and managing media sources (files, discs, network streams, capture devices); converting/saving; quitting"
+  subcategories:
+    OpenLocalMedia:
+      description: "Opening files and folders from local storage"
+      operations:
+        - "Open a single media file via Media > Open File (Ctrl+O)"
+        - "Open multiple files at once via Media > Advanced Open File"
+        - "Open an entire folder/directory for playback"
+        - "Open a recently played file from the Recent Media submenu"
+        - "Open an existing playlist file (M3U, XSPF, PLS)"
+        - "Drag and drop a file from the file manager onto VLC"
+    OpenDisc:
+      description: "Playing content from physical disc media"
+      operations:
+        - "Open a DVD disc for playback via Media > Open Disc"
+        - "Open a Blu-ray disc for playback"
+        - "Open a VCD (Video CD) disc"
+        - "Open an Audio CD disc"
+        - "Select a specific disc drive when multiple drives are present"
+        - "Choose to skip disc menus and play disc directly"
+    OpenNetworkStream:
+      description: "Opening media streams from network URLs"
+      operations:
+        - "Open Media > Open Network Stream dialog (Ctrl+N)"
+        - "Enter and open an HTTP/HTTPS stream URL"
+        - "Enter and open an RTSP stream URL"
+        - "Enter and open an MMS stream URL"
+        - "Enter and open an RTMP stream URL"
+        - "Enter and open an HLS (M3U8) live stream URL"
+        - "Enter and open an MPEG-DASH stream URL"
+        - "Open Location from Clipboard (paste URL and play)"
+    OpenCaptureDevice:
+      description: "Capturing live input from hardware devices"
+      operations:
+        - "Open a DirectShow capture device on Windows (webcam, capture card)"
+        - "Open a Video4Linux2 (V4L2) device on Linux"
+        - "Open a webcam as live video input"
+        - "Open a DVB-T/C/S TV tuner card"
+        - "Capture the desktop screen as a media input (screen://)"
+        - "Set capture device parameters such as resolution and frame rate"
+        - "Configure audio capture device alongside video capture"
+    ConvertAndSave:
+      description: "Converting or saving media to a different format or file"
+      operations:
+        - "Open the Convert/Save dialog via Media > Convert/Save (Ctrl+R)"
+        - "Add an input source (file, disc, or stream) to convert"
+        - "Select a built-in conversion profile (e.g., Video H.264 + MP3 (MP4))"
+        - "Create a new custom conversion/encoding profile"
+        - "Select output video codec for conversion (H.264, H.265, MPEG-4, Theora, VP8)"
+        - "Select output audio codec for conversion (MP3, AAC, Vorbis, FLAC, AC3)"
+        - "Select output container format (MP4, MKV, AVI, OGG, TS, WebM)"
+        - "Set the output file destination path"
+        - "Start the conversion/transcoding process"
+        - "Cancel an in-progress conversion"
+    Streaming:
+      description: "Opening the streaming output wizard from the Media menu"
+      operations:
+        - "Open the Stream dialog via Media > Stream (Ctrl+S)"
+        - "Configure stream input source (file, disc, network, capture)"
+        - "Configure HTTP stream output with address and port"
+        - "Configure RTP/RTSP stream output"
+        - "Configure UDP unicast or multicast output"
+        - "Enable transcoding within the streaming wizard"
+        - "Set transcoding video codec for stream"
+        - "Set transcoding audio codec for stream"
+        - "Enable SAP (Session Announcement Protocol) for stream discovery"
+        - "Activate the stream by clicking the Stream button"
+    PlaylistFile:
+      description: "Saving the current playlist to a file"
+      operations:
+        - "Save current playlist to an M3U file"
+        - "Save current playlist to an XSPF file"
+        - "Save current playlist to an HTML file"
+    Quit:
+      description: "Exiting VLC"
+      operations:
+        - "Quit VLC via Media > Quit (Ctrl+Q)"
+
+PlaybackControl:
+  description: "All controls for playing, pausing, stopping, seeking, speed, chapter navigation, looping, bookmarks, and recording"
+  subcategories:
+    BasicPlayback:
+      description: "Fundamental play/pause/stop operations"
+      operations:
+        - "Play or resume playback (Space bar)"
+        - "Pause playback (Space bar toggle)"
+        - "Stop playback and reset position (S key)"
+    Seeking:
+      description: "Seeking and jumping within the current media"
+      operations:
+        - "Seek forward 10 seconds (Right arrow key)"
+        - "Seek backward 10 seconds (Left arrow key)"
+        - "Seek forward 1 minute (Ctrl+Right)"
+        - "Seek backward 1 minute (Ctrl+Left)"
+        - "Seek forward 5 minutes (Alt+Right)"
+        - "Seek backward 5 minutes (Alt+Left)"
+        - "Jump to a specific time via Playback > Jump to Specific Time (Ctrl+T)"
+        - "Drag the progress/timeline slider to any position"
+        - "Click on the timeline bar to jump to that position"
+    TrackNavigation:
+      description: "Moving between tracks/files in the playlist"
+      operations:
+        - "Skip to the next track (N key)"
+        - "Go back to the previous track (P key)"
+    ChapterAndTitle:
+      description: "Navigating disc chapters, titles, and program streams"
+      operations:
+        - "Select a specific title from Playback > Title submenu"
+        - "Select a specific chapter from Playback > Chapter submenu"
+        - "Jump to the next chapter"
+        - "Jump to the previous chapter"
+        - "Select a program stream from Playback > Program submenu"
+    PlaybackSpeed:
+      description: "Controlling the playback speed/rate"
+      operations:
+        - "Increase playback speed (] key)"
+        - "Decrease playback speed ([ key)"
+        - "Reset playback speed to normal 1x (= key)"
+        - "Set playback speed to 0.25x"
+        - "Set playback speed to 0.5x"
+        - "Set playback speed to 1.5x"
+        - "Set playback speed to 2x"
+    LoopAndRandom:
+      description: "Repeat and shuffle playback modes"
+      operations:
+        - "Toggle loop all (repeat entire playlist) mode (L key)"
+        - "Toggle repeat one (loop single item) mode"
+        - "Toggle random/shuffle playback mode (R key)"
+        - "Set A-B loop point A at the current playback position"
+        - "Set A-B loop point B at the current playback position"
+        - "Clear A-B loop points to disable looping"
+    Bookmarks:
+      description: "Creating and navigating playback bookmarks"
+      operations:
+        - "Open Bookmarks dialog from Playback > Bookmarks (Ctrl+B)"
+        - "Create a new bookmark at the current playback time"
+        - "Edit the name of an existing bookmark"
+        - "Delete a selected bookmark"
+        - "Clear all bookmarks"
+        - "Jump to a selected bookmark position"
+    RecordAndCapture:
+      description: "Recording playback output to a file"
+      operations:
+        - "Start recording the current stream to a file (Shift+R)"
+        - "Stop recording"
+    FrameStepping:
+      description: "Frame-by-frame and precision playback controls"
+      operations:
+        - "Step forward one frame (E key)"
+        - "Enable Advanced Controls toolbar to access frame-step button"
+        - "Take a video snapshot via the Advanced Controls bar"
+        - "Trigger A-B loop from the Advanced Controls bar"
+
+AudioControl:
+  description: "Volume, mute, audio track selection, audio device, stereo mode, delay, equalizer, effects, and visualizations"
+  subcategories:
+    VolumeControl:
+      description: "Adjusting and muting audio volume"
+      operations:
+        - "Increase volume (Mouse scroll up or Up arrow)"
+        - "Decrease volume (Mouse scroll down or Down arrow)"
+        - "Mute or unmute audio (M key)"
+        - "Drag the volume slider to a specific level"
+        - "Set volume above 100% (up to 200%) for quiet media"
+    AudioTrack:
+      description: "Selecting the active audio track in multi-audio media"
+      operations:
+        - "Select an audio track from Audio > Audio Track submenu"
+        - "Cycle through available audio tracks (B key)"
+        - "Disable audio output by selecting Disable in Audio Track"
+    StereoMode:
+      description: "Changing the stereo/channel output mode"
+      operations:
+        - "Set audio channel mode to Stereo"
+        - "Set audio channel mode to Left channel only"
+        - "Set audio channel mode to Right channel only"
+        - "Set audio channel mode to Reverse Stereo"
+        - "Set audio channel mode to Dolby Surround"
+        - "Set audio channel mode to Mono"
+        - "Set audio channel mode to Headphones"
+    AudioDevice:
+      description: "Choosing the audio output device"
+      operations:
+        - "Select the default system audio output device"
+        - "Select a specific audio output device from Audio > Audio Device"
+        - "Enable audio passthrough for HD audio codecs (DTS-HD, TrueHD)"
+    AudioDelay:
+      description: "Adjusting audio synchronization offset"
+      operations:
+        - "Increase audio delay by 50 ms (K key)"
+        - "Decrease audio delay by 50 ms (J key)"
+        - "Set a precise audio delay value in the Track Synchronization dialog"
+        - "Reset audio delay to zero"
+    Equalizer:
+      description: "10-band graphical equalizer and presets"
+      operations:
+        - "Enable the equalizer from Tools > Effects and Filters > Audio Effects > Equalizer"
+        - "Disable the equalizer"
+        - "Select an equalizer preset (Flat, Classical, Club, Dance, Rock, Pop, etc.)"
+        - "Manually drag individual frequency band sliders"
+        - "Enable the 2-pass filter for the equalizer"
+        - "Save a custom equalizer configuration as a preset"
+    AudioEffects:
+      description: "Compressor, spatializer, stereo widener, and advanced audio filters"
+      operations:
+        - "Enable the dynamic range compressor effect"
+        - "Adjust compressor RMS/Peak sensing mode"
+        - "Adjust compressor attack and release time"
+        - "Adjust compressor threshold and ratio"
+        - "Adjust compressor makeup gain"
+        - "Enable the spatializer effect"
+        - "Adjust spatializer room size, width, and damping sliders"
+        - "Enable the stereo widener effect"
+        - "Adjust stereo widener delay and balance parameters"
+        - "Adjust audio pitch in the Advanced audio effects tab"
+        - "Enable the volume normalizer filter"
+        - "Enable the headphone virtualization filter"
+    Visualizations:
+      description: "Audio visualization display modes"
+      operations:
+        - "Enable the Spectrometer visualization via Audio > Visualization"
+        - "Enable the Spectrum analyzer visualization"
+        - "Enable the Scope visualization"
+        - "Enable the VU Meter visualization"
+        - "Enable the Goom (psychedelic) visualization"
+        - "Enable the ProjectM visualization"
+        - "Disable all visualizations"
+
+VideoControl:
+  description: "Fullscreen, aspect ratio, crop, zoom, deinterlace, post-processing, video track selection, snapshots, wallpaper mode, and video effects filters"
+  subcategories:
+    FullscreenAndWindow:
+      description: "Window and fullscreen display modes"
+      operations:
+        - "Toggle fullscreen mode via Video > Fullscreen (F key)"
+        - "Exit fullscreen mode with the Escape key"
+        - "Set the video window to Always on Top"
+        - "Fit the video window to the video's native size"
+        - "Double-click the video area to toggle fullscreen"
+    VideoTrack:
+      description: "Selecting the active video track"
+      operations:
+        - "Select a video track from Video > Video Track submenu"
+        - "Disable video output by selecting Disable in Video Track"
+    AspectRatio:
+      description: "Changing the display aspect ratio"
+      operations:
+        - "Set aspect ratio to Default (auto-detected from file)"
+        - "Set aspect ratio to 1:1"
+        - "Set aspect ratio to 4:3"
+        - "Set aspect ratio to 16:9"
+        - "Set aspect ratio to 16:10"
+        - "Set aspect ratio to 2.21:1 (CinemaScope)"
+        - "Set aspect ratio to 2.35:1 (anamorphic wide)"
+        - "Set aspect ratio to 2.39:1"
+        - "Set aspect ratio to 5:4"
+    Crop:
+      description: "Cropping the displayed video frame"
+      operations:
+        - "Set crop to Default (no cropping)"
+        - "Set crop to 16:9"
+        - "Set crop to 4:3"
+        - "Set crop to 1.85:1"
+        - "Set crop to 2.21:1"
+        - "Set crop to 2.35:1"
+        - "Set crop to 5:4"
+        - "Set crop to 5:3"
+        - "Set crop to 1:1"
+        - "Set crop to 16:10"
+    Zoom:
+      description: "Zooming/scaling the video display"
+      operations:
+        - "Set zoom to 0.25x (quarter size)"
+        - "Set zoom to 0.5x (half size)"
+        - "Set zoom to 1:1 (original native size)"
+        - "Set zoom to 2x (double size)"
+        - "Enable interactive zoom/magnifier effect"
+    Deinterlace:
+      description: "Enabling and configuring deinterlacing"
+      operations:
+        - "Disable deinterlacing (off)"
+        - "Enable deinterlacing (auto, on interlaced content)"
+        - "Set deinterlace mode to Blend"
+        - "Set deinterlace mode to Bob"
+        - "Set deinterlace mode to Discard"
+        - "Set deinterlace mode to Yadif"
+        - "Set deinterlace mode to Yadif (x2 frame rate)"
+        - "Set deinterlace mode to Mean"
+        - "Set deinterlace mode to Linear"
+        - "Set deinterlace mode to X (anti-aliased)"
+        - "Set deinterlace mode to Phosphor (CRT simulation)"
+    PostProcessing:
+      description: "Adjusting post-processing quality level for MPEG/DivX video"
+      operations:
+        - "Disable post-processing"
+        - "Set post-processing level to 1 (lightest)"
+        - "Set post-processing level to 3 (medium)"
+        - "Set post-processing level to 6 (heaviest / best quality)"
+    WallpaperMode:
+      description: "Using the video as the desktop wallpaper (Windows)"
+      operations:
+        - "Enable DirectX Wallpaper mode via Video > DirectX Wallpaper (Windows only)"
+        - "Disable Wallpaper mode"
+    Snapshot:
+      description: "Capturing still image frames from the video"
+      operations:
+        - "Take a video snapshot (Shift+S)"
+        - "Set the snapshot save directory in Preferences > Video"
+        - "Set the snapshot file format (PNG, JPEG, TIFF)"
+        - "Set the snapshot filename prefix in Preferences"
+        - "Set the snapshot filename numbering pattern"
+    VideoEffectsFilters:
+      description: "Applying visual filters and effects to the video via Video Effects dialog"
+      operations:
+        - "Open Video Effects dialog (Tools > Effects and Filters > Video Effects tab)"
+        - "Adjust image brightness in Video Effects > Basic"
+        - "Adjust image contrast"
+        - "Adjust image hue"
+        - "Adjust image saturation"
+        - "Adjust image gamma"
+        - "Enable video crop filter in Video Effects > Crop tab"
+        - "Set left/right/top/bottom crop values in pixels"
+        - "Enable rotate/transform in Video Effects > Geometry"
+        - "Rotate video 90 degrees"
+        - "Rotate video 180 degrees"
+        - "Rotate video 270 degrees"
+        - "Flip video horizontally (mirror)"
+        - "Flip video vertically"
+        - "Set a custom rotation angle"
+        - "Enable motion blur filter in Video Effects > Other"
+        - "Enable sharpen filter"
+        - "Enable gradient/edge detection filter"
+        - "Enable posterize (color reduction) filter"
+        - "Enable distortion/wave filter"
+        - "Enable psychedelic color rotation filter"
+        - "Add a logo/watermark image overlay"
+        - "Set logo position and transparency"
+        - "Add text overlay (marquee/subtitle ticker)"
+        - "Enable display wall (tile video to multiple outputs)"
+        - "Enable puzzle gamification effect"
+        - "Enable ASCII art video output"
+        - "Enable 360/VR sphere video rendering"
+
+SubtitleControl:
+  description: "Subtitle track selection, loading external files, delay synchronization, appearance settings, and VLSub download"
+  subcategories:
+    SubtitleTrack:
+      description: "Selecting or disabling subtitle tracks embedded in the media"
+      operations:
+        - "Select a subtitle track from Video > Subtitle Track submenu"
+        - "Cycle through available subtitle tracks (V key)"
+        - "Disable subtitles by selecting Disable in Subtitle Track"
+    AddSubtitleFile:
+      description: "Loading external subtitle files"
+      operations:
+        - "Add an external subtitle file via Subtitle > Add Subtitle File"
+        - "Load an SRT subtitle file"
+        - "Load an ASS/SSA subtitle file"
+        - "Load a VobSub (.sub/.idx) subtitle file"
+        - "Load a WebVTT subtitle file"
+        - "Load an SAMI subtitle file"
+        - "Load a MicroDVD (.sub) subtitle file"
+        - "Load a TTML subtitle file"
+        - "Load a DVBSUB stream subtitle file"
+    SubtitleDelay:
+      description: "Synchronizing subtitle timing with audio/video"
+      operations:
+        - "Increase subtitle delay by 50 ms (H key)"
+        - "Decrease subtitle delay by 50 ms (G key)"
+        - "Set a precise subtitle delay value in Track Synchronization dialog"
+        - "Set subtitle speed ratio to sync with audio"
+        - "Reset subtitle delay to zero"
+    SubtitleAppearance:
+      description: "Configuring subtitle font, size, color, and display settings"
+      operations:
+        - "Set default subtitle font in Preferences > Subtitles/OSD"
+        - "Set subtitle font size in Preferences"
+        - "Set subtitle text color in Preferences"
+        - "Set subtitle outline/border color in Preferences"
+        - "Set subtitle background or shadow style"
+        - "Set subtitle text encoding/character set in Preferences"
+        - "Enable forced subtitle display (show forced tracks only)"
+    VLSub:
+      description: "Downloading subtitles via the VLSub extension"
+      operations:
+        - "Open VLSub from View > Extensions or Tools > Plugins and Extensions"
+        - "Search for subtitles by movie hash (automatic)"
+        - "Search for subtitles by movie name (manual)"
+        - "Select preferred subtitle language in VLSub"
+        - "Download and automatically load a subtitle from OpenSubtitles.org"
+
+PlaylistManagement:
+  description: "Creating, editing, sorting, saving, loading, and controlling playback modes for playlists"
+  subcategories:
+    PlaylistPanel:
+      description: "Showing and navigating the playlist panel"
+      operations:
+        - "Show or hide the playlist panel (View > Playlist or Ctrl+L)"
+        - "Switch to docked playlist view (below the video)"
+        - "Switch to undocked/floating playlist window"
+        - "Search within the current playlist using the search bar"
+        - "Expand or collapse a playlist tree node (e.g., folder)"
+    AddRemoveItems:
+      description: "Adding and removing items from the playlist"
+      operations:
+        - "Drag and drop files from the file manager into the playlist"
+        - "Add a file to the current playlist via Media > Open File (Enqueue)"
+        - "Add a network stream URL to the playlist"
+        - "Add all files in a folder to the playlist"
+        - "Right-click a playlist item and choose Remove"
+        - "Select all items and delete to clear the playlist"
+        - "Enqueue the next item without interrupting current playback"
+    Reorder:
+      description: "Sorting and reordering playlist items"
+      operations:
+        - "Drag a playlist item to a new position"
+        - "Sort playlist by Title (ascending)"
+        - "Sort playlist by Title (descending)"
+        - "Sort playlist by Duration"
+        - "Sort playlist by File Name"
+        - "Randomize/shuffle the playlist order"
+        - "Reverse the current playlist order"
+    PlaybackModes:
+      description: "Configuring loop and shuffle modes for the playlist"
+      operations:
+        - "Enable loop all (repeat entire playlist)"
+        - "Enable repeat one (loop the current single item)"
+        - "Enable random/shuffle playback"
+        - "Disable all repeat and shuffle modes"
+    SaveAndLoad:
+      description: "Saving and importing playlist files"
+      operations:
+        - "Save the current playlist as an M3U file (Media > Save Playlist to File)"
+        - "Save the current playlist as an XSPF file"
+        - "Save the current playlist as an HTML file"
+        - "Open and load an existing M3U playlist file"
+        - "Open and load an XSPF playlist file"
+        - "Open and load a PLS playlist file"
+    MediaLibrary:
+      description: "Using VLC's built-in media library"
+      operations:
+        - "Switch to Media Library view in the playlist panel"
+        - "Add a local folder to the media library"
+        - "Browse Videos category in the media library"
+        - "Browse Music category in the media library"
+        - "Browse Podcasts category in the media library"
+        - "Refresh or rescan the media library"
+
+StreamingAndTranscoding:
+  description: "Streaming media to the network, transcoding to different formats/codecs, and advanced output configurations"
+  subcategories:
+    StreamWizard:
+      description: "Using the VLC streaming output wizard"
+      operations:
+        - "Open Stream dialog via Media > Stream (Ctrl+S)"
+        - "Configure HTTP streaming output with server address and port"
+        - "Configure RTP/RTSP streaming destination and port"
+        - "Configure UDP unicast streaming to a specific host"
+        - "Configure UDP multicast streaming to a multicast address"
+        - "Configure file output (save stream to a file)"
+        - "Enable transcoding profile within the stream output"
+        - "Select video codec for transcoded stream (H.264, MPEG-4, etc.)"
+        - "Select audio codec for transcoded stream (MP3, AAC, etc.)"
+        - "Set video bitrate for the stream"
+        - "Set audio bitrate for the stream"
+        - "Set video resolution/scale for the stream output"
+        - "Enable SAP session announcement for stream discovery"
+        - "Activate/start the stream by clicking Stream"
+        - "Stop an active stream"
+    TranscodeToFile:
+      description: "Converting media to a different format via Convert/Save"
+      operations:
+        - "Open Convert/Save dialog (Media > Convert/Save, Ctrl+R)"
+        - "Select a built-in conversion profile (Video H.264+MP3, Audio MP3, etc.)"
+        - "Create a new custom encoding profile"
+        - "Select output video codec (H.264, H.265/HEVC, VP8, VP9, MPEG-4, Theora)"
+        - "Select output audio codec (MP3, AAC, Vorbis, FLAC, Opus, AC3)"
+        - "Select output container format (MP4, MKV, AVI, OGG, TS, WebM)"
+        - "Set output video bitrate"
+        - "Set output audio bitrate"
+        - "Enable deinterlacing during conversion"
+        - "Set output video scale or resolution"
+        - "Set output file path and name"
+        - "Start the transcoding/conversion process"
+        - "Monitor the conversion progress bar"
+    AudioStreamingServer:
+      description: "Streaming audio to Icecast/Shoutcast servers"
+      operations:
+        - "Configure Icecast server output in the stream wizard"
+        - "Set the Icecast/Shoutcast server host and port"
+        - "Set mount point and stream name"
+        - "Set server password for authenticated publishing"
+        - "Stream MP3 audio to an Icecast server"
+        - "Stream AAC audio to a Shoutcast server"
+    ScreenCaptureStream:
+      description: "Recording or streaming the desktop screen"
+      operations:
+        - "Open screen capture input via Media > Open Capture Device > Screen"
+        - "Set screen capture frame rate"
+        - "Stream desktop capture output to a file"
+        - "Stream desktop capture output to a network destination"
+
+ExtensionsAndPlugins:
+  description: "Managing Lua-based extensions, add-ons, the Lua console, and the HTTP web interface"
+  subcategories:
+    ExtensionsManager:
+      description: "Managing installed extensions and add-ons"
+      operations:
+        - "Open Extensions manager from Tools > Plugins and Extensions"
+        - "Browse the list of installed extensions"
+        - "Enable a selected installed extension"
+        - "Disable a selected installed extension"
+        - "Find and install new extensions via the Add-ons manager"
+        - "Remove or uninstall an installed extension"
+        - "Open the Add-ons and extensions manager dialog"
+    LuaScripting:
+      description: "Running and managing Lua scripts inside VLC"
+      operations:
+        - "Open the Lua console from Tools > Plugins and Extensions > Lua Console"
+        - "Execute a Lua command in the interactive console"
+        - "Load a custom Lua extension script file"
+        - "Write a custom Lua playlist script for a streaming service"
+        - "Reload or refresh an active Lua extension"
+    WebInterface:
+      description: "Enabling and using VLC's HTTP remote control web interface"
+      operations:
+        - "Enable the Web Interface from View > Add Interface > Web Interface"
+        - "Access the web interface in a browser at http://localhost:8080"
+        - "Control playback remotely via the web interface (play, pause, stop)"
+        - "View and manage the current playlist via the web interface"
+        - "Set or change the web interface password in Preferences"
+        - "Adjust the web interface HTTP port in Preferences"
+
+ToolsAndPreferences:
+  description: "All settings panels, effects/filters dialog, media info, codec info, track sync, bookmarks, message log, VLM, and program guide"
+  subcategories:
+    EffectsAndFilters:
+      description: "Audio and video effects combined dialog (Ctrl+E)"
+      operations:
+        - "Open Effects and Filters dialog via Tools > Effects and Filters (Ctrl+E)"
+        - "Navigate to Audio Effects > Equalizer tab"
+        - "Navigate to Audio Effects > Compressor tab"
+        - "Navigate to Audio Effects > Spatializer tab"
+        - "Navigate to Audio Effects > Stereo Widener tab"
+        - "Navigate to Audio Effects > Advanced tab (pitch adjustment)"
+        - "Navigate to Video Effects > Basic tab (brightness, contrast, hue)"
+        - "Navigate to Video Effects > Crop tab"
+        - "Navigate to Video Effects > Colors tab (color correction)"
+        - "Navigate to Video Effects > Geometry tab (rotate, mirror, zoom)"
+        - "Navigate to Video Effects > Overlay tab (logo, marquee text)"
+        - "Navigate to Video Effects > Other tab (blur, sharpen, distort)"
+        - "Navigate to Synchronization tab (audio and subtitle delay)"
+    TrackSynchronization:
+      description: "Fine-tuning audio and subtitle sync offsets"
+      operations:
+        - "Open Track Synchronization dialog via Tools > Track Synchronization"
+        - "Set audio track synchronization offset in seconds"
+        - "Set subtitle synchronization offset in seconds"
+        - "Set subtitle-to-audio delay"
+        - "Adjust subtitle speed ratio"
+        - "Reset audio sync offset to zero"
+        - "Reset subtitle sync offset to zero"
+    MediaInformation:
+      description: "Viewing and editing media metadata"
+      operations:
+        - "Open Media Information dialog via Tools > Media Information (Ctrl+I)"
+        - "View General metadata tab (title, artist, album, genre, year)"
+        - "View Codec Details tab (stream decoder info)"
+        - "View Statistics tab (bitrate, frames decoded, buffer state)"
+        - "Edit metadata fields (title, artist, album, genre, description)"
+        - "Save modified metadata back to the media file"
+    CodecInformation:
+      description: "Viewing technical codec and stream details"
+      operations:
+        - "Open Codec Information dialog via Tools > Codec Information"
+        - "View video codec name, resolution, and frame rate"
+        - "View audio codec name, sample rate, and channel count"
+        - "View container/demuxer information"
+        - "View bitrate of video and audio streams"
+    BookmarksDialog:
+      description: "Managing playback bookmarks from the Tools menu"
+      operations:
+        - "Open Bookmarks manager dialog via Tools > Bookmarks (Ctrl+B)"
+        - "Create a new bookmark at the current playback position"
+        - "Edit the name/label of an existing bookmark"
+        - "Delete a selected bookmark"
+        - "Clear all bookmarks"
+        - "Jump to a selected bookmark's time"
+    MessageLog:
+      description: "Viewing VLC's internal debug/message log"
+      operations:
+        - "Open Messages log dialog via Tools > Messages (Ctrl+M)"
+        - "Set log verbosity level (0=errors, 1=warnings, 2=debug)"
+        - "Clear the message log"
+        - "Save the message log contents to a file"
+    VLMConfiguration:
+      description: "VideoLAN Manager for multi-channel streaming/VOD"
+      operations:
+        - "Open VLM Configuration dialog via Tools > VLM Configuration"
+        - "Create a new broadcast VLM media entry"
+        - "Create a new VOD (video-on-demand) VLM media entry"
+        - "Create a scheduled VLM entry with repeat interval"
+        - "Configure VLM media input (file, network, capture)"
+        - "Configure VLM media output (stream destination)"
+        - "Start a VLM broadcast"
+        - "Stop a VLM broadcast"
+        - "Pause/resume a VLM broadcast"
+        - "Load a VLM configuration from a .vlm file"
+        - "Save the current VLM configuration to a .vlm file"
+        - "Control VLM via Telnet interface at port 4212"
+    ProgramGuide:
+      description: "Electronic program guide for DVB broadcasts"
+      operations:
+        - "Open Program Guide via Tools > Program Guide"
+        - "Browse EPG channel listing"
+        - "View program schedule for a selected channel"
+    PreferencesInterface:
+      description: "Interface preferences panel settings"
+      operations:
+        - "Open Preferences dialog via Tools > Preferences (Ctrl+P)"
+        - "Switch to Simple preferences view"
+        - "Switch to Advanced (All) preferences view"
+        - "Set VLC interface language"
+        - "Select interface skin/theme (native OS or custom skin)"
+        - "Load a custom .vlt skin file"
+        - "Configure behavior on startup (resume, open last file, etc.)"
+        - "Configure playlist behavior (enqueue vs replace)"
+        - "Set default media directory for file open dialog"
+    PreferencesAudio:
+      description: "Audio preferences panel settings"
+      operations:
+        - "Select audio output module in Preferences > Audio"
+        - "Set default audio device in Preferences > Audio"
+        - "Enable or disable audio normalization"
+        - "Configure replay gain mode (track, album, none)"
+        - "Set default visualizations in Preferences"
+        - "Adjust audio output buffer size (latency)"
+    PreferencesVideo:
+      description: "Video preferences panel settings"
+      operations:
+        - "Select video output module in Preferences > Video"
+        - "Enable hardware-accelerated video decoding"
+        - "Set default fullscreen video output display"
+        - "Configure deinterlacing mode in Preferences"
+        - "Set default display aspect ratio in Preferences"
+        - "Enable or disable video on top"
+        - "Set snapshot save directory"
+        - "Set snapshot file format (PNG, JPEG)"
+    PreferencesSubtitles:
+      description: "Subtitles/OSD preferences panel settings"
+      operations:
+        - "Set default subtitle font family in Preferences > Subtitles/OSD"
+        - "Set default subtitle font size"
+        - "Set default subtitle text color"
+        - "Set default subtitle outline color"
+        - "Set default subtitle encoding/character set"
+        - "Enable or disable on-screen display (OSD) messages"
+        - "Configure OSD transparency level"
+    PreferencesInputCodecs:
+      description: "Input/Codecs preferences panel settings"
+      operations:
+        - "Configure input caching values (file, network, disc) in Preferences > Input/Codecs"
+        - "Select preferred hardware decoder (DXVA2, D3D11VA, VAAPI, VideoToolbox)"
+        - "Set default network access cache"
+        - "Configure RTP/RTSP timeout and retry settings"
+        - "Select preferred demuxer for ambiguous formats"
+        - "Enable or disable access to Blu-ray menus"
+    PreferencesHotkeys:
+      description: "Hotkeys preferences panel for customizing keyboard shortcuts"
+      operations:
+        - "Navigate to Preferences > Hotkeys panel"
+        - "Search for a specific hotkey action"
+        - "Reassign a hotkey by double-clicking and pressing new key"
+        - "Clear/remove a hotkey assignment"
+        - "Reset all hotkeys to factory defaults"
+
+ViewAndInterface:
+  description: "Interface layout, panels visibility, minimal view, fullscreen interface, toolbar customization, skins, and display modes"
+  subcategories:
+    InterfaceLayout:
+      description: "Showing and hiding interface panels and views"
+      operations:
+        - "Show or hide the Playlist panel (View > Playlist)"
+        - "Enable docked playlist view (playlist below video)"
+        - "Enable undocked/floating playlist view"
+        - "Show or hide the Advanced Controls bar (View > Advanced Controls)"
+        - "Show or hide the status bar"
+        - "Enable Minimal Interface mode (Ctrl+H)"
+        - "Exit Minimal Interface to return to full controls"
+    FullscreenInterface:
+      description: "Fullscreen controller and interface"
+      operations:
+        - "Show fullscreen controller on mouse hover during fullscreen"
+        - "Pin the fullscreen controller to keep it visible"
+        - "Hide the fullscreen controller"
+    CustomizeInterface:
+      description: "Customizing the toolbar and control layout"
+      operations:
+        - "Open Customize Interface dialog (View > Customize Interface)"
+        - "Add a button to the main toolbar via drag-and-drop"
+        - "Remove a button from the toolbar"
+        - "Drag and reorder toolbar buttons"
+        - "Reset the toolbar to its default layout"
+    AddInterface:
+      description: "Loading additional alternative interface modules"
+      operations:
+        - "Add Web Interface via View > Add Interface > Web Interface"
+        - "Add ncurses text-mode interface (Linux/macOS)"
+        - "Add Remote Control (RC) interface"
+        - "Add Telnet interface"
+        - "Add Gesture control interface"
+    DisplayModes:
+      description: "Window display and rendering modes"
+      operations:
+        - "Toggle Always on Top window mode (Video menu)"
+        - "Toggle time display between elapsed and remaining time (click time label)"
+        - "Show time remaining instead of time elapsed"
+        - "Enable compact/minimal window mode"
+
+NetworkAndStreaming:
+  description: "Network URL playback, local network discovery (UPnP/DLNA/SMB), and Chromecast casting output"
+  subcategories:
+    OpenNetworkURL:
+      description: "Playing media directly from network sources"
+      operations:
+        - "Open Media > Open Network Stream dialog (Ctrl+N)"
+        - "Enter and play an HTTP video/audio stream URL"
+        - "Enter and play an RTSP camera stream URL"
+        - "Enter and play an HLS (M3U8) live stream"
+        - "Enter and play an MPEG-DASH adaptive stream"
+        - "Enter and play an MMS video stream URL"
+        - "Enter and play an RTMP stream URL"
+        - "Enter and play an FTP-hosted media file"
+        - "Enter and play a file from an SMB/Windows network share path"
+    LocalNetworkDiscovery:
+      description: "Browsing and playing from local network media servers"
+      operations:
+        - "Browse UPnP/DLNA media servers in Playlist > Local Network"
+        - "Browse Windows network shares (SMB) in the Playlist panel"
+        - "Play media from a discovered UPnP/DLNA server"
+        - "Stream from a local Icecast radio server URL"
+        - "Access a SAP-announced streaming session"
+    ChromecastOutput:
+      description: "Casting video to Chromecast and compatible devices"
+      operations:
+        - "Select Chromecast as the playback renderer/output device"
+        - "Cast the currently playing video to a Chromecast device"
+        - "Stop casting and return playback to local output"
+    IPTVAndPodcasts:
+      description: "IPTV playlist and podcast playback"
+      operations:
+        - "Add an IPTV M3U/M3U8 playlist as a network stream"
+        - "Subscribe to a podcast RSS URL in the Media Library"
+        - "Refresh a podcast feed to get new episodes"
+        - "Play a podcast episode from the Media Library"
+        - "Download a podcast episode for offline playback"
+
+AdvancedFeatures:
+  description: "Power-user and developer features: command line, Teletext, disc menus, DVB/TV, alternative interfaces, hardware acceleration, and help"
+  subcategories:
+    CommandLine:
+      description: "Running VLC from a terminal with command-line options"
+      operations:
+        - "Launch VLC from the terminal with a file path as argument"
+        - "Use --play-and-exit flag to quit VLC after playback ends"
+        - "Use --fullscreen flag to start playback in fullscreen"
+        - "Use --no-video flag for audio-only playback mode"
+        - "Use --sout '#transcode{...}:...' to configure stream output from CLI"
+        - "Use --sub-file=<path> to load an external subtitle file from CLI"
+        - "Use --rate=<value> to set playback speed from CLI"
+        - "Use --start-time=<seconds> and --stop-time=<seconds> for timed playback"
+        - "Use --no-osd to disable on-screen display messages"
+        - "Use --intf rc to launch VLC with remote control interface"
+        - "Use vlc --help to display all available command-line options"
+    Teletext:
+      description: "Viewing teletext on live DVB broadcasts"
+      operations:
+        - "Enable teletext display while watching a DVB channel"
+        - "Navigate to a specific teletext page by number"
+        - "Use arrow keys to navigate teletext sub-pages"
+        - "Enable transparent teletext overlay on top of video"
+        - "Disable teletext"
+    DiscMenus:
+      description: "Interacting with DVD and Blu-ray disc menus"
+      operations:
+        - "Navigate the DVD main menu with arrow keys"
+        - "Activate a DVD menu button by pressing Enter"
+        - "Return to the DVD root/title menu"
+        - "Access the DVD title menu"
+        - "Navigate a Blu-ray disc top menu"
+        - "Navigate a Blu-ray BD-J interactive Java menu"
+        - "Skip disc menu and go directly to main title"
+    DVBAndLiveTV:
+      description: "Live TV and DVB tuner operations"
+      operations:
+        - "Open a DVB-T (terrestrial) tuner device"
+        - "Open a DVB-C (cable) tuner device"
+        - "Open a DVB-S (satellite) tuner device"
+        - "Set DVB tuner frequency and bandwidth"
+        - "Select a DVB channel/service by number"
+        - "Record a live DVB stream to a file"
+        - "Access EPG (Electronic Program Guide) for the tuner"
+    HardwareAndPerformance:
+      description: "Hardware acceleration and performance tuning"
+      operations:
+        - "Enable DXVA2 hardware video decoding (Windows)"
+        - "Enable D3D11VA hardware video decoding (Windows)"
+        - "Enable VAAPI hardware video decoding (Linux)"
+        - "Enable VideoToolbox (VT) hardware decoding (macOS)"
+        - "Enable zero-copy GPU rendering pipeline"
+        - "Disable hardware decoding and fall back to software"
+        - "Enable GPU-based post-processing"
+    AlternativeInterfaces:
+      description: "Non-GUI control interfaces for VLC"
+      operations:
+        - "Control VLC via Telnet interface (default port 4212)"
+        - "Control VLC via RC (Remote Control) named pipe interface"
+        - "Control VLC via ncurses text interface in a terminal"
+        - "Send REST API commands to VLC via HTTP interface"
+        - "Use libVLC SDK to embed VLC playback in a third-party application"
+    HelpAndAbout:
+      description: "Help documentation, update checking, and application info"
+      operations:
+        - "Open VLC Help documentation (Help > Help, F1)"
+        - "Check for VLC software updates (Help > Check for Updates)"
+        - "View the About VLC dialog with version and credits"
+        - "View the VLC license text (GPLv2)"
+        - "View acknowledgements and third-party library credits"

@@ -1,0 +1,198 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36" version="29.6.1">
+  <diagram name="State-Hook Pipeline" id="0">
+    <mxGraphModel dx="1763" dy="1012" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1100" math="0" shadow="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontStyle=1;fontColor=#1e3a5f;" value="State-Hook Synthesis Pipeline" vertex="1">
+          <mxGeometry height="38" width="940" x="480" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="in1" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;shadow=1;fontSize=11;" value="&lt;b&gt;instructions.json&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[{instruction, source_file}, ...]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="65" width="185" x="280" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="in2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;shadow=1;fontSize=11;" value="&lt;b&gt;software&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;drawio / vlc / vscode&lt;br&gt;gimp / thunderbird / libreoffice&lt;/font&gt;" vertex="1">
+          <mxGeometry height="62" width="185" x="280" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;strokeColor=#0d2137;fontSize=12;shadow=1;arcSize=12;" value="&lt;font color=&quot;#ffffff&quot;&gt;&lt;b&gt;state-hook-synthesizer&lt;/b&gt;&lt;br&gt;Controller / Orchestrator&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;manages all information flow · no code gen&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="250" x="630" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="pf" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;shadow=1;" value="&lt;b&gt;Pre-Flight&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;§4.3 feasibility pre-screen&lt;br&gt;load notes/&lt;software&gt;.md&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="250" x="630" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="gen" parent="1" style="swimlane;startSize=28;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;arcSize=5;shadow=1;" value="Generation Phase" vertex="1">
+          <mxGeometry height="155" width="760" x="250" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="gen" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;shadow=1;" value="&lt;b&gt;Verifier-Agent  [GEN]&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;reads state_catalog.md&lt;br&gt;→ 01_verifier.py + CHECKPOINTS list&lt;br&gt;STATUS: ok | unverifiable&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="330" x="18" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="gen" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;shadow=1;" value="&lt;b&gt;Pass-Agent  [GEN]&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;reads SOFTWARE API NOTES&lt;br&gt;→ 02_pass.js / .xml / .py&lt;br&gt;STATUS: ok | partial | impossible&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="330" x="412" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="gen" source="s1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=9;fontStyle=2;dashed=1;" target="s2" value="checkpoint_names">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;shadow=1;" value="&lt;b&gt;Stage 2.5 — Static Pre-check&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;channel_a_static(verifier.py)&lt;br&gt;syntax · import · CHECKPOINTS shape&lt;/font&gt;" vertex="1">
+          <mxGeometry height="65" width="270" x="310" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="inj" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;shadow=1;" value="&lt;b&gt;Stage 4 — State Injection&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;run pass code on live software&lt;br&gt;capture PRE.json → PASS.json&lt;br&gt;structural | fixable error class&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="275" x="625" y="448" as="geometry" />
+        </mxCell>
+        <mxCell id="sw" parent="1" style="swimlane;startSize=26;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=13;arcSize=5;shadow=1;" value="Live Software" vertex="1">
+          <mxGeometry height="105" width="680" x="240" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="sw1" parent="sw" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="drawio&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;CDP :9222&lt;/font&gt;" vertex="1">
+          <mxGeometry height="48" width="110" x="15" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="sw2" parent="sw" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="VLC&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;HTTP :8080&lt;/font&gt;" vertex="1">
+          <mxGeometry height="48" width="110" x="140" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="sw3" parent="sw" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Thunderbird&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Marionette :2828&lt;/font&gt;" vertex="1">
+          <mxGeometry height="48" width="110" x="265" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="sw4" parent="sw" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="GIMP 3.x&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Script-Fu TCP&lt;/font&gt;" vertex="1">
+          <mxGeometry height="48" width="110" x="390" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="sw5" parent="sw" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="VSCode&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;CDP :9222&lt;/font&gt;" vertex="1">
+          <mxGeometry height="48" width="110" x="515" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="pre" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;shadow=1;" value="PRE.json" vertex="1">
+          <mxGeometry height="50" width="95" x="955" y="452" as="geometry" />
+        </mxCell>
+        <mxCell id="pass" parent="1" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;shadow=1;fontStyle=1;" value="&lt;b&gt;PASS.json&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="95" x="955" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="rl" parent="1" style="swimlane;startSize=36;fillColor=#f3e5f5;strokeColor=#9673a6;fontStyle=1;fontSize=14;arcSize=4;shadow=1;" value="Mutual Adversarial Review Loop" vertex="1">
+          <mxGeometry height="880" width="780" x="1100" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="rl_sub" parent="rl" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=11;fontStyle=2;fontColor=#9673a6;" value="Round 1 … max_revisions (default: 3)" vertex="1">
+          <mxGeometry height="22" width="440" x="170" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="vr" parent="rl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;shadow=1;" value="&lt;b&gt;Verifier-Agent  [REVIEW]&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Receives: PASS.json only&lt;br&gt;✗ NOT given: pass code&lt;br&gt;✗ NOT given: verifier.py&lt;br&gt;&lt;br&gt;→ Is PASS state correct &amp;amp; complete?&lt;br&gt;Output: PASS_STATE_OK | critique&lt;/font&gt;" vertex="1">
+          <mxGeometry height="145" width="262" x="28" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="ib" parent="rl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;shadow=1;dashed=1;dashPattern=6 3;strokeWidth=2;" value="&lt;b&gt;INFORMATION&lt;br&gt;BARRIER&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;controller mediates all data&lt;br&gt;agents cannot see each other&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="180" x="69" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="pr" parent="rl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;shadow=1;" value="&lt;b&gt;Pass-Agent  [REVIEW]&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Receives: PASS.json + verifier.py&lt;br&gt;✗ NOT given: pass code&lt;br&gt;&lt;br&gt;→ Are checkpoints correct?&lt;br&gt;→ Expected values match?&lt;br&gt;Output: VERIFIER_OK | critique&lt;/font&gt;" vertex="1">
+          <mxGeometry height="155" width="262" x="28" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="vrev" parent="rl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;shadow=1;" value="&lt;b&gt;Verifier-Agent  [REVISE]&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;fix checkpoints from critique&lt;br&gt;→ 01_verifier_revN.py&lt;br&gt;adopt if score improves&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="280" x="420" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ad" parent="rl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;shadow=1;" value="&lt;b&gt;Anti-Drift Guard&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;grep: &#39;inferred from task&#39;&lt;br&gt;grep: &#39;always return True&#39;&lt;br&gt;→ reject revision if hit&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="280" x="420" y="228" as="geometry" />
+        </mxCell>
+        <mxCell id="prev" parent="rl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;shadow=1;" value="&lt;b&gt;Pass-Agent  [REVISE]&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;fix pass code from critique&lt;br&gt;→ 02_pass_revN.js&lt;br&gt;re-runs Stage 4 injection&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="280" x="420" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="dec" parent="rl" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f0a30a;strokeColor=#BD7000;fontColor=#000000;fontSize=11;shadow=1;" value="Both OK?&lt;br&gt;OR max rounds?&lt;br&gt;OR deadlock?" vertex="1">
+          <mxGeometry height="100" width="200" x="200" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="score" parent="rl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;shadow=1;" value="&lt;b&gt;Quality Score&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;live:  score = pass_cp_score&lt;br&gt;llm:   score = 0.75·pass + 0.25·iso&lt;br&gt;trivial penalty: −0.3 per CP&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="250" x="460" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="st_ok" parent="rl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;fontStyle=1;" value="ok" vertex="1">
+          <mxGeometry height="35" width="95" x="28" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="st_partial" parent="rl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontStyle=1;" value="partial" vertex="1">
+          <mxGeometry height="35" width="95" x="133" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="st_infeas" parent="rl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;fontStyle=1;" value="infeasible" vertex="1">
+          <mxGeometry height="35" width="110" x="238" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="st_impos" parent="rl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;fontStyle=1;" value="impossible" vertex="1">
+          <mxGeometry height="35" width="110" x="358" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="promo" parent="rl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00897b;strokeColor=#005f56;fontColor=#ffffff;fontSize=11;shadow=1;" value="&lt;b&gt;Auto-Promote&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;score ≥ 0.7&lt;br&gt;→ synthesized/&lt;task_id&gt;.py&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="490" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="mem" parent="rl" style="shape=note;size=12;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;shadow=1;" value="§12 Memory Update&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;new bugs → notes/&lt;software&gt;.md&lt;/font&gt;" vertex="1">
+          <mxGeometry height="52" width="210" x="490" y="815" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="rl" source="vr" style="edgeStyle=orthogonalEdgeStyle;rounded=1;" target="ib" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="rl" source="ib" style="edgeStyle=orthogonalEdgeStyle;rounded=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" target="pr" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="rl" source="pr" style="elbow=vertical;rounded=1;fontSize=9;fontStyle=1;strokeColor=#b85450;fontColor=#b85450;" target="vrev" value="verifier critique">
+          <mxGeometry relative="1" x="0.2075" y="-5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="rl" source="vr" style="elbow=vertical;rounded=1;fontSize=9;fontStyle=1;strokeColor=#b85450;fontColor=#b85450;" target="prev" value="pass state critique">
+          <mxGeometry relative="1" x="0.1348" y="5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="rl" source="vrev" style="edgeStyle=orthogonalEdgeStyle;rounded=1;" target="ad" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="rl" source="ad" style="edgeStyle=orthogonalEdgeStyle;rounded=1;" target="dec" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="rl" source="prev" style="edgeStyle=orthogonalEdgeStyle;rounded=1;" target="dec" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="rl" source="dec" style="edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;fontStyle=1;" target="score" value="YES">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="rl" source="dec" style="edgeStyle=orthogonalEdgeStyle;rounded=1;" target="st_ok" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="rl" source="score" style="edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=9;fontStyle=2;" target="promo" value="score ≥ 0.7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="rl" source="promo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;dashed=1;" target="mem" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" edge="1" parent="rl" source="dec" style="edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=9;fontStyle=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#9673a6;fontColor=#9673a6;" target="vr" value="NO — next round">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="645" />
+              <mxPoint x="60" y="155" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="in1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;" target="ctrl" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="in2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;" target="ctrl" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="590" y="196" />
+              <mxPoint x="590" y="108" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="ctrl" style="edgeStyle=orthogonalEdgeStyle;rounded=1;" target="pf" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="pf" style="edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=10;fontStyle=2;" target="gen" value="per task">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="s1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=9;fontStyle=2;" target="sc" value="01_verifier.py">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="s2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=9;fontStyle=2;" target="inj" value="02_pass code">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="sc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;" target="inj" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="inj" style="edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=9;fontStyle=2;endArrow=open;startArrow=open;startFill=0;endFill=0;" target="sw" value="execute / capture state">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="inj" style="edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=9;dashed=1;fontStyle=2;" target="pre" value="PRE">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="inj" style="edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=9;fontStyle=2;" target="pass" value="PASS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="pass" style="edgeStyle=orthogonalEdgeStyle;rounded=1;fontSize=9;fontStyle=2;strokeColor=#9673a6;fontColor=#9673a6;" target="rl" value="enters review loop">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

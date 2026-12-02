@@ -1,0 +1,11 @@
+CUA-SEE
+Self-Evolving Evaluation Environments for Computer-Use Agents
+
+Derived from the OS-Gym research implementation, which builds on OSWorld
+(https://github.com/xlang-ai/OSWorld).
+Retained upstream copyright: Copyright 2024 XLANG NLP Lab.
+The Apache License, Version 2.0, is provided in LICENSE.
+
+Changes include extraction of evaluation-evolution components, synthetic
+examples, provider-neutral configuration, removal of machine-specific paths,
+and rewritten project documentation.

@@ -1,0 +1,882 @@
+# Feature Taxonomy: Thunderbird
+# Scope: full
+# Generated: 2026-06-26
+# Sources:
+#   - https://en.wikipedia.org/wiki/Mozilla_Thunderbird
+#   - https://support.mozilla.org/en-US/products/thunderbird/email-and-messaging
+#   - https://support.mozilla.org/en-US/kb/new-thunderbird-desktop
+#   - https://support.mozilla.org/en-US/kb/new-thunderbird-115-supernova
+#   - https://support.mozilla.org/en-US/kb/openpgp-thunderbird-howto-and-faq
+#   - https://support.mozilla.org/en-US/kb/organize-your-messages-using-filters
+#   - https://support.mozilla.org/en-US/kb/global-search
+#   - https://support.mozilla.org/en-US/kb/how-subscribe-news-feeds-and-blogs
+#   - https://support.mozilla.org/en-US/kb/instant-messaging-and-chat
+#   - https://support.mozilla.org/en-US/kb/message-tags
+
+Account_Setup_and_Management:
+  description: "Creating, configuring, and managing email, calendar, address book, feed, newsgroup, and chat accounts"
+  subcategories:
+    Email_Account_Setup:
+      description: "Adding and configuring email accounts via IMAP, POP3, SMTP, and Exchange"
+      operations:
+        - "Open Account Hub via File > New > Mail Account on first run"
+        - "Auto-configure a new email account by entering name, address, and password"
+        - "Manually configure IMAP server (hostname, port, SSL/STARTTLS, authentication)"
+        - "Manually configure POP3 server (hostname, port, security, leave-on-server options)"
+        - "Manually configure SMTP outgoing server (hostname, port, security, authentication)"
+        - "Add a Microsoft Exchange (EWS) account in Account Hub"
+        - "Authenticate with OAuth2 for Gmail account"
+        - "Authenticate with OAuth2 for Yahoo / AOL / AT&T account"
+        - "Authenticate with OAuth2 for Microsoft / Outlook account"
+        - "Enable NTLM authentication for an account"
+        - "Set the default email account"
+        - "Remove an existing email account"
+        - "Add a second identity (alias) to an existing account"
+        - "Edit account name, email address, or reply-to address"
+        - "Enable DNS over HTTPS for account connections"
+    SMTP_Server_Management:
+      description: "Managing outgoing SMTP servers shared across accounts"
+      operations:
+        - "Add a new outgoing SMTP server via Account Settings > Outgoing Server (SMTP)"
+        - "Edit an existing SMTP server hostname, port, or security settings"
+        - "Delete an unused SMTP server"
+        - "Set a default SMTP server for an account"
+        - "Test SMTP server connection from Account Settings"
+    Server_and_Sync_Settings:
+      description: "Per-account server behavior, polling intervals, and disk space controls"
+      operations:
+        - "Set server polling interval (check for messages every N minutes)"
+        - "Enable 'Keep messages for this account on this computer' for IMAP offline use"
+        - "Configure IMAP namespace settings"
+        - "Set maximum message size to download for POP3 accounts"
+        - "Enable global inbox for POP3 account"
+        - "Set server connection timeout"
+        - "Limit disk space used by cached messages"
+        - "Set archive folder location for an account"
+        - "Configure Copies & Folders (BCC self, keep sent, drafts location)"
+    Profile_Management:
+      description: "Creating and switching Thunderbird profiles, backing up and restoring data"
+      operations:
+        - "Open the Profile Manager (thunderbird --ProfileManager)"
+        - "Create a new Thunderbird profile"
+        - "Delete an existing profile"
+        - "Export the current profile as a backup"
+        - "Import a profile backup to restore settings and data"
+        - "Export account configuration as QR code for transfer to Android"
+        - "Locate profile folder via Help > Troubleshooting Information"
+    Other_Account_Types:
+      description: "Setting up calendar, address book, newsgroup, feed, and chat accounts"
+      operations:
+        - "Create a CalDAV calendar account via File > New > Calendar (On the Network)"
+        - "Create a CardDAV address book account"
+        - "Configure an LDAP directory server for contact lookup"
+        - "Create an RSS/Atom feed account via File > New > Feed Account"
+        - "Create a newsgroup (NNTP) account via File > New > Other Accounts"
+        - "Create an IRC chat account via File > New > Chat Account"
+        - "Create an XMPP chat account"
+        - "Create a Matrix chat account"
+
+Email_Composition:
+  description: "Writing, formatting, addressing, and sending email messages"
+  subcategories:
+    New_Message_and_Reply:
+      description: "Opening the compose window for new messages, replies, and forwards"
+      operations:
+        - "Open a new message compose window via the +New Message button or Ctrl+N"
+        - "Reply to the current message (reply to sender only) via Ctrl+R"
+        - "Reply to all recipients via Ctrl+Shift+R"
+        - "Forward a message inline via Ctrl+L"
+        - "Forward a message as an attachment"
+        - "Redirect (bounce) a message to a different address"
+        - "Follow up on a message using a template"
+        - "Open a new message compose window from a contact in the Address Book"
+        - "Save a message as a draft via Ctrl+S and continue later"
+        - "Edit a previously saved draft"
+    Addressing:
+      description: "Setting recipients in To, CC, BCC, and Reply-To fields"
+      operations:
+        - "Type a recipient address in the To: field"
+        - "Auto-complete recipient from the Address Book as you type"
+        - "Auto-complete recipient from an LDAP directory"
+        - "Add a CC (carbon copy) recipient"
+        - "Add a BCC (blind carbon copy) recipient"
+        - "Set a custom Reply-To address for a single message"
+        - "Choose the sending identity/account from the From: dropdown"
+        - "Add a recipient from recent contacts"
+        - "Paste multiple addresses into the To: field"
+    Text_Formatting:
+      description: "Applying rich-text and HTML formatting in the message body"
+      operations:
+        - "Toggle between HTML and plain text composition mode"
+        - "Apply bold, italic, or underline via toolbar or keyboard shortcut"
+        - "Change font family and font size"
+        - "Change text color or background highlight color"
+        - "Apply ordered (numbered) or unordered (bullet) list"
+        - "Insert a horizontal rule"
+        - "Insert a table with specified rows and columns"
+        - "Apply paragraph style (heading, body text, preformatted)"
+        - "Apply subscript or superscript formatting"
+        - "Apply strikethrough formatting"
+        - "Increase or decrease text indent level"
+        - "Set text alignment (left, center, right, justify)"
+        - "Edit the raw HTML source of the message body"
+        - "Insert an image into the message body"
+        - "Insert a hyperlink"
+    Attachments:
+      description: "Attaching files and using Filelink for large file sharing"
+      operations:
+        - "Attach a local file via the Attach button or Ctrl+Shift+A"
+        - "Drag and drop a file from the file manager onto the compose window"
+        - "Attach multiple files at once"
+        - "Remove an attached file before sending"
+        - "Use Filelink to upload a large attachment to cloud storage and insert a download link"
+        - "Configure a Filelink storage provider (Dropbox, WeTransfer, Box, etc.)"
+        - "Convert an oversized inline attachment to a Filelink"
+    Signatures_and_Templates:
+      description: "Managing per-account signatures and reusable message templates"
+      operations:
+        - "Create a plain-text signature in Account Settings"
+        - "Create an HTML signature with formatting in Account Settings"
+        - "Attach a signature file (text or HTML) as the account signature"
+        - "Enable or disable signature per-compose window"
+        - "Choose which identity/signature to use from the From field"
+        - "Save a composed message as a template via File > Save As > Template"
+        - "Open an existing template to compose a new message from it"
+        - "Edit or delete an existing message template"
+    Sending_Options:
+      description: "Delivery preferences, receipts, priority, and spell check before send"
+      operations:
+        - "Set message priority (Highest, High, Normal, Low, Lowest)"
+        - "Request a return receipt (read receipt) for outgoing message"
+        - "Request a delivery status notification (DSN)"
+        - "Run spell check before sending via F7 or Tools > Check Spelling"
+        - "Change spell check language for the current message"
+        - "Set character encoding for the outgoing message"
+        - "Schedule message delivery (send later) via File > Send Later"
+        - "Send message via Ctrl+Enter or the Send button"
+
+Email_Reading_and_Navigation:
+  description: "Reading messages, navigating the message list, and controlling the preview pane"
+  subcategories:
+    Message_List:
+      description: "Displaying and interacting with the list of messages in a folder"
+      operations:
+        - "Switch message list between Table View and Card View"
+        - "Sort message list by Date, From, Subject, Size, Tags, or Status"
+        - "Reverse sort order (ascending/descending)"
+        - "Thread messages by conversation (group by subject)"
+        - "Expand or collapse all threads"
+        - "Select a single message with a single click"
+        - "Select multiple messages with Ctrl+click or Shift+click"
+        - "Select all messages in a folder with Ctrl+A"
+        - "Mark a message as read or unread"
+        - "Star (flag) or unstar a message"
+        - "Navigate to next or previous message with arrow keys"
+        - "Navigate to next unread message with N"
+        - "Navigate to next unread thread with T"
+        - "Open a message in a new tab"
+        - "Open a message in a new window with Enter or double-click"
+        - "Customize visible columns in Table View (add, remove, reorder)"
+        - "Switch between Compact, Default, and Relaxed density"
+    Preview_Pane:
+      description: "Controlling the message reading pane layout and display"
+      operations:
+        - "Show the message preview pane in vertical layout (side by side)"
+        - "Show the message preview pane in horizontal layout (below message list)"
+        - "Hide the preview pane (message list only)"
+        - "Resize the preview pane by dragging the split bar"
+        - "View attachment in the preview pane inline"
+        - "Open an attachment from the preview pane"
+        - "Save an attachment to disk"
+        - "Display images in dark mode when OS dark mode is active"
+    Message_Actions:
+      description: "Common per-message operations available from the list or reading pane"
+      operations:
+        - "Archive a message to the Archive folder via A"
+        - "Delete a message to Trash via Delete"
+        - "Permanently delete a message bypassing Trash via Shift+Delete"
+        - "Move a message to a folder via Move To menu"
+        - "Copy a message to a folder via Copy To menu"
+        - "Forward a message to another address"
+        - "Mark a message as junk via J"
+        - "Mark a message as not junk via Shift+J"
+        - "View the full raw message source via Ctrl+U"
+        - "Apply or remove tags using keyboard shortcuts (1–9)"
+        - "Open all URLs in the message body"
+        - "Add message sender to Address Book"
+        - "Create a filter from message sender or subject"
+    Unified_Inbox:
+      description: "Viewing combined messages across all accounts"
+      operations:
+        - "Enable Unified Inbox to see all account inboxes in one view"
+        - "Enable Unified Sent, Drafts, Trash, or Archives folder"
+        - "Switch Folder Mode to Smart Folders, All Folders, Unread Folders, or Favorite Folders"
+        - "Pin a folder as a Favorite via right-click > Add to Favorites"
+        - "View unread message count badges in the Folder pane"
+
+Folder_Management:
+  description: "Creating, organizing, and maintaining folders within email accounts"
+  subcategories:
+    Folder_CRUD:
+      description: "Basic create, rename, delete, and move operations on folders"
+      operations:
+        - "Create a new folder via File > New > Folder"
+        - "Create a new subfolder inside an existing folder"
+        - "Rename a folder via right-click > Rename Folder"
+        - "Delete a folder and its contents via right-click > Delete Folder"
+        - "Move a folder by drag-and-drop in the folder pane"
+        - "Copy a folder to another account"
+    IMAP_Folder_Sync:
+      description: "Subscribing to and synchronizing IMAP server folders"
+      operations:
+        - "Subscribe to an IMAP folder via File > Subscribe"
+        - "Unsubscribe from an IMAP folder"
+        - "Refresh the IMAP folder list from the server"
+        - "Enable offline synchronization for a specific IMAP folder"
+        - "Set synchronization period for offline messages"
+    Folder_Maintenance:
+      description: "Compacting, repairing, and emptying folders"
+      operations:
+        - "Compact a folder to reclaim disk space via right-click > Compact"
+        - "Compact all folders via File > Compact Folders"
+        - "Repair a corrupt folder index"
+        - "Empty the Trash folder"
+        - "Empty the Junk/Spam folder"
+        - "Set folder retention policy (auto-delete messages older than N days)"
+        - "View folder properties (message counts, disk usage)"
+    Folder_Organization:
+      description: "Sorting, reordering, and special folder assignments"
+      operations:
+        - "Drag folders to a custom order in the folder pane"
+        - "Reset folder sort order to default (alphabetical)"
+        - "Designate a folder as the Trash folder for an account"
+        - "Designate a folder as the Junk folder for an account"
+        - "Designate a folder as the Drafts folder for an account"
+        - "Designate a folder as the Templates folder for an account"
+        - "Designate a folder as the Archive folder for an account"
+    Virtual_Folders:
+      description: "Creating and managing saved search folders"
+      operations:
+        - "Create a virtual folder (saved search) via File > New > Saved Search Folder"
+        - "Define search criteria for a virtual folder"
+        - "Choose which accounts/folders a virtual folder searches"
+        - "Edit an existing virtual folder's search criteria"
+        - "Delete a virtual folder"
+        - "Update a virtual folder by running its search"
+
+Filters_and_Rules:
+  description: "Automating message handling through server-side and client-side filter rules"
+  subcategories:
+    Message_Filters:
+      description: "Creating and managing rule-based message filters"
+      operations:
+        - "Open the Message Filters dialog via Tools > Message Filters"
+        - "Create a new filter with a descriptive name"
+        - "Set filter timing to 'Getting New Mail' (automatic on delivery)"
+        - "Set filter timing to 'Manually Run'"
+        - "Set filter timing to 'After Sending'"
+        - "Set filter timing to 'After Archiving'"
+        - "Set filter to run before junk classification"
+        - "Set filter to run after junk classification"
+        - "Add a filter condition: match on Subject field"
+        - "Add a filter condition: match on From address"
+        - "Add a filter condition: match on To or CC address"
+        - "Add a filter condition: match on message body"
+        - "Add a filter condition: match on date range"
+        - "Add a filter condition: match on message size"
+        - "Add a filter condition: match on Has Attachment"
+        - "Add a filter condition: match on message status (read, starred, etc.)"
+        - "Add a filter condition: match on tags"
+        - "Add a filter condition: match on custom/arbitrary header"
+        - "Add a filter condition: match on Junk Status"
+        - "Set multiple conditions with Match All (AND) logic"
+        - "Set multiple conditions with Match Any (OR) logic"
+        - "Add a filter action: Move message to folder"
+        - "Add a filter action: Copy message to folder"
+        - "Add a filter action: Delete message"
+        - "Add a filter action: Mark as read"
+        - "Add a filter action: Mark as unread"
+        - "Add a filter action: Add a tag"
+        - "Add a filter action: Set message priority"
+        - "Add a filter action: Set junk status"
+        - "Add a filter action: Forward to email address"
+        - "Add a filter action: Reply using a template"
+        - "Add a filter action: Star (flag) the message"
+        - "Add a filter action: Stop filter execution"
+        - "Enable or disable a filter with the checkbox in the filters list"
+        - "Edit an existing filter"
+        - "Delete a filter"
+        - "Reorder filters by dragging"
+        - "Run a filter manually on a folder via 'Run Now'"
+        - "Create a filter from an open message via Message > Create Filter From Message"
+    Junk_Mail_Controls:
+      description: "Training and tuning the adaptive spam/junk filter"
+      operations:
+        - "Mark a message as junk to train the Bayesian filter"
+        - "Mark a message as not junk to correct the filter"
+        - "Enable adaptive junk filter for an account via Account Settings > Junk Settings"
+        - "Configure junk filter to move junk to Junk folder automatically"
+        - "Configure junk filter to delete junk automatically after N days"
+        - "Whitelist senders in the personal address book from junk filtering"
+        - "Block a sender via right-click > Block Sender"
+        - "Reset junk training data"
+        - "Enable server-side junk filtering (SpamAssassin integration)"
+
+Address_Book_and_Contacts:
+  description: "Managing personal contacts, mailing lists, CardDAV sync, and LDAP directories"
+  subcategories:
+    Contact_Management:
+      description: "Creating, editing, and organizing individual contacts"
+      operations:
+        - "Open the Address Book via the Spaces toolbar or Ctrl+Shift+B"
+        - "Create a new contact via the New Contact button"
+        - "Fill in contact fields: first name, last name, display name, nickname"
+        - "Add one or more email addresses to a contact"
+        - "Add phone numbers (work, home, mobile, fax) to a contact"
+        - "Add a mailing address (street, city, state, ZIP, country) to a contact"
+        - "Add a birthday, anniversary, or custom date to a contact"
+        - "Add a website URL and instant messaging handles to a contact"
+        - "Add a contact photo or avatar"
+        - "Add free-form notes to a contact"
+        - "Edit an existing contact"
+        - "Delete a contact"
+        - "Search contacts by name, email, or phone"
+        - "Copy a contact as vCard data to the clipboard"
+        - "Add message sender to Address Book directly from the message header"
+    Mailing_Lists:
+      description: "Creating and managing mailing lists (contact groups)"
+      operations:
+        - "Create a new mailing list within an address book"
+        - "Add contacts to a mailing list"
+        - "Remove a contact from a mailing list"
+        - "Rename a mailing list"
+        - "Delete a mailing list"
+        - "Send an email to all members of a mailing list"
+    Address_Book_Organization:
+      description: "Managing multiple address books and syncing with external directories"
+      operations:
+        - "Create a new local address book"
+        - "Delete a local address book"
+        - "Add a CardDAV address book account"
+        - "Sync contacts from a CardDAV server"
+        - "Configure an LDAP directory server for auto-complete lookup"
+        - "Search an LDAP directory during compose"
+        - "View all contacts in a tabular view"
+        - "Sort contacts by name, email, or last modified date"
+        - "Switch address book view between list and card view"
+    Import_Export_Contacts:
+      description: "Importing and exporting contact data in various formats"
+      operations:
+        - "Import contacts from a CSV file via Tools > Import"
+        - "Import contacts from an LDIF file"
+        - "Import contacts from a vCard (.vcf) file"
+        - "Export address book as CSV via Tools > Export"
+        - "Export address book as LDIF"
+        - "Export address book as vCard"
+
+Calendar:
+  description: "Managing calendars, events, tasks, and reminders with CalDAV and ICS support"
+  subcategories:
+    Calendar_Setup:
+      description: "Creating and connecting calendars"
+      operations:
+        - "Create a new local (on this computer) calendar"
+        - "Add a CalDAV network calendar via File > New > Calendar > On the Network"
+        - "Connect to Google Calendar using the built-in OAuth2 flow"
+        - "Subscribe to a read-only public calendar via ICS URL"
+        - "Add a holiday calendar (national or regional) via a community ICS feed"
+        - "Set calendar name, color, and description"
+        - "Show or hide a calendar using the checkbox in the calendar pane"
+        - "Delete a calendar"
+        - "Export a calendar as an ICS file"
+        - "Import an ICS file into a calendar"
+    Event_Management:
+      description: "Creating, editing, and deleting calendar events"
+      operations:
+        - "Create a new event by clicking on a time slot in Day or Week view"
+        - "Create a new event via File > New > Event or the +New Event button"
+        - "Set event title, location, description, and URL"
+        - "Set event start and end date and time"
+        - "Create an all-day event"
+        - "Set event category for color coding"
+        - "Set event privacy to Public or Private"
+        - "Set event status to Tentative, Confirmed, or Cancelled"
+        - "Edit an existing event by double-clicking it"
+        - "Delete an event"
+        - "Drag an event to reschedule it in the calendar grid"
+        - "Resize an event in Week or Day view to change its duration"
+    Recurring_Events:
+      description: "Configuring repeating event patterns"
+      operations:
+        - "Set an event to recur daily"
+        - "Set an event to recur weekly on specified days"
+        - "Set an event to recur monthly by day of month or day of week"
+        - "Set an event to recur yearly"
+        - "Set a custom recurrence pattern with interval"
+        - "Set a recurrence end date or maximum occurrence count"
+        - "Edit only one occurrence of a recurring event"
+        - "Edit all occurrences of a recurring event"
+        - "Delete a single occurrence of a recurring event"
+        - "Delete all future occurrences of a recurring event"
+    Reminders_and_Invitations:
+      description: "Setting alarms and handling meeting invitations"
+      operations:
+        - "Add an email or popup alarm reminder to an event"
+        - "Set alarm lead time (minutes, hours, or days before event)"
+        - "Add multiple reminders to a single event"
+        - "Dismiss a reminder popup when it fires"
+        - "Snooze a reminder popup"
+        - "Invite attendees by adding their email addresses to an event"
+        - "Send a meeting invitation email (iMIP) to attendees"
+        - "Accept a received meeting invitation (Accept, Decline, or Tentative)"
+        - "Update attendance status on an existing invitation"
+        - "View attendee RSVP status on an organized event"
+    Calendar_Views:
+      description: "Navigating the calendar interface"
+      operations:
+        - "Switch to Day view"
+        - "Switch to Week view"
+        - "Switch to Multiweek view"
+        - "Switch to Month view"
+        - "Navigate to today via the Today button"
+        - "Navigate forward or backward by period using arrow buttons"
+        - "Click a date in the mini-month panel to jump to that day"
+        - "See blue dots on dates with events in the mini-month"
+        - "Use the Agenda panel to see upcoming events in list format"
+
+Tasks:
+  description: "Creating, managing, and syncing to-do tasks using Thunderbird's built-in task manager (CalDAV-backed)"
+  subcategories:
+    Task_CRUD:
+      description: "Creating, editing, and deleting tasks"
+      operations:
+        - "Open the Tasks space from the Spaces toolbar"
+        - "Create a new task via the +New Task button or File > New > Task"
+        - "Set task title, start date, and due date"
+        - "Set task priority level: None, Low, Normal, or High"
+        - "Set task percentage complete (0–100%)"
+        - "Add a description or notes to a task"
+        - "Assign a task to a specific calendar"
+        - "Edit an existing task by double-clicking it"
+        - "Delete a task"
+        - "Mark a task as complete by checking its checkbox"
+        - "Undo task deletion"
+    Recurring_Tasks:
+      description: "Configuring repeating task schedules"
+      operations:
+        - "Set a task to recur daily"
+        - "Set a task to recur weekly on specified weekdays"
+        - "Set a task to recur monthly"
+        - "Set a recurrence end date or count limit for a task"
+        - "Edit all occurrences of a recurring task"
+        - "Delete all future occurrences of a recurring task"
+    Task_Reminders_and_Sync:
+      description: "Setting alarms and synchronizing tasks with external services"
+      operations:
+        - "Add a popup or email reminder alarm to a task"
+        - "Set alarm lead time before task due date"
+        - "Dismiss a task reminder popup"
+        - "Sync tasks via CalDAV server"
+        - "Sync Google Tasks via the Provider for Google Calendar add-on"
+        - "Filter task list by status: All, Incomplete, or Completed"
+        - "Sort tasks by due date, priority, or title"
+
+Tags_and_Labels:
+  description: "Applying color-coded tags and stars to messages for visual organization"
+  subcategories:
+    Applying_Tags:
+      description: "Tagging messages and using starred messages"
+      operations:
+        - "Apply the 'Important' tag (Tag 1) with keyboard shortcut 1"
+        - "Apply the 'Work' tag (Tag 2) with keyboard shortcut 2"
+        - "Apply the 'Personal' tag (Tag 3) with keyboard shortcut 3"
+        - "Apply the 'To Do' tag (Tag 4) with keyboard shortcut 4"
+        - "Apply the 'Later' tag (Tag 5) with keyboard shortcut 5"
+        - "Apply any tag via Message > Tag menu"
+        - "Apply any tag via right-click > Tag"
+        - "Remove all tags from a message via Message > Tag > Remove All Tags"
+        - "Star (flag) a message by clicking the star column or pressing S"
+        - "Remove a star from a message"
+        - "Apply a tag via a message filter action"
+    Managing_Tags:
+      description: "Creating, editing, and deleting custom tags"
+      operations:
+        - "Open tag management via Edit > Tags > Manage Tags (or Preferences)"
+        - "Create a new custom tag with a name"
+        - "Assign a color to a new or existing tag"
+        - "Rename an existing tag"
+        - "Delete a custom tag"
+        - "View all messages with a specific tag using the Quick Filter bar"
+        - "Search for messages with a specific tag using Advanced Search"
+
+Security_and_Privacy:
+  description: "Encrypting messages, verifying identities, managing certificates, and controlling privacy"
+  subcategories:
+    OpenPGP:
+      description: "End-to-end email encryption and signing using OpenPGP/GnuPG"
+      operations:
+        - "Generate a new personal OpenPGP key pair via Account Settings > End-to-End Encryption"
+        - "Set key size (2048 or 4096-bit RSA, or ECC) and expiry date during generation"
+        - "Import a personal OpenPGP key from a backup file"
+        - "Export and back up your personal OpenPGP secret key"
+        - "Assign an OpenPGP personal key to an email account identity"
+        - "Import a correspondent's public key from an email attachment"
+        - "Discover a correspondent's public key via WKD protocol lookup"
+        - "Search for a public key on the keys.openpgp.org keyserver"
+        - "Configure a custom keyserver URL"
+        - "Accept a public key to allow encryption to that contact"
+        - "Revoke acceptance of a correspondent's public key"
+        - "Encrypt an outgoing message using OpenPGP"
+        - "Sign an outgoing message digitally using OpenPGP"
+        - "Enable 'Encrypt by default' for an account"
+        - "Enable 'Sign by default' for an account"
+        - "Disable encrypted subject line per-message (v91+)"
+        - "Attach your own public key automatically to signed messages"
+        - "Decrypt a received OpenPGP-encrypted message"
+        - "Verify the digital signature on a received message"
+        - "View key fingerprint and acceptance details for a key"
+        - "Detect and warn about counterfeit/suspect keys"
+        - "Use alias key mechanism to encrypt to a group address"
+        - "Configure external GnuPG for hardware tokens / smartcards"
+        - "Set a Primary Password to protect stored private keys"
+        - "View PGP key expiry warning 31 days before expiry"
+    S_MIME:
+      description: "Certificate-based email encryption and signing using S/MIME"
+      operations:
+        - "Obtain an S/MIME personal certificate from a CA (via CSR)"
+        - "Import an S/MIME personal certificate (PKCS#12 file)"
+        - "Assign an S/MIME certificate to an email account identity"
+        - "Sign an outgoing message with S/MIME"
+        - "Encrypt an outgoing message with S/MIME"
+        - "Decrypt a received S/MIME encrypted message"
+        - "Verify an S/MIME digital signature"
+        - "View certificate details and trust chain"
+        - "Manage CA root certificates in the Certificate Manager"
+        - "Export your S/MIME certificate"
+    Privacy_Controls:
+      description: "Controlling remote content, tracking, and connection privacy"
+      operations:
+        - "Block remote images in messages by default"
+        - "Allow remote images for trusted senders"
+        - "Disable JavaScript execution in message display"
+        - "Enable phishing/fraud link detection and warnings"
+        - "Sanitize message media types to prevent exploits"
+        - "Set a Primary Password to protect saved email account passwords"
+        - "Remove saved password for an account via Security > Saved Passwords"
+        - "Enable telemetry opt-out via Privacy & Security settings"
+        - "Configure network proxy settings"
+        - "View and manage TLS/SSL security exceptions"
+
+Search_and_Indexing:
+  description: "Finding messages using global full-text search (Gloda), quick filter, and advanced search"
+  subcategories:
+    Global_Search:
+      description: "Searching across all accounts and folders with the Gloda index"
+      operations:
+        - "Type a search term in the global search box (top toolbar) and press Enter"
+        - "Search for an exact phrase by enclosing terms in quotation marks"
+        - "Search for messages containing multiple independent terms"
+        - "Combine phrase and keyword search (e.g., 'converting \"imap pop\"')"
+        - "View search results in a dedicated search tab"
+        - "Filter search results by Folder in the left facet panel"
+        - "Filter search results by Person (sender or recipient)"
+        - "Filter search results by Account"
+        - "Filter search results by Date using the interactive timeline"
+        - "Filter results to messages sent To Me"
+        - "Include Trash and Junk folders in global search via folder properties"
+        - "Search body of OpenPGP- and S/MIME-encrypted messages (v150+)"
+    Quick_Filter_Bar:
+      description: "Filtering the current folder message list interactively"
+      operations:
+        - "Open the Quick Filter bar via Ctrl+Shift+K or click the funnel icon"
+        - "Filter current folder to show only Unread messages"
+        - "Filter current folder to show only Starred messages"
+        - "Filter current folder to show messages From Contacts only"
+        - "Filter current folder to show messages with specific Tags"
+        - "Filter current folder to show messages with Attachments"
+        - "Type a keyword to filter message subject, sender, and body simultaneously"
+        - "Combine multiple Quick Filter buttons simultaneously"
+        - "Clear all Quick Filter criteria"
+    Advanced_Search:
+      description: "Constructing detailed multi-condition message searches"
+      operations:
+        - "Open Advanced Search dialog via Edit > Find > Search Messages (Ctrl+Shift+F)"
+        - "Select which account or folder to search"
+        - "Add search conditions on Subject, From, To, Date, Size, Body, Attachment, Tags, Status"
+        - "Set AND or OR logic between search conditions"
+        - "Run the advanced search and browse results"
+        - "Save the advanced search result as a Virtual Folder"
+        - "Open a found message in its original folder"
+
+Folder_and_Message_Viewing:
+  description: "Controlling the visual layout, columns, fonts, and density of the Thunderbird interface"
+  subcategories:
+    Layout_Options:
+      description: "Choosing overall window and pane arrangement"
+      operations:
+        - "Switch to Vertical layout (folder pane | message list | preview side-by-side)"
+        - "Switch to Horizontal layout (message list above preview pane)"
+        - "Switch to Wide layout (message list and preview share the right column)"
+        - "Hide the message preview pane entirely"
+        - "Resize panes by dragging the divider bar"
+        - "Toggle the Folder pane visibility"
+        - "Toggle the Message Header pane details (expanded vs. compact)"
+    Message_List_Columns:
+      description: "Customizing columns displayed in Table View"
+      operations:
+        - "Add a column (Date, From, Subject, Size, Tags, Priority, etc.) via the column picker"
+        - "Remove a column from the message list"
+        - "Reorder columns by dragging"
+        - "Resize a column by dragging its header edge"
+        - "Enable horizontal scrolling to view wide Table View content"
+    Appearance_Settings:
+      description: "Fonts, colors, density, and accent color customization"
+      operations:
+        - "Set message display font family and size in Preferences > General > Fonts"
+        - "Set minimum font size for HTML messages"
+        - "Enable or disable default fonts override for HTML messages"
+        - "Choose UI density: Compact, Default, or Relaxed"
+        - "Choose accent color: system default, blue, purple, orange, pink, ink, or teal"
+        - "Enable OS-level dark mode integration"
+        - "Enable Dark Message Mode for message body display"
+        - "Change language/locale in Preferences > General"
+    Toolbar_Customization:
+      description: "Customizing the Unified Toolbar and Spaces toolbar"
+      operations:
+        - "Right-click the Unified Toolbar and choose Customize"
+        - "Drag toolbar buttons to a new position"
+        - "Add buttons to the toolbar from the customization palette"
+        - "Remove a button from the toolbar"
+        - "Reset the toolbar to its default configuration"
+        - "Toggle icon-only or icon-and-label display"
+        - "Navigate toolbar buttons with keyboard (Tab, Arrow keys, Enter)"
+        - "Access folder Modes submenu via the meatball menu (⋯) in folder pane header"
+        - "Toggle total message count or folder size display from the meatball menu"
+    Reading_Preferences:
+      description: "Controlling how messages are rendered and opened"
+      operations:
+        - "Set the message reading pane to open messages with a single click"
+        - "Set messages to be marked as read automatically after N seconds"
+        - "Disable automatic mark-as-read"
+        - "Set reply quoting style (top-posting, bottom-posting, inline)"
+        - "Control whether blocked remote images prompt to load"
+        - "Set character encoding detection preference"
+
+RSS_and_Newsgroups:
+  description: "Subscribing to RSS/Atom feeds and accessing Usenet newsgroups via NNTP"
+  subcategories:
+    RSS_Feeds:
+      description: "Subscribing, reading, and managing RSS and Atom news feeds"
+      operations:
+        - "Create an RSS Feed account via File > New > Feed Account"
+        - "Subscribe to an RSS or Atom feed by pasting its URL in Feed Subscriptions"
+        - "Drag a feed link from a browser onto the Feed account folder"
+        - "Import multiple feeds from an OPML file via Tools > Import > Feed Subscriptions"
+        - "Export all feeds to an OPML file"
+        - "Create a subfolder within the feed account to organize feeds"
+        - "Rename a feed or feed folder"
+        - "Unsubscribe from (delete) a feed"
+        - "Set per-feed automatic update interval"
+        - "Pause updates for a feed by unchecking 'Check for new articles'"
+        - "Manually refresh a feed by clicking 'Get Messages'"
+        - "Read a feed article summary in the message pane"
+        - "Open the full feed article webpage in the message pane (inline)"
+        - "Open a feed article in an external browser"
+        - "Mark all articles in a feed folder as read with Shift+C"
+        - "Apply message filters to incoming feed articles"
+        - "Enable auto-tagging of feed articles from feed category metadata"
+        - "Search feed messages using the Quick Filter bar"
+    Newsgroups_NNTP:
+      description: "Connecting to and reading Usenet newsgroups"
+      operations:
+        - "Create a newsgroup account via File > New > Other Accounts > Newsgroup Account"
+        - "Enter the NNTP server address (e.g., news.mozilla.org)"
+        - "Enable NNTPS (secure newsgroup connection)"
+        - "Browse the list of all newsgroups available on the server"
+        - "Subscribe to a newsgroup from the server list"
+        - "Unsubscribe from a newsgroup"
+        - "Download newsgroup message headers"
+        - "Read newsgroup messages in threaded tree view"
+        - "Post a new message to a newsgroup"
+        - "Reply to a newsgroup message"
+        - "Mark newsgroup messages as read or unread"
+        - "Mark an important newsgroup message with a star"
+        - "Search newsgroup messages using Quick Filter"
+
+Chat_and_Instant_Messaging:
+  description: "Using the built-in chat client for IRC, XMPP, and Matrix messaging"
+  subcategories:
+    Account_Management:
+      description: "Setting up and managing chat protocol accounts"
+      operations:
+        - "Create an XMPP (Jabber) account via File > New > Chat Account"
+        - "Create an IRC account and specify server (e.g., irc.libera.chat)"
+        - "Create a Matrix account and specify homeserver URL"
+        - "Set optional password for IRC nickname reservation"
+        - "Connect a chat account via Tools > Chat Status > Show Accounts"
+        - "Disconnect a chat account"
+        - "Remove a chat account"
+    Messaging_Operations:
+      description: "Sending and receiving messages and managing conversations"
+      operations:
+        - "Open the Chat space from the Spaces toolbar"
+        - "Start a private one-on-one conversation with a contact"
+        - "Join an IRC channel or XMPP multi-user chat room"
+        - "Join a Matrix room"
+        - "Send a text message in a conversation"
+        - "View and scroll chat history"
+        - "Search chat conversation history via global search"
+        - "Leave a channel or group chat"
+        - "Add a contact/buddy to the contact list"
+        - "Block a contact"
+    Status_and_Notifications:
+      description: "Managing presence status and chat notifications"
+      operations:
+        - "Set chat status to Available"
+        - "Set chat status to Away"
+        - "Set chat status to Busy/Do Not Disturb"
+        - "Set chat status to Offline"
+        - "Set a custom status message"
+        - "Configure chat notification sounds and desktop alerts"
+
+Addons_and_Extensions:
+  description: "Installing, managing, and updating Thunderbird extensions and themes"
+  subcategories:
+    Managing_Extensions:
+      description: "Finding, installing, enabling, disabling, and removing extensions"
+      operations:
+        - "Open the Add-ons Manager via the Application menu > Add-ons and Themes"
+        - "Browse recommended extensions in the Recommendations panel"
+        - "Search for an extension by keyword in the Add-ons Manager search box"
+        - "Install an extension from addons.thunderbird.net"
+        - "Install an extension from a local .xpi file"
+        - "Enable a disabled extension"
+        - "Disable an extension without removing it"
+        - "Remove an installed extension"
+        - "Open an extension's options/preferences panel"
+        - "View extension permissions and details"
+        - "Check for extension updates manually via the gear icon > Check for Updates"
+        - "Enable or disable automatic extension updates"
+        - "View a list of installed extensions"
+    Themes:
+      description: "Installing and switching visual themes"
+      operations:
+        - "Browse available themes in the Add-ons Manager > Themes panel"
+        - "Install a theme from addons.thunderbird.net"
+        - "Install a theme from a local .xpi file"
+        - "Activate (enable) a theme"
+        - "Revert to the default Thunderbird theme"
+        - "Remove an installed theme"
+
+Settings_and_Preferences:
+  description: "Configuring all aspects of Thunderbird behavior through the Preferences panel"
+  subcategories:
+    General_Preferences:
+      description: "Startup, language, downloads, and update settings"
+      operations:
+        - "Set Thunderbird as the default mail application"
+        - "Set startup behavior (open to Inbox, use last open folders)"
+        - "Change the application language/locale"
+        - "Configure default search engine"
+        - "Set default download folder for attachments"
+        - "Configure automatic Thunderbird updates (auto-install, check only, manual)"
+        - "View currently installed Thunderbird version"
+    Composition_Preferences:
+      description: "Default compose format, spell check, and reply behavior"
+      operations:
+        - "Set default message format to HTML or Plain Text"
+        - "Enable or disable spell check as you type"
+        - "Add or remove spell check dictionaries"
+        - "Enable auto-complete using local address books"
+        - "Set reply quoting prefix character"
+        - "Configure automatic Cc or Bcc on sent messages"
+        - "Enable HTML in plain text replies detection"
+        - "Forward messages as inline or as attachment by default"
+    Privacy_and_Security_Preferences:
+      description: "Managing passwords, tracking, and certificate settings"
+      operations:
+        - "Enable the Primary (Master) Password to protect stored credentials"
+        - "Change or remove the Primary Password"
+        - "View saved account passwords"
+        - "Remove a saved password"
+        - "Configure remote content blocking (allow/block images)"
+        - "Enable Thunderbird's anti-phishing link checking"
+        - "Manage SSL/TLS certificate exceptions"
+        - "Open the Certificate Manager for CA and personal certificate management"
+        - "Set data collection and telemetry opt-in/opt-out"
+    Display_and_Fonts_Preferences:
+      description: "Font, color, and rendering settings for message display"
+      operations:
+        - "Set default serif font and size for message rendering"
+        - "Set default sans-serif font and size"
+        - "Set default monospace font and size"
+        - "Override page fonts with user-chosen fonts"
+        - "Set minimum font size"
+        - "Set link color and visited link color for messages"
+        - "Enable or disable automatic dark mode for messages"
+    Advanced_Preferences:
+      description: "Low-level settings via Config Editor and network configuration"
+      operations:
+        - "Open Config Editor (about:config) via Preferences > Advanced > Config Editor"
+        - "Search for a preference key in Config Editor"
+        - "Modify a boolean, integer, or string preference value in Config Editor"
+        - "Reset a preference to its default value in Config Editor"
+        - "Configure HTTP network proxy (manual, auto-detect, PAC URL)"
+        - "Set connection timeout and retry settings"
+        - "Manage Thunderbird's Offline mode"
+        - "Set disk cache size for message bodies"
+        - "Configure JNDI connection settings for LDAP"
+
+Import_and_Export:
+  description: "Migrating email, contacts, calendars, and settings between clients and formats"
+  subcategories:
+    Importing_Data:
+      description: "Bringing email, contacts, calendars, and settings into Thunderbird"
+      operations:
+        - "Import email from another Thunderbird profile"
+        - "Import email from Outlook (.pst file) via Tools > Import"
+        - "Import email from Apple Mail mbox folders"
+        - "Import address book contacts from CSV"
+        - "Import address book contacts from LDIF"
+        - "Import address book contacts from vCard (.vcf)"
+        - "Import calendar events/tasks from ICS file"
+        - "Import Thunderbird settings and data from a backup profile"
+        - "Use the Import Wizard to step through importing from another mail client"
+    Exporting_Data:
+      description: "Saving Thunderbird data to external files or other applications"
+      operations:
+        - "Export the entire Thunderbird profile as a backup"
+        - "Export address book as CSV file"
+        - "Export address book as LDIF file"
+        - "Export address book as vCard file"
+        - "Export individual messages as .eml files"
+        - "Export messages from a folder to a directory of .eml files"
+        - "Export all messages in a folder to PDF (via ImportExportTools NG add-on)"
+        - "Switch message storage format from mbox to Maildir"
+        - "Export account QR code for import into Thunderbird Android"
+
+Printing_and_PDF_Export:
+  description: "Printing messages and exporting email content to PDF"
+  subcategories:
+    Printing:
+      description: "Printing messages, address book, and calendar content"
+      operations:
+        - "Print the current message via Ctrl+P"
+        - "Select a printer and configure print settings in the print dialog"
+        - "Print with message headers (From, To, Date, Subject)"
+        - "Print without message headers"
+        - "Set page orientation (portrait or landscape) before printing"
+        - "Configure page margins and scale for printing"
+        - "Print a preview before sending to printer"
+        - "Print multiple selected messages"
+        - "Print the address book"
+        - "Print a calendar view (Day, Week, Month)"
+    PDF_Export:
+      description: "Saving messages as PDF files"
+      operations:
+        - "Save a single message as PDF via Print > Save as PDF destination"
+        - "Export all messages in a folder to PDF using ImportExportTools NG"
+        - "Include message headers in PDF export"
+        - "Include attachment metadata in PDF export"
+        - "Choose PDF page size and orientation"
+        - "Save PDF with or without Bates number stamping (third-party tool)"

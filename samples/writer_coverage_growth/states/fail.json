@@ -1,0 +1,10 @@
+{
+  "paragraphs": [
+    {"text": "Quarterly Review", "style": "Heading 1"},
+    {"text": "The team improved net retention during the quarter.", "style": "Body Text"}
+  ],
+  "footnotes": [
+    {"anchor": "the team", "text": "Source: internal Q4 dashboard"}
+  ]
+}
+

@@ -1,0 +1,976 @@
+# Feature Taxonomy: LibreOffice Impress
+# Scope: Full software (all menus, toolbars, panels, dialogs, features)
+# Generated: 2026-06-26
+# Sources:
+#   - https://books.libreoffice.org/en/GS252/GS25206-GettingStartedWithImpress.html
+#   - https://books.libreoffice.org/en/IG72/IG7202-SlideMastersStylesTemplates.html
+#   - https://books.libreoffice.org/en/IG70/IG7009-SlideShowsPhotoAlbums.html
+#   - https://books.libreoffice.org/en/IG75/IG7510-SlideShowsPrintEmailExport.html
+#   - https://books.libreoffice.org/en/IG242/IG2405-ManagingGraphicObjects.html
+#   - https://help.libreoffice.org/latest/en-US/text/simpress/main0210.html
+#   - https://www.libreofficehelp.com/add-animations-transitions-libreoffice-impress-slides/
+
+File_Operations:
+  description: "Creating, opening, saving, exporting, printing, and managing presentation files and templates"
+  subcategories:
+    New_And_Open:
+      description: "Creating new presentations and opening existing ones"
+      operations:
+        - "Create a new empty presentation via File > New > Presentation"
+        - "Create a new presentation from a template via File > Templates > Open Template"
+        - "Open an existing presentation file via File > Open"
+        - "Open a recently used file from File > Recent Documents"
+        - "Open a remote file via File > Open Remote File (WebDAV, FTP, SSH, Google Drive)"
+        - "Reload the current presentation from disk via File > Reload"
+        - "Close the current presentation via File > Close"
+        - "Start Impress and choose a template from the startup Select a Template dialog"
+    Save_And_Copy:
+      description: "Saving presentations in native and alternative formats"
+      operations:
+        - "Save the current presentation via File > Save (Ctrl+S)"
+        - "Save with a new name or format via File > Save As (Ctrl+Shift+S)"
+        - "Save a copy without changing the active file via File > Save a Copy"
+        - "Save all open documents via File > Save All"
+        - "Save in PowerPoint .pptx format via File > Save As, choosing format"
+        - "Save in PowerPoint .ppt (legacy) format via File > Save As"
+        - "Save as ODP (OpenDocument Presentation) format"
+        - "Enable automatic saving at a timed interval via Tools > Options > Load/Save"
+    Templates:
+      description: "Working with presentation templates"
+      operations:
+        - "Save the current presentation as a template via File > Templates > Save as Template"
+        - "Open the Manage Templates dialog via File > Templates > Manage Templates"
+        - "Edit an existing template via File > Templates > Edit Template"
+        - "Set a presentation as the default template via File > Templates > Set as Default Template"
+        - "Organize templates into custom categories in the Manage Templates dialog"
+        - "Import a template from an external file into the template library"
+        - "Create a new presentation from a photo album via Insert > Media > Photo Album"
+    Document_Properties:
+      description: "Managing presentation metadata and properties"
+      operations:
+        - "View and edit presentation metadata via File > Properties (title, author, subject)"
+        - "View document statistics via File > Properties > Statistics"
+        - "Add or change the presentation description in File > Properties > Description"
+        - "Set custom document properties via File > Properties > Custom Properties"
+        - "View and manage version history via File > Versions"
+    Print_And_Preview:
+      description: "Previewing and printing presentations"
+      operations:
+        - "Open the Print dialog via File > Print (Ctrl+P)"
+        - "Print directly to the default printer via the Print Directly toolbar button"
+        - "Configure printer settings via File > Printer Settings"
+        - "Select the print range (all slides, specific slide numbers, current slide)"
+        - "Print in Grayscale mode from the Print dialog color options"
+        - "Print in Black & White mode from the Print dialog color options"
+        - "Print multiple slides per sheet as handouts from the Print dialog"
+        - "Print in brochure/booklet layout from the Print dialog"
+        - "Include slide names on printed output via Impress print options"
+        - "Include date and time on printed output via Impress print options"
+
+Slide_Management:
+  description: "Inserting, organizing, and managing slides in a presentation"
+  subcategories:
+    Insert_And_Delete:
+      description: "Adding and removing slides"
+      operations:
+        - "Insert a new blank slide via Slide menu > New Slide"
+        - "Insert a slide at a specific position by right-clicking in the Slide panel"
+        - "Duplicate the current slide via Slide menu > Duplicate Slide"
+        - "Delete a selected slide via the right-click context menu > Delete Slide"
+        - "Delete multiple selected slides in Slide Sorter view"
+        - "Insert slides from another presentation via Insert > Slide from File"
+    Reorder_And_Navigate:
+      description: "Rearranging and navigating slides"
+      operations:
+        - "Reorder slides by dragging thumbnails in the Slide panel"
+        - "Move a slide up or down using the right-click context menu"
+        - "Navigate to a specific slide using the Navigator (View > Navigator)"
+        - "Go to the first or last slide using keyboard shortcuts (Home/End in Slide Sorter)"
+        - "Jump to a slide by clicking its thumbnail in the Slide panel"
+    Hide_And_Show:
+      description: "Controlling slide visibility in the presentation"
+      operations:
+        - "Hide a slide from the slide show via Slide menu > Hide Slide"
+        - "Unhide a hidden slide via Slide menu > Show Slide"
+        - "Identify hidden slides by their grayed-out thumbnail in the Slide panel"
+    Layout_And_Properties:
+      description: "Configuring slide layout and page properties"
+      operations:
+        - "Apply a slide layout from the Layouts panel in the Sidebar"
+        - "Change slide layout via Slide menu > Layout"
+        - "Set slide size and orientation via Slide menu > Slide Properties"
+        - "Set a custom slide size (width and height) in the Slide Properties dialog"
+        - "Switch slide orientation between landscape and portrait"
+        - "Change the slide master for the current slide via Slide menu > Change Slide Master"
+        - "Set slide background color, gradient, bitmap, pattern, or hatch via Slide menu > Slide Properties > Background"
+        - "Rename a slide via the right-click context menu > Rename Slide"
+    Sections:
+      description: "Organizing slides into named sections"
+      operations:
+        - "Insert a section to group slides via View > Outline or right-click in Slide panel"
+        - "Rename a slide section in the Slide panel"
+        - "Collapse or expand a section in Slide Sorter view"
+
+Text_Editing_On_Slides:
+  description: "Working with text content in slide placeholders and text boxes"
+  subcategories:
+    Text_Boxes_And_Placeholders:
+      description: "Creating and managing text areas on slides"
+      operations:
+        - "Click a title or content placeholder to enter text editing mode"
+        - "Insert a horizontal text box via Insert > Text Box"
+        - "Insert a vertical text box via Insert > Vertical Text"
+        - "Draw a text box by clicking and dragging on the slide canvas"
+        - "Double-click an existing text box to enter edit mode"
+        - "Exit text editing mode by pressing Escape or clicking outside"
+        - "Resize a text box by dragging its selection handles"
+        - "Set text box auto-size (shrink text on overflow) via Format > Text Box and Shape > Text"
+        - "Set text box to expand to fit text via Format > Text Box and Shape > Text"
+    Typing_And_Selection:
+      description: "Entering and selecting text in slides"
+      operations:
+        - "Type text inside a selected placeholder or text box"
+        - "Select all text in a text box with Ctrl+A"
+        - "Select a word by double-clicking it"
+        - "Select a line by triple-clicking it"
+        - "Select text by clicking and dragging"
+        - "Extend selection with Shift+arrow keys"
+        - "Delete selected text with the Delete or Backspace key"
+        - "Undo the last text change with Ctrl+Z"
+        - "Redo a change with Ctrl+Y"
+    Find_And_Replace:
+      description: "Searching and replacing text across slides"
+      operations:
+        - "Open Find toolbar via View > Find Bar (Ctrl+F)"
+        - "Open Find & Replace dialog via Edit > Find & Replace (Ctrl+H)"
+        - "Search for text with case-sensitive option enabled"
+        - "Search using regular expressions in Find & Replace"
+        - "Replace all occurrences of a text string"
+        - "Replace occurrences one at a time using Replace"
+        - "Find and replace text formatting attributes"
+    Outline_View_Editing:
+      description: "Editing slide text in Outline view"
+      operations:
+        - "Switch to Outline view via View menu > Outline"
+        - "Type slide title text directly in Outline view"
+        - "Add body text under a title in Outline view"
+        - "Promote an outline item (increase heading level) with Shift+Tab"
+        - "Demote an outline item (decrease heading level) with Tab"
+        - "Move an outline item up or down using toolbar buttons"
+        - "Collapse or expand outline levels using the Outline toolbar"
+    Spelling_And_Language:
+      description: "Checking and correcting text accuracy"
+      operations:
+        - "Run spell check via Tools > Spelling (F7)"
+        - "Enable or disable automatic spell checking via Tools > Automatic Spell Checking"
+        - "Add a word to the custom dictionary from the Spelling dialog"
+        - "Set the language for selected text via Tools > Language > For Selection"
+        - "Set the default language via Tools > Options > Language Settings"
+        - "Use the Thesaurus to find synonyms via Tools > Language > Thesaurus (Ctrl+F7)"
+        - "Configure AutoCorrect options via Tools > AutoCorrect > AutoCorrect Options"
+
+Character_Formatting:
+  description: "Formatting individual characters and words in slide text"
+  subcategories:
+    Font_And_Size:
+      description: "Changing typeface and font size"
+      operations:
+        - "Change the font family using the Font Name box in the Text Formatting toolbar"
+        - "Change the font size using the Font Size box in the Text Formatting toolbar"
+        - "Increase font size incrementally with Ctrl+]"
+        - "Decrease font size incrementally with Ctrl+["
+        - "Set font size precisely via Format > Character > Font tab"
+    Basic_Styles:
+      description: "Applying standard type styles"
+      operations:
+        - "Apply Bold formatting with Ctrl+B or the Bold toolbar button"
+        - "Apply Italic formatting with Ctrl+I or the Italic toolbar button"
+        - "Apply Underline formatting with Ctrl+U or the Underline toolbar button"
+        - "Apply Strikethrough via Format > Character > Font Effects tab"
+        - "Apply Shadow effect to text via Format > Character > Font Effects"
+        - "Toggle superscript via Format > Text > Superscript"
+        - "Toggle subscript via Format > Text > Subscript"
+    Color_And_Highlight:
+      description: "Setting text color and background highlight"
+      operations:
+        - "Change font color using the Font Color button in the Text Formatting toolbar"
+        - "Choose a custom font color from the color picker"
+        - "Apply text highlight color using the Highlight Color button"
+        - "Remove font color (reset to automatic) via Format > Character > Font Effects"
+    Spacing_And_Effects:
+      description: "Advanced character spacing and visual effects"
+      operations:
+        - "Set character spacing (kerning) via Format > Character > Position tab"
+        - "Enable pair kerning via Format > Character > Position tab"
+        - "Scale character width as a percentage via Format > Character > Position tab"
+        - "Apply text animation effects via Format > Character > Font Effects > Blinking"
+        - "Set text case (UPPERCASE, lowercase, Title Case) via Format > Text > Change Case"
+        - "Remove all direct character formatting with Format > Clear Direct Formatting (Ctrl+M)"
+
+Paragraph_Formatting:
+  description: "Formatting paragraphs and text blocks within slide text areas"
+  subcategories:
+    Alignment:
+      description: "Controlling horizontal text alignment"
+      operations:
+        - "Align text left with Ctrl+L or the Align Left toolbar button"
+        - "Center text with Ctrl+E or the Center toolbar button"
+        - "Align text right with Ctrl+R or the Align Right toolbar button"
+        - "Justify text with Ctrl+J or the Justify toolbar button"
+    Indents_And_Spacing:
+      description: "Adjusting indentation and spacing between paragraphs and lines"
+      operations:
+        - "Set paragraph indent using the Paragraph panel in the Sidebar"
+        - "Set first line indent via Format > Paragraph > Indents & Spacing tab"
+        - "Set spacing above paragraph via Format > Paragraph > Indents & Spacing"
+        - "Set spacing below paragraph via Format > Paragraph > Indents & Spacing"
+        - "Set line spacing (single, 1.5, double, fixed) via Format > Paragraph"
+    Bullets_And_Numbering:
+      description: "Working with bullet and numbered lists"
+      operations:
+        - "Toggle unordered (bullet) list via the Toggle Unordered List toolbar button"
+        - "Toggle ordered (numbered) list via the Toggle Ordered List toolbar button"
+        - "Open Bullets and Numbering dialog via Format > Bullets and Numbering"
+        - "Select a bullet style from predefined options in the Bullets and Numbering dialog"
+        - "Customize bullet character (symbol or image) in the Bullets and Numbering dialog"
+        - "Set numbered list style (1.2.3., a.b.c., I.II.III.) in the Bullets and Numbering dialog"
+        - "Promote a list item to the previous outline level via Format > Lists > Promote"
+        - "Demote a list item to the next outline level via Format > Lists > Demote"
+        - "Move a list item up in the list via Format > Lists > Move Up"
+        - "Move a list item down in the list via Format > Lists > Move Down"
+    Tabs:
+      description: "Configuring tab stops in text areas"
+      operations:
+        - "Set tab stop positions via Format > Paragraph > Tabs tab"
+        - "Set tab alignment type (left, right, center, decimal) in the Tabs dialog"
+        - "Set tab leader character in the Tabs dialog"
+        - "Remove all custom tab stops and reset to defaults"
+
+Drawing_Tools:
+  description: "Creating and editing drawn objects, shapes, and lines on slides"
+  subcategories:
+    Basic_Shapes:
+      description: "Inserting standard geometric shapes"
+      operations:
+        - "Draw a rectangle or square using the Rectangle tool on the Drawing toolbar"
+        - "Draw a circle or ellipse using the Ellipse tool on the Drawing toolbar"
+        - "Insert a basic shape (triangle, parallelogram, trapezoid, etc.) from Basic Shapes toolbar"
+        - "Insert a symbol shape (smiley face, heart, lightning bolt) from Symbol Shapes toolbar"
+        - "Insert a block arrow shape from the Block Arrows toolbar"
+        - "Insert a flowchart shape from the Flowchart toolbar"
+        - "Insert a callout shape from the Callout Shapes toolbar"
+        - "Insert a star or banner shape from the Stars and Banners toolbar"
+        - "Constrain a rectangle to a perfect square by holding Shift while drawing"
+        - "Constrain an ellipse to a perfect circle by holding Shift while drawing"
+    Lines_And_Arrows:
+      description: "Drawing lines, arrows, and dimension lines"
+      operations:
+        - "Draw a straight line using the Line tool on the Drawing toolbar"
+        - "Draw a line with an arrowhead using the Lines and Arrows toolbar"
+        - "Draw a dimension line (with end caps) using the Lines and Arrows toolbar"
+        - "Draw a curved line (arc) using the Curves and Polygons toolbar"
+        - "Draw a freehand line using the Freeform Line tool"
+        - "Draw a polygon (multi-segment straight line) using the Polygon tool"
+        - "Set line end cap style (arrow, circle, square) via Format > Object and Shape > Line"
+    Connectors:
+      description: "Connecting shapes with intelligent connector lines"
+      operations:
+        - "Draw a standard connector (right-angle) between two shapes"
+        - "Draw a curved connector between two shapes from the Connectors toolbar"
+        - "Draw a straight connector between two shapes from the Connectors toolbar"
+        - "Draw a line connector between two shapes from the Connectors toolbar"
+        - "Attach a connector to a specific gluepoint on a shape"
+        - "Add a custom gluepoint to a shape using the Gluepoints toolbar"
+        - "Delete a gluepoint from a shape"
+    Freehand_And_Curves:
+      description: "Drawing freeform curves and editing points"
+      operations:
+        - "Draw a Bézier curve using the Curve tool"
+        - "Draw a freehand polygon (click to place each vertex)"
+        - "Switch to Edit Points mode to modify curve control points (F4)"
+        - "Add a point to a curve in Edit Points mode"
+        - "Delete a point from a curve in Edit Points mode"
+        - "Change a curve point type (corner, smooth, symmetric) in Edit Points mode"
+    Text_Boxes_And_Callouts:
+      description: "Inserting text-bearing drawing objects"
+      operations:
+        - "Insert a horizontal text box via the Text Box tool on the Drawing toolbar"
+        - "Insert a vertical text box via the Vertical Text tool"
+        - "Insert a callout shape with text from the Callout Shapes toolbar"
+        - "Edit the text inside a callout or shape by double-clicking it"
+    FontWork:
+      description: "Creating stylized decorative text"
+      operations:
+        - "Open the Fontwork Gallery via Insert > Fontwork"
+        - "Select a Fontwork style from the gallery"
+        - "Edit the Fontwork text by double-clicking the object"
+        - "Change Fontwork shape (arc, wave, circle) via the Fontwork toolbar"
+        - "Adjust Fontwork letter height and spacing via the Fontwork toolbar"
+    ThreeD_Objects:
+      description: "Creating and editing 3D drawn objects"
+      operations:
+        - "Insert a 3D cube, sphere, or cylinder from the 3D Objects toolbar"
+        - "Apply 3D extrusion to a 2D shape via Format > 3D Effects"
+        - "Adjust extrusion depth in the 3D Effects dialog"
+        - "Change 3D lighting direction in the 3D Effects dialog"
+        - "Change 3D surface material (matte, metal, plastic) in the 3D Effects dialog"
+
+Object_Manipulation:
+  description: "Selecting, moving, resizing, transforming, and organizing objects on slides"
+  subcategories:
+    Selection:
+      description: "Selecting objects on a slide"
+      operations:
+        - "Select a single object by clicking it with the Selection tool"
+        - "Select multiple objects by holding Shift and clicking each one"
+        - "Select multiple objects by dragging a marquee rectangle around them"
+        - "Select all objects on the current slide with Ctrl+A"
+        - "Select the next object in the stacking order with Tab"
+        - "Select the previous object in the stacking order with Shift+Tab"
+        - "Click through overlapping objects by Alt+clicking to reach objects behind"
+    Move_And_Resize:
+      description: "Repositioning and scaling objects"
+      operations:
+        - "Move a selected object by dragging it to a new position"
+        - "Move an object in small increments using the arrow keys"
+        - "Resize an object by dragging a selection handle"
+        - "Resize an object proportionally by holding Shift while dragging a corner handle"
+        - "Set precise position and size via Format > Position and Size (F4)"
+        - "Set object width and height numerically in the Position and Size dialog"
+        - "Lock object position to prevent accidental movement via Position and Size dialog"
+    Rotate_And_Flip:
+      description: "Rotating and mirroring objects"
+      operations:
+        - "Rotate an object freely by activating the Rotate tool and dragging a corner handle"
+        - "Move the rotation pivot point to a custom location"
+        - "Set a precise rotation angle via Format > Position and Size > Rotation tab"
+        - "Flip an object horizontally via Format > Flip > Horizontally"
+        - "Flip an object vertically via Format > Flip > Vertically"
+        - "Rotate an object by 90° clockwise or counter-clockwise"
+    Align_And_Distribute:
+      description: "Aligning and spacing multiple objects"
+      operations:
+        - "Align selected objects to the left edge via Format > Align Objects > Left"
+        - "Align selected objects to the right edge via Format > Align Objects > Right"
+        - "Center selected objects horizontally via Format > Align Objects > Centered Horizontally"
+        - "Align selected objects to the top edge via Format > Align Objects > Top"
+        - "Align selected objects to the bottom edge via Format > Align Objects > Bottom"
+        - "Center selected objects vertically via Format > Align Objects > Centered Vertically"
+        - "Distribute three or more objects with equal horizontal spacing"
+        - "Distribute three or more objects with equal vertical spacing"
+        - "Center a selected object relative to the slide (page)"
+    Group_And_Ungroup:
+      description: "Combining and separating objects"
+      operations:
+        - "Group selected objects via Format > Group > Group (Ctrl+Shift+G)"
+        - "Ungroup a group via Format > Group > Ungroup (Ctrl+Alt+Shift+G)"
+        - "Enter a group for editing individual members via Format > Group > Enter Group (F3)"
+        - "Exit a group after editing via Format > Group > Exit Group (Ctrl+F3)"
+    Stacking_Order:
+      description: "Controlling the z-order of overlapping objects"
+      operations:
+        - "Bring an object to the front via Format > Arrange > Bring to Front"
+        - "Send an object to the back via Format > Arrange > Send to Back"
+        - "Move an object one layer forward via Format > Arrange > Bring Forward"
+        - "Move an object one layer backward via Format > Arrange > Send Backward"
+        - "Place an object in front of a specific object via Format > Arrange > In Front of Object"
+        - "Place an object behind a specific object via Format > Arrange > Behind Object"
+    Object_Formatting:
+      description: "Formatting the appearance of drawn objects"
+      operations:
+        - "Set fill color, gradient, bitmap, hatch, or pattern via Format > Object and Shape > Area"
+        - "Set line color and width via Format > Object and Shape > Line"
+        - "Apply a shadow to an object via Format > Object and Shape > Shadow"
+        - "Set shadow color, offset, and transparency in the Shadow dialog"
+        - "Set object transparency percentage via Format > Object and Shape > Area > Transparency"
+        - "Apply a graphic style from the Sidebar Styles deck"
+        - "Set object interaction (run macro, go to URL, etc.) via Format > Interaction"
+        - "Convert a shape to a curve via right-click > Convert > To Curve"
+        - "Convert a shape to a polygon via right-click > Convert > To Polygon"
+        - "Apply distortion or perspective transform via Transformations toolbar"
+
+Images_And_Media:
+  description: "Inserting and working with images, audio, video, charts, and tables"
+  subcategories:
+    Insert_Image:
+      description: "Adding raster and vector images to slides"
+      operations:
+        - "Insert an image from file via Insert > Image"
+        - "Insert an image from the Gallery sidebar panel (drag and drop)"
+        - "Paste an image from the clipboard with Ctrl+V"
+        - "Insert an image and link to the file rather than embed it"
+        - "Scan directly into a slide via Insert > Media > Scan"
+    Image_Editing:
+      description: "Cropping and adjusting inserted images"
+      operations:
+        - "Crop an image by activating the Crop tool in the Image toolbar"
+        - "Crop to a specific width and height in the Crop dialog"
+        - "Adjust image brightness via the Image panel in the Sidebar or Format > Image"
+        - "Adjust image contrast via Format > Image"
+        - "Adjust image color mode (grayscale, black-and-white, watermark) via Format > Image"
+        - "Flip an image horizontally or vertically via Format > Image"
+        - "Compress an image to reduce file size via Format > Image > Compress Image"
+        - "Set image border or shadow via Format > Image"
+    Audio_And_Video:
+      description: "Inserting and managing audio and video media"
+      operations:
+        - "Insert an audio or video file via Insert > Audio or Video"
+        - "Set a video to play automatically when the slide appears"
+        - "Set a video to play on click during the slide show"
+        - "Set an audio file to loop until the next sound"
+        - "Use the Media Playback toolbar to preview inserted media"
+        - "Resize and reposition the video object on the slide"
+        - "Delete an inserted audio or video object"
+    Charts:
+      description: "Inserting and editing charts on slides"
+      operations:
+        - "Insert a chart via Insert > Chart"
+        - "Select the chart type (bar, column, line, pie, area, XY, bubble, net, etc.)"
+        - "Enter or edit chart data in the embedded data table"
+        - "Switch chart data rows and columns"
+        - "Add a chart title and subtitle"
+        - "Add axis labels and a legend"
+        - "Change chart colors and formatting via right-click on chart elements"
+        - "Format the chart wall and floor background"
+        - "Switch to a different chart type while editing"
+        - "Exit chart editing by clicking outside the chart"
+    OLE_Objects:
+      description: "Embedding linked content from other LibreOffice applications"
+      operations:
+        - "Insert an OLE object (Calc spreadsheet, Draw drawing) via Insert > OLE Object"
+        - "Insert a formula/equation via Insert > OLE Object > Formula"
+        - "Edit an embedded OLE object by double-clicking it"
+        - "Update a linked OLE object from the source"
+    Photo_Album:
+      description: "Creating multi-slide photo presentations"
+      operations:
+        - "Open the Photo Album dialog via Insert > Media > Photo Album"
+        - "Add image files to the photo album"
+        - "Reorder images in the photo album sequence"
+        - "Choose the number of images per slide layout"
+        - "Enable captions for photo album slides"
+        - "Select Fill Screen option to scale images to fill slides"
+        - "Link images in the album rather than embed them"
+
+Slide_Master_And_Templates:
+  description: "Designing and applying master slides, themes, and backgrounds"
+  subcategories:
+    Apply_Master_Slide:
+      description: "Using existing master slides"
+      operations:
+        - "Select and apply a master slide from the Master Slides deck in the Sidebar"
+        - "Apply a master slide to all slides in the presentation"
+        - "Apply a master slide to selected slides only"
+        - "Load additional master slides from a template file via Master Slides > Load Master Slides"
+        - "Preview a master slide thumbnail in the Sidebar before applying"
+    Edit_Master_Slide:
+      description: "Modifying the design of master slides"
+      operations:
+        - "Enter Master Slide editing mode via View > Master Slide"
+        - "Edit background objects (logo, header bar) visible on all slides"
+        - "Add or remove placeholder text areas on the master slide"
+        - "Edit the date, footer, and page number fields in the master slide"
+        - "Create a new master slide via the New Master button in Master View toolbar"
+        - "Rename a master slide via the Rename Master button in Master View toolbar"
+        - "Duplicate an existing master slide"
+        - "Delete an unused master slide"
+        - "Close Master View and return to Normal view"
+    Background:
+      description: "Setting and customizing slide backgrounds"
+      operations:
+        - "Set a solid color background via Slide menu > Slide Properties > Background"
+        - "Set a gradient background in the Slide Properties > Background dialog"
+        - "Set an image/bitmap as background in Slide Properties > Background"
+        - "Set a hatch pattern background in Slide Properties > Background"
+        - "Set a pattern background in Slide Properties > Background"
+        - "Apply background change to all slides"
+        - "Apply background change to the current slide only"
+    Theme_Colors_And_Fonts:
+      description: "Controlling consistent color and font schemes"
+      operations:
+        - "Modify presentation styles (Title, Subtitle, Outline 1–9) via Styles deck"
+        - "Edit a presentation style via right-click > Edit Style in the Styles deck (F11)"
+        - "Update a presentation style from a formatted object"
+        - "Apply a drawing style to a selected object"
+        - "Create a new drawing style from the Styles deck"
+    Master_Notes_And_Handouts:
+      description: "Editing the master for notes and handout pages"
+      operations:
+        - "Enter Master Notes view via View > Master Notes"
+        - "Modify the text area and background of the notes master"
+        - "Enter Master Handout view via View > Master Handout"
+        - "Set the number of slides per handout page in the Master Handout layout"
+        - "Add header, footer, date, and page number to the handout master"
+
+Slide_Transitions:
+  description: "Configuring animated transitions between slides"
+  subcategories:
+    Apply_Transition:
+      description: "Selecting and applying a slide transition effect"
+      operations:
+        - "Open the Slide Transition panel from the Sidebar (Alt+6)"
+        - "Select a transition category and effect from the transition list"
+        - "Preview the selected transition effect"
+        - "Apply the chosen transition to the current slide"
+        - "Apply the chosen transition to all slides via Apply Transition to All Slides button"
+        - "Remove the transition from a slide by selecting None"
+    Transition_Options:
+      description: "Customizing transition appearance"
+      operations:
+        - "Select a transition variant (e.g., left-to-right, top-to-bottom) in the Sidebar"
+        - "Set transition duration in seconds in the Sidebar"
+        - "Assign a sound effect to a slide transition"
+        - "Choose a custom sound file for the transition"
+        - "Enable 'Loop until next sound' for transition audio"
+    Advance_Settings:
+      description: "Controlling when the slide advances"
+      operations:
+        - "Set slide advance to On Mouse Click"
+        - "Set slide advance to Automatically After a specified number of seconds"
+        - "Use Rehearse Timings to record automatic timing for each slide"
+        - "Apply recorded rehearsal timings to the presentation"
+
+Animations:
+  description: "Applying and managing animation effects on slide objects"
+  subcategories:
+    Add_Animation:
+      description: "Applying entrance, emphasis, exit, and motion path effects"
+      operations:
+        - "Open the Animation panel from the Sidebar (Alt+7)"
+        - "Select an object on a slide and click Add Effect in the Animation panel"
+        - "Apply an Entrance animation effect (e.g., Appear, Fly In, Fade)"
+        - "Apply an Emphasis animation effect (e.g., Spin, Pulse, Bold Flash)"
+        - "Apply an Exit animation effect (e.g., Disappear, Fly Out, Fade)"
+        - "Apply a Motion Path animation effect (e.g., curve, straight line, custom path)"
+        - "Draw a custom motion path for an animation"
+        - "Preview the animation of the current object from the Animation panel"
+    Animation_Timing:
+      description: "Controlling when and how animations play"
+      operations:
+        - "Set animation start to On Click"
+        - "Set animation start to With Previous (plays simultaneously with the previous animation)"
+        - "Set animation start to After Previous (plays after the previous animation finishes)"
+        - "Set a delay in seconds before an animation starts"
+        - "Set animation duration (speed) in seconds"
+        - "Set animation repeat count or repeat until end of slide"
+        - "Enable rewind (object returns to start position after animation)"
+    Animation_Effects_Options:
+      description: "Advanced animation effect configuration"
+      operations:
+        - "Open Effect Options dialog by double-clicking an effect in the Animation panel"
+        - "Set animation direction (e.g., from left, from right) in Effect Options > Effect tab"
+        - "Assign a sound to an animation effect in Effect Options > Effect tab"
+        - "Set post-animation behavior (dim, hide, change color) in Effect Options > Effect tab"
+        - "Set text animation mode (all at once, by word, by letter) in Effect Options > Effect tab"
+        - "Enable reverse order animation for text in Effect Options > Text Animation tab"
+        - "Group text animation by outline level in Effect Options > Text Animation tab"
+    Animation_Pane:
+      description: "Managing the animation sequence"
+      operations:
+        - "View all animations for the current slide in the Animation panel list"
+        - "Reorder animations by dragging items in the Animation panel"
+        - "Delete an animation effect from the Animation panel"
+        - "Change the animation effect type from the Animation panel dropdown"
+        - "Apply the same effect to multiple selected objects"
+        - "Show animation triggers and click sequences in the Animation panel"
+
+Slide_Show_Settings:
+  description: "Configuring and running the slide show presentation"
+  subcategories:
+    Slide_Show_Setup:
+      description: "Configuring the overall slide show parameters"
+      operations:
+        - "Open the Slide Show Settings dialog via Slide Show menu > Slide Show Settings"
+        - "Set slide show range to all slides, specific slides, or a custom show"
+        - "Set slide show to play in a window (windowed mode)"
+        - "Set slide show to loop continuously until Escape is pressed"
+        - "Set a delay (in seconds) before repeating a looping show"
+        - "Enable or disable animations during the slide show"
+        - "Set mouse pointer visibility during the slide show"
+        - "Enable mouse pointer as pen for drawing annotations during the show"
+        - "Set the presentation display when multiple monitors are connected"
+    Start_And_Navigate:
+      description: "Starting and controlling the slide show"
+      operations:
+        - "Start slide show from the first slide via Slide Show > Start from First Slide (F5)"
+        - "Start slide show from the current slide via Slide Show > Start from Current Slide (Shift+F5)"
+        - "Advance to the next slide with click, spacebar, or right arrow key"
+        - "Go back to the previous slide with the left or up arrow key"
+        - "Jump to a specific slide via right-click > Go to Slide during the show"
+        - "End the slide show by pressing Escape"
+        - "Blank the screen to black during the show (press B)"
+        - "Blank the screen to white during the show (press W)"
+    Annotations_During_Show:
+      description: "Drawing and managing on-screen annotations"
+      operations:
+        - "Activate the pen tool to draw annotations on slides during the show"
+        - "Change the pen color via right-click > Pen Color during the show"
+        - "Adjust pen line width via right-click > Pen Width"
+        - "Erase all annotations on the current slide during the show"
+        - "Save or discard annotations when exiting the show"
+    Presenter_Console:
+      description: "Using the Presenter Console on a dual-display setup"
+      operations:
+        - "Enable the Presenter Console via Slide Show > Presenter Console"
+        - "View current slide, next slide preview, speaker notes, and timer on the presenter screen"
+        - "Switch the Presenter Console to Notes view (full-screen notes)"
+        - "Switch the Presenter Console to Slides view (thumbnail panel)"
+        - "Exchange the presenter and audience display screens"
+        - "Use the Presenter Console clock and timer to track elapsed time"
+    Custom_Shows:
+      description: "Creating and running custom subset presentations"
+      operations:
+        - "Open the Custom Slide Shows dialog via Slide Show > Custom Slide Show"
+        - "Create a new custom show with a subset of slides in a chosen order"
+        - "Edit an existing custom show to add, remove, or reorder slides"
+        - "Copy an existing custom show as a starting point for a new one"
+        - "Delete a custom show"
+        - "Run a custom slide show from the Custom Slide Shows dialog"
+    Rehearse_Timings:
+      description: "Recording automatic slide advance timings"
+      operations:
+        - "Start rehearsing timings via Slide Show > Rehearse Timings"
+        - "Advance to the next slide to record the timing for the current slide"
+        - "View the elapsed time for each slide during rehearsal"
+        - "Accept or discard recorded timings when ending rehearsal"
+
+Tables_On_Slides:
+  description: "Inserting and formatting tables on presentation slides"
+  subcategories:
+    Insert_Table:
+      description: "Adding tables to slides"
+      operations:
+        - "Insert a table via Insert > Table, specifying rows and columns"
+        - "Insert a table using the table grid pop-up in the Insert Table toolbar button"
+        - "Resize a table by dragging its selection handles"
+        - "Move a table by dragging it on the slide"
+    Edit_Table_Content:
+      description: "Working with table cells, rows, and columns"
+      operations:
+        - "Type text into a table cell"
+        - "Navigate between cells with the Tab key"
+        - "Insert a new row below the last cell with Tab"
+        - "Insert a row above the current row via right-click > Insert > Rows Above"
+        - "Insert a row below the current row via right-click > Insert > Rows Below"
+        - "Insert a column to the left via right-click > Insert > Columns Before"
+        - "Insert a column to the right via right-click > Insert > Columns After"
+        - "Delete a row via right-click > Delete Rows"
+        - "Delete a column via right-click > Delete Columns"
+        - "Delete the entire table"
+    Merge_And_Split:
+      description: "Merging and splitting table cells"
+      operations:
+        - "Merge selected cells into one via Table menu > Merge Cells"
+        - "Split a merged cell into its original cells via Table menu > Split Cells"
+    Table_Formatting:
+      description: "Styling table appearance"
+      operations:
+        - "Apply a table style from the Table Design panel in the Sidebar"
+        - "Set cell background color via the Table Design panel"
+        - "Set border style, width, and color for selected cells"
+        - "Set cell padding (spacing between content and border)"
+        - "Align text within a cell (left, center, right, top, middle, bottom)"
+        - "Set row height and column width precisely"
+
+Charts_And_Diagrams:
+  description: "Creating and customizing charts and diagrams on slides"
+  subcategories:
+    Insert_Chart:
+      description: "Inserting a new chart"
+      operations:
+        - "Insert a chart via Insert > Chart"
+        - "Choose chart type from the Insert Chart dialog (bar, line, pie, area, XY, bubble, net)"
+        - "Set data ranges and labels in the Insert Chart dialog"
+        - "Confirm chart insertion by clicking OK in the dialog"
+    Chart_Data:
+      description: "Editing chart data"
+      operations:
+        - "Double-click a chart to enter edit mode"
+        - "Open the chart data table via View > Chart Data Table while in edit mode"
+        - "Edit cell values in the chart data table"
+        - "Add a data row or column to the chart data table"
+        - "Delete a data row or column from the chart data table"
+        - "Switch rows and columns in the chart data table"
+        - "Import chart data from a Calc spreadsheet"
+    Chart_Type_And_Options:
+      description: "Changing chart type and display options"
+      operations:
+        - "Change chart type via right-click > Chart Type while in chart edit mode"
+        - "Switch between 2D and 3D chart display"
+        - "Set chart title, subtitle, and axis titles via Insert > Titles in chart edit mode"
+        - "Show or hide the chart legend"
+        - "Set legend position (top, bottom, left, right)"
+        - "Add or remove data labels on chart elements"
+        - "Show or hide gridlines on chart axes"
+    Chart_Formatting:
+      description: "Formatting chart elements"
+      operations:
+        - "Format the chart background (wall) color or gradient"
+        - "Format the chart floor color"
+        - "Format individual data series color and pattern"
+        - "Format axis scale, labels, and number format"
+        - "Format the chart title font and size"
+        - "Apply a 3D view rotation and depth to a 3D chart"
+
+View_Modes:
+  description: "Switching between different workspace views in LibreOffice Impress"
+  subcategories:
+    Normal_View:
+      description: "Primary slide editing view"
+      operations:
+        - "Switch to Normal view via View menu > Normal"
+        - "Edit slide content directly on the canvas in Normal view"
+        - "Show or hide the Notes pane at the bottom of Normal view"
+        - "Show or hide the Slide panel on the left side"
+        - "Show or hide rulers via View > Rulers"
+        - "Show or hide the status bar via View > Status Bar"
+    Outline_View:
+      description: "Text-focused outline editing"
+      operations:
+        - "Switch to Outline view via View menu > Outline"
+        - "Expand or collapse individual slide outlines"
+        - "Expand or collapse all slides in Outline view"
+        - "Show or hide text formatting in Outline view"
+    Slide_Sorter_View:
+      description: "Managing slides in thumbnail grid view"
+      operations:
+        - "Switch to Slide Sorter view via View menu > Slide Sorter"
+        - "Reorder slides by dragging thumbnails in Slide Sorter view"
+        - "Select multiple slides by Shift-clicking in Slide Sorter view"
+        - "Delete slides from Slide Sorter view"
+        - "Set the number of slide columns in Slide Sorter view"
+    Notes_View:
+      description: "Editing speaker notes for each slide"
+      operations:
+        - "Switch to Notes view via View menu > Notes"
+        - "Type or edit speaker notes for the current slide in Notes view"
+        - "Format text in the notes area using the Text Formatting toolbar"
+    Handout_View:
+      description: "Designing the handout layout"
+      operations:
+        - "Switch to Handout view via View menu > Handout"
+        - "Set the number of slides per handout page using the Slide View toolbar"
+    Zoom_And_Grid:
+      description: "Adjusting view magnification and display aids"
+      operations:
+        - "Change zoom level via View > Zoom > Zoom (or the zoom slider in the Status Bar)"
+        - "Zoom to fit the whole slide in the window via View > Zoom > Entire Page"
+        - "Zoom to fit the selected object via View > Zoom > Object Zoom"
+        - "Enable snap to grid via View > Snap to Grid"
+        - "Show or hide the grid via View > Grid and Help Lines > Display Grid"
+        - "Show or hide guide lines via View > Guide Lines"
+        - "Enable snap to snap lines and guide objects"
+
+Notes_And_Handouts:
+  description: "Creating and printing speaker notes and audience handouts"
+  subcategories:
+    Notes_Pane:
+      description: "Adding speaker notes to individual slides"
+      operations:
+        - "Click in the Notes pane below the slide canvas in Normal view to type notes"
+        - "Switch to Notes view to see a larger notes editing area"
+        - "Format notes text with Bold, Italic, Underline, font changes"
+        - "Insert images into the notes area"
+        - "Print notes pages via File > Print, selecting Notes document type"
+    Notes_Master:
+      description: "Editing the master layout for all notes pages"
+      operations:
+        - "Enter Notes Master view via View > Master Notes"
+        - "Modify the background and header/footer of the notes master"
+        - "Resize or reposition the slide thumbnail and notes text area on the master"
+        - "Add a logo or image to the notes master background"
+        - "Close Master Notes view"
+    Handout_Master:
+      description: "Editing the master layout for printed handouts"
+      operations:
+        - "Enter Master Handout view via View > Master Handout"
+        - "Choose the number of slides per handout page (1, 2, 3, 4, 6, or 9)"
+        - "Add or edit header, footer, date, and page number fields on the handout master"
+        - "Add a logo or background graphic to the handout master"
+        - "Close Master Handout view"
+    Print_Notes_And_Handouts:
+      description: "Printing notes and handout output"
+      operations:
+        - "Select Notes as the print document type in the Print dialog"
+        - "Select Handouts as the print document type in the Print dialog"
+        - "Choose the number of slides per handout sheet in the Print dialog"
+        - "Choose slide order on handout pages (Horizontal or Vertical)"
+        - "Print with slide borders and labels via Impress print options"
+        - "Include hidden slides in print output"
+
+Styles_And_Formatting:
+  description: "Working with presentation styles and graphic styles"
+  subcategories:
+    Presentation_Styles:
+      description: "Applying and modifying built-in presentation styles"
+      operations:
+        - "Open the Styles deck in the Sidebar (F11 or Alt+2)"
+        - "Apply a presentation style (Title, Subtitle, Outline 1–9, Notes, Background) to text"
+        - "Edit a presentation style via right-click > Edit Style in the Styles deck"
+        - "Modify font, size, color, spacing in a presentation style dialog"
+        - "Reset text formatting to the applied style with Format > Clear Direct Formatting"
+        - "Update a style to match the current object's formatting"
+    Drawing_Styles:
+      description: "Working with graphic/drawing object styles"
+      operations:
+        - "Apply a drawing style to a selected shape or graphic object"
+        - "Create a new drawing style via New Style from Selection in the Styles deck"
+        - "Edit a drawing style definition"
+        - "Delete a custom drawing style"
+        - "Organize drawing styles into hierarchies (linked/inherited)"
+    Line_And_Fill_Formatting:
+      description: "Using the Line and Filling toolbar for quick object styling"
+      operations:
+        - "Set line style (solid, dashed, dotted) from the Line and Filling toolbar"
+        - "Set line width from the Line and Filling toolbar"
+        - "Set line color from the Line and Filling toolbar"
+        - "Set area fill type (none, color, gradient, hatch, bitmap) from the toolbar"
+        - "Set area fill color from the toolbar"
+        - "Apply shadow toggle from the Line and Filling toolbar"
+
+Collaboration_And_Review:
+  description: "Commenting, reviewing, and managing document information"
+  subcategories:
+    Comments_And_Annotations:
+      description: "Inserting and managing review comments"
+      operations:
+        - "Insert a comment on a slide via Insert > Comment"
+        - "View all comments shown in the Comments toolbar"
+        - "Navigate between comments using the Comments toolbar"
+        - "Edit an existing comment by clicking its marker"
+        - "Delete a comment via right-click > Delete Comment"
+        - "Show or hide all comments via View > Comments"
+        - "Reply to a comment in the comment box"
+    Document_Information:
+      description: "Managing presentation authorship and metadata"
+      operations:
+        - "Set author information in Tools > Options > LibreOffice > User Data"
+        - "View document creation and modification dates in File > Properties"
+        - "Add description and keywords to the presentation in File > Properties > Description"
+    Digital_Signature:
+      description: "Signing presentations digitally"
+      operations:
+        - "Apply a digital signature via File > Digital Signatures"
+        - "View existing digital signatures on the presentation"
+        - "Remove a digital signature"
+
+Tools_And_Options:
+  description: "Configuring LibreOffice Impress tools, macros, and application settings"
+  subcategories:
+    Spellcheck_And_AutoCorrect:
+      description: "Automated text correction features"
+      operations:
+        - "Run manual spell check via Tools > Spelling (F7)"
+        - "Toggle automatic spell checking while typing via Tools > Automatic Spell Checking"
+        - "Configure AutoCorrect replacement entries via Tools > AutoCorrect > AutoCorrect Options"
+        - "Enable or disable AutoCorrect capitalize first letter of every sentence"
+        - "Enable or disable AutoCorrect URL recognition"
+        - "Add custom AutoCorrect entries in the AutoCorrect Options dialog"
+    Language_Tools:
+      description: "Language and localization settings"
+      operations:
+        - "Set document language via Tools > Language > For All Text"
+        - "Set language for selected text only via Tools > Language > For Selection"
+        - "Use the Thesaurus for selected word via Tools > Language > Thesaurus (Ctrl+F7)"
+        - "Configure hyphenation settings"
+    Macros:
+      description: "Creating and running automation macros"
+      operations:
+        - "Open the Basic IDE via Tools > Macros > Edit Macros"
+        - "Run an existing macro via Tools > Macros > Run Macro"
+        - "Organize macros and libraries via Tools > Macros > Organize Macros > Basic"
+        - "Record a macro via Tools > Macros > Record Macro"
+        - "Assign a macro to a toolbar button"
+        - "Assign a macro to a keyboard shortcut"
+        - "Assign a macro to a document event via Tools > Customize > Events tab"
+    Customize:
+      description: "Customizing the interface"
+      operations:
+        - "Customize toolbar contents via Tools > Customize > Toolbars tab"
+        - "Customize keyboard shortcuts via Tools > Customize > Keyboard tab"
+        - "Customize menu items via Tools > Customize > Menus tab"
+        - "Add a new custom toolbar via Tools > Customize > Toolbars"
+        - "Reset toolbar or menus to defaults"
+    Options_And_Preferences:
+      description: "Configuring application preferences"
+      operations:
+        - "Open the Options dialog via Tools > Options"
+        - "Set default presentation format (ODP vs PPTX) in Options > Load/Save"
+        - "Configure default slide size in Options > LibreOffice Impress > General"
+        - "Set measurement units for rulers in Options > LibreOffice Impress > General"
+        - "Configure default print settings in Options > LibreOffice Impress > Print"
+        - "Set default color scheme in Options > LibreOffice > Appearance"
+        - "Configure user data (name, initials, address) in Options > LibreOffice > User Data"
+        - "Set the tab size for text editing in Options > LibreOffice Impress"
+        - "Enable or disable the startup dialog via Options > LibreOffice Impress > General"
+    Gallery_And_Navigator:
+      description: "Using the clip art gallery and slide navigator"
+      operations:
+        - "Open the Gallery sidebar deck via View > Gallery or Alt+3"
+        - "Browse gallery categories (arrows, backgrounds, diagrams, people, etc.)"
+        - "Insert a gallery item onto a slide by dragging it"
+        - "Add a folder of images to the Gallery as a new theme"
+        - "Open the Navigator via View > Navigator or Alt+4"
+        - "Jump to a specific slide or object from the Navigator"
+        - "Rename an object via the Navigator"
+
+Export_And_Print:
+  description: "Exporting presentations to various file formats and printing"
+  subcategories:
+    PDF_Export:
+      description: "Exporting to PDF format"
+      operations:
+        - "Export directly to PDF via File > Export As > Export Directly as PDF"
+        - "Export to PDF with options via File > Export As > Export as PDF"
+        - "Set PDF page range (all slides, selection, or specific slide numbers)"
+        - "Set PDF image compression quality in the PDF Options dialog"
+        - "Enable PDF/A-1 compliance for archiving"
+        - "Enable PDF/UA accessibility compliance"
+        - "Set initial view settings (bookmarks, full-screen, page layout) in PDF Options"
+        - "Embed fonts in the exported PDF"
+        - "Set PDF security permissions (print, copy, edit) with a password"
+        - "Include comments/annotations in the PDF export"
+        - "Export slide notes as PDF comments"
+    PowerPoint_Export:
+      description: "Saving presentations in Microsoft PowerPoint format"
+      operations:
+        - "Save as PowerPoint .pptx format via File > Save As > PowerPoint 2007-365"
+        - "Save as legacy PowerPoint .ppt format via File > Save As > Microsoft PowerPoint 97-2003"
+        - "Set the default file format to .pptx in Tools > Options > Load/Save"
+        - "Confirm format compatibility warnings when saving in .pptx"
+    Image_Export:
+      description: "Exporting individual slides as images"
+      operations:
+        - "Export slides as PNG images via File > Export, choosing PNG format"
+        - "Export slides as JPEG images via File > Export, choosing JPEG format"
+        - "Export slides as SVG (vector) format via File > Export"
+        - "Set image resolution and quality when exporting"
+        - "Export the current slide only or all slides"
+    HTML_Export:
+      description: "Exporting to HTML web presentation format"
+      operations:
+        - "Export as HTML via File > Export, choosing HTML Document"
+        - "Choose publication type (standard, frames, single page, WebCast)"
+        - "Select image format (PNG, GIF, JPG) for HTML export"
+        - "Set navigation button style for the HTML output"
+        - "Set color scheme for the HTML output"
+    Print_Dialog:
+      description: "Using the full print dialog for presentations"
+      operations:
+        - "Print all slides via File > Print > all slides"
+        - "Print a range of slides by entering slide numbers in the Print dialog"
+        - "Print the current slide only"
+        - "Print slides as handouts with multiple slides per page"
+        - "Print presentation outline"
+        - "Print notes pages"
+        - "Set number of copies in the Print dialog"
+        - "Enable duplex (two-sided) printing"
+        - "Print in collated order for multiple copies"
+        - "Add a print border around each slide thumbnail"
+        - "Enable 'Fit to page' scaling in the Print dialog"
+    Send_And_Share:
+      description: "Emailing and sharing presentations"
+      operations:
+        - "Send presentation by email as ODP attachment via File > Send > Email Document"
+        - "Send presentation as PDF email attachment via File > Send > Email as PDF"
+        - "Redact sensitive content via Tools > Redact and export as PDF"

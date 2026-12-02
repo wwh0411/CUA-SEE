@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "software": "synthetic_calc",
+  "state": {
+    "cells": {
+      "B2": {
+        "value": 13,
+        "format": "0.00"
+      },
+      "B3": {
+        "formula": "=2*B2",
+        "value": 25
+      }
+    }
+  }
+}

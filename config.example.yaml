@@ -1,0 +1,12 @@
+round: e1
+agents: [kimi, seed, gemini]
+minimum_observed_agents: 1
+minimum_clean_agents: 1
+pass_threshold: 0.99
+fail_threshold: 0.01
+max_steps: 50
+concurrency: 3
+model: gpt-5.5
+taxonomy_dir: resources/benchmark-evolver/taxonomies
+output_dir: outputs/e1
+

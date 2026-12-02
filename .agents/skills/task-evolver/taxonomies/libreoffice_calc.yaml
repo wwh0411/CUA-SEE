@@ -1,0 +1,961 @@
+# Feature Taxonomy: LibreOffice Calc
+# Scope: full
+# Generated: 2026-06-26
+# Sources:
+#   - https://help.libreoffice.org/latest/en-US/text/scalc/main0503.html
+#   - https://help.libreoffice.org/latest/en-US/text/scalc/01/04060100.html
+#   - https://books.libreoffice.org/en/CG262/CG262.html
+#   - https://books.libreoffice.org/en/CG252/CG25201-Introduction.html
+#   - https://books.libreoffice.org/en/CG252/CG25203-FormattingData.html
+#   - https://books.libreoffice.org/en/CG252/CG25209-FormulasAndFunctions.html
+#   - https://books.libreoffice.org/en/CG252/CG25210-PivotTables.html
+#   - https://books.libreoffice.org/en/CG252/CG25211-DataAnalysis.html
+#   - https://books.libreoffice.org/en/CG252/CG25212-LinkingCalcData.html
+#   - https://books.libreoffice.org/en/CG252/CG25213-SharingAndReviewing.html
+#   - https://books.libreoffice.org/en/CG252/CG25208-PrintExportEmailSign.html
+#   - https://books.libreoffice.org/en/GS248/GS24803-GettingStartedWithCalc.html
+
+Data_Entry_and_Navigation:
+  description: "Entering data into cells and navigating within spreadsheets using keyboard, mouse, and built-in tools"
+  subcategories:
+    Cell_Data_Entry:
+      description: "Typing and inserting various data types into cells"
+      operations:
+        - "Type a number into a cell and confirm with Enter"
+        - "Enter a text string into a cell"
+        - "Enter a date value (e.g., 2026-06-26) into a cell"
+        - "Enter a time value (e.g., 14:30:00) into a cell"
+        - "Enter a currency value with appropriate number format"
+        - "Enter a percentage value into a cell"
+        - "Insert a special character or symbol via Insert > Special Character"
+        - "Use AutoInput (autocomplete) to finish repeated text entries"
+        - "Enable or disable AutoInput via Tools > AutoInput"
+        - "Fill a cell range with a data series using Sheet > Fill Cells > Fill Series"
+        - "Fill cells down/right/up/left using Sheet > Fill Cells > Fill Down/Right/Up/Left"
+        - "Use a selection list (right-click > Selection List) to pick from existing values"
+        - "Enter data simultaneously into multiple selected sheets"
+        - "Use a data entry form via Data > Form to add/edit records"
+    Navigation:
+      description: "Moving the active cell or view within and across sheets"
+      operations:
+        - "Navigate to a specific cell using the Name Box (type reference, press Enter)"
+        - "Jump to cell A1 with Ctrl+Home"
+        - "Jump to the last used cell with Ctrl+End"
+        - "Move between cells with arrow keys"
+        - "Move one screen down/up/left/right with Page Down/Up/Alt+Page Down/Up"
+        - "Navigate to the next/previous sheet tab with Ctrl+Page Down/Up"
+        - "Open the Navigator panel with F5 and jump to a named range"
+        - "Search for content with Ctrl+F (Find Toolbar)"
+        - "Use Find & Replace (Ctrl+H) to locate and replace cell values"
+        - "Customize Enter key direction via Tools > Options > LibreOffice Calc > General"
+    Selection:
+      description: "Selecting cells, rows, columns, and entire sheets"
+      operations:
+        - "Select a single cell by clicking it"
+        - "Select a contiguous range by clicking and dragging"
+        - "Select a non-contiguous range by holding Ctrl and clicking cells"
+        - "Select an entire column by clicking the column header"
+        - "Select an entire row by clicking the row header"
+        - "Select all cells with Ctrl+A"
+        - "Extend a selection with Shift+Click or Shift+Arrow keys"
+        - "Select all sheets by right-clicking a sheet tab and choosing Select All Sheets"
+        - "Select a named range using Sheet > Navigate > Name Box dropdown"
+    AutoFill_and_Series:
+      description: "Accelerating data entry with fill handles and series generation"
+      operations:
+        - "Drag the fill handle to copy a cell value across a range"
+        - "Drag the fill handle from a date to auto-increment dates"
+        - "Create a linear number series with Sheet > Fill Cells > Fill Series > Linear"
+        - "Create a geometric series with Sheet > Fill Cells > Fill Series > Growth"
+        - "Create a date series (days, weeks, months, years) with Fill Series"
+        - "Define a custom fill list via Tools > Options > LibreOffice Calc > Sort Lists"
+
+Formulas_and_Functions:
+  description: "Creating, editing, and auditing formulas and using built-in worksheet functions"
+  subcategories:
+    Formula_Basics:
+      description: "Writing and editing formula expressions in cells"
+      operations:
+        - "Start a formula by typing = in a cell"
+        - "Use arithmetic operators (+, -, *, /, ^) in a formula"
+        - "Use comparison operators (=, <>, <, >, <=, >=) in a formula"
+        - "Use the text concatenation operator & in a formula"
+        - "Use range (:), union (;), and intersection (!) reference operators"
+        - "Enter an array formula with Ctrl+Shift+Enter"
+        - "Edit an existing formula by pressing F2"
+        - "Cancel formula editing with Escape"
+        - "Copy a formula with relative references to adjacent cells"
+        - "Fix a cell reference as absolute using $ signs (e.g., $A$1)"
+        - "Mix relative and absolute references (e.g., $A1 or A$1)"
+        - "Reference a cell on another sheet (e.g., Sheet2.A1)"
+        - "Reference an external file in a formula"
+        - "Change recalculation mode (automatic vs. manual) via Tools > Options"
+        - "Force manual recalculation with F9"
+    Function_Wizard:
+      description: "Inserting functions with guided assistance"
+      operations:
+        - "Open the Function Wizard with Ctrl+F2 or Insert > Function"
+        - "Search for a function by name in the Function Wizard search box"
+        - "Browse functions by category in the Function Wizard"
+        - "Insert a function by double-clicking it in the Functions sidebar deck"
+        - "Nest one function inside another using the Function Wizard"
+    Function_Categories:
+      description: "Using built-in functions from each category"
+      operations:
+        - "Use SUM to total a range of numbers"
+        - "Use AVERAGE, MIN, MAX, COUNT, COUNTA on a range"
+        - "Use IF for conditional logic"
+        - "Use AND, OR, NOT, IFS, SWITCH for complex logical conditions"
+        - "Use VLOOKUP to find a value in a table by row"
+        - "Use HLOOKUP to find a value in a table by column"
+        - "Use XLOOKUP (LibreOffice 24.8+) for flexible lookup with fallback"
+        - "Use XMATCH to return the position of a value"
+        - "Use INDEX and MATCH together for flexible two-way lookup"
+        - "Use SUMIF and SUMIFS to sum cells matching criteria"
+        - "Use COUNTIF and COUNTIFS to count cells matching criteria"
+        - "Use AVERAGEIF and AVERAGEIFS for conditional averaging"
+        - "Use FILTER (LibreOffice 24.8+) to extract rows meeting criteria"
+        - "Use SORT and SORTBY (LibreOffice 24.8+) to sort data dynamically"
+        - "Use UNIQUE (LibreOffice 24.8+) to extract distinct values"
+        - "Use SEQUENCE (LibreOffice 24.8+) to generate a number sequence"
+        - "Use RANDARRAY (LibreOffice 24.8+) to generate random arrays"
+        - "Use LET (LibreOffice 24.8+) to assign names to intermediate values"
+        - "Use DATE, TIME, NOW, TODAY for date and time operations"
+        - "Use YEAR, MONTH, DAY, HOUR, MINUTE, SECOND to extract date parts"
+        - "Use DATEDIF, DAYS, NETWORKDAYS, WORKDAY for date arithmetic"
+        - "Use EDATE, EOMONTH to move dates by months"
+        - "Use TEXT to format a value as a string"
+        - "Use CONCATENATE, CONCAT, TEXTJOIN to combine text strings"
+        - "Use LEFT, RIGHT, MID, LEN, FIND, SEARCH, SUBSTITUTE for text manipulation"
+        - "Use TRIM, CLEAN, UPPER, LOWER, PROPER for text cleanup"
+        - "Use PMT, PV, FV, NPER, RATE for loan and investment calculations"
+        - "Use NPV, IRR, XNPV, XIRR for cash flow analysis"
+        - "Use STDEV, VAR, MEDIAN, MODE for descriptive statistics"
+        - "Use RANK, PERCENTILE, QUARTILE, FREQUENCY for distribution analysis"
+        - "Use NORMDIST, NORMINV, TDIST, CHIDIST for probability distributions"
+        - "Use DSUM, DAVERAGE, DCOUNT, DMAX, DMIN for database functions"
+        - "Use INDIRECT to build a cell reference from a text string"
+        - "Use OFFSET to return a range offset from a starting cell"
+        - "Use CHOOSE to return a value from a list by index"
+        - "Use IFERROR, IFNA to handle errors gracefully"
+        - "Use ISBLANK, ISNUMBER, ISTEXT, ISERROR for type checking"
+        - "Use CELL, INFO for spreadsheet metadata"
+        - "Use ROW, COLUMN, ROWS, COLUMNS, ADDRESS for reference information"
+        - "Use TRANSPOSE to flip rows and columns in an array formula"
+        - "Use MMULT, MINVERSE for matrix multiplication and inversion"
+        - "Use SUMPRODUCT to multiply arrays and sum the products"
+        - "Use ROUND, ROUNDUP, ROUNDDOWN, MROUND, INT, TRUNC, CEILING, FLOOR for rounding"
+        - "Use MOD, QUOTIENT, POWER, SQRT, ABS for arithmetic operations"
+        - "Use PI, EXP, LN, LOG, LOG10 for mathematical constants and logarithms"
+        - "Use SIN, COS, TAN and inverse trig functions"
+    Formula_Auditing:
+      description: "Investigating and resolving formula errors"
+      operations:
+        - "Trace formula precedents (cells that feed a formula) with Tools > Detective > Trace Precedents"
+        - "Trace formula dependents (cells that use a formula) with Tools > Detective > Trace Dependents"
+        - "Remove detective arrows with Tools > Detective > Remove All Traces"
+        - "Identify and navigate to cells with errors via Tools > Detective > Mark Invalid Data"
+        - "Enable value highlighting to color-code numbers, text, and formulas"
+        - "Interpret common error values: #DIV/0!, #VALUE!, #REF!, #NAME?, #NUM!, #N/A"
+        - "Use the Error message shown in cell tooltip to diagnose issues"
+
+Formatting:
+  description: "Controlling the visual appearance of cells, rows, columns, sheets, and content"
+  subcategories:
+    Cell_Formatting:
+      description: "Setting number formats, fonts, borders, and backgrounds on cells"
+      operations:
+        - "Open Format Cells dialog with Ctrl+1 or right-click > Format Cells"
+        - "Apply a built-in number format (Number, Currency, Percent, Date, Time, Scientific)"
+        - "Create a custom number format code in Format Cells > Numbers tab"
+        - "Change font family, size, and style (bold/italic/underline) via Format Cells > Font tab"
+        - "Set font color and background (highlight) color"
+        - "Apply strikethrough or single/double underline via Font Effects tab"
+        - "Set text rotation angle in Format Cells > Alignment tab"
+        - "Wrap text within a cell using Format Cells > Alignment > Wrap text"
+        - "Set text horizontal alignment (left, center, right, fill, justify)"
+        - "Set text vertical alignment (top, middle, bottom)"
+        - "Add a cell border using Format Cells > Borders tab"
+        - "Set border line style, width, and color"
+        - "Apply a background color or gradient fill to a cell"
+        - "Merge and center a range of cells via Format Cells > Alignment > Merge cells"
+        - "Unmerge cells using Format > Merge Cells > Unmerge Cells"
+        - "Shrink font to fit cell width via Format Cells > Alignment > Shrink to fit cell size"
+        - "Indent cell content via Format Cells > Alignment > Indent"
+        - "Enable text wrapping with manual line break (Ctrl+Enter)"
+    Row_and_Column_Formatting:
+      description: "Adjusting row heights, column widths, and visibility"
+      operations:
+        - "Set a precise row height via Format > Rows > Height"
+        - "Set a precise column width via Format > Columns > Width"
+        - "Auto-fit row height to content with Format > Rows > Optimal Height"
+        - "Auto-fit column width to content with Format > Columns > Optimal Width"
+        - "Hide selected rows with Format > Rows > Hide"
+        - "Show hidden rows with Format > Rows > Show"
+        - "Hide selected columns with Format > Columns > Hide"
+        - "Show hidden columns with Format > Columns > Show"
+    Styles:
+      description: "Applying and managing cell and page styles for consistent formatting"
+      operations:
+        - "Open the Styles deck in the Sidebar"
+        - "Apply a cell style by double-clicking it in the Styles deck"
+        - "Apply the Default cell style to reset formatting"
+        - "Create a new cell style via Styles > New Style from Selection"
+        - "Edit an existing cell style by right-clicking it in the Styles deck > Modify"
+        - "Delete a user-defined cell style from the Styles deck"
+        - "Update a cell style from a manually-formatted cell via Styles > Update Style"
+        - "Apply a page style to control print layout"
+        - "Create or modify a page style via Format > Page Style"
+        - "Use AutoFormat to apply a predefined table style via Format > AutoFormat Styles"
+        - "Define a new AutoFormat from a formatted range"
+        - "Apply a document theme via Format > Themes"
+    Conditional_Formatting:
+      description: "Applying formatting rules that change automatically based on cell values"
+      operations:
+        - "Add a Cell Value condition via Format > Conditional > Condition"
+        - "Add a Color Scale rule (2-color or 3-color gradient) via Format > Conditional > Color Scale"
+        - "Add a Data Bar rule to visualize values as in-cell bars"
+        - "Add an Icon Set rule to display icons based on value thresholds"
+        - "Add a Date condition to highlight cells by date category"
+        - "Add a Formula Is condition using a custom formula"
+        - "Manage all conditional formatting rules via Format > Conditional > Manage"
+        - "Clear conditional formatting from selected cells"
+        - "Copy conditional formatting to another range using Paste Special"
+    Sheet_Appearance:
+      description: "Controlling visibility and display of sheet-level elements"
+      operations:
+        - "Freeze rows and/or columns as headers via View > Freeze Rows and Columns"
+        - "Unfreeze rows/columns via View > Freeze Rows and Columns (toggle)"
+        - "Split the sheet view horizontally, vertically, or both via View > Split Window"
+        - "Change the spreadsheet zoom level using the zoom slider in the Status Bar"
+        - "Set a precise zoom level via View > Zoom > Zoom"
+        - "Show or hide the formula bar via View > Formula Bar"
+        - "Show or hide column/row headers via View > View Headers"
+        - "Show or hide the grid lines via View > View Grid Lines"
+        - "Change sheet tab color via Sheet > Sheet Tab Color"
+
+Data_Management:
+  description: "Sorting, filtering, grouping, and managing tabular data"
+  subcategories:
+    Sorting:
+      description: "Reordering rows based on column values"
+      operations:
+        - "Sort ascending by the active column using Data > Sort Ascending"
+        - "Sort descending by the active column using Data > Sort Descending"
+        - "Open the Sort dialog via Data > Sort for multi-key sorting"
+        - "Define primary, secondary, and tertiary sort keys in the Sort dialog"
+        - "Sort by cell color or icon set condition"
+        - "Sort with locale-aware collation using Options in the Sort dialog"
+        - "Sort data including merged cell awareness option"
+        - "Sort a range that includes a header row (tick 'Range contains column labels')"
+    AutoFilter:
+      description: "Quickly filtering rows using dropdown controls on column headers"
+      operations:
+        - "Enable AutoFilter on the current range via Data > AutoFilter"
+        - "Filter rows by selecting a specific value from a column dropdown"
+        - "Filter by 'Top 10' or 'Bottom 10' values using AutoFilter dropdown"
+        - "Filter by 'Empty' or 'Non-Empty' cells via AutoFilter"
+        - "Clear the filter on a single column by selecting 'All' from its dropdown"
+        - "Disable AutoFilter via Data > AutoFilter (toggle off)"
+    Standard_and_Advanced_Filter:
+      description: "Applying more complex filter criteria"
+      operations:
+        - "Open the Standard Filter dialog via Data > Standard Filter"
+        - "Define up to eight filter conditions with AND/OR logic in Standard Filter"
+        - "Filter using regular expressions in the Standard Filter dialog"
+        - "Open the Advanced Filter dialog via Data > Advanced Filter"
+        - "Define filter criteria in a separate criteria range and apply Advanced Filter"
+        - "Copy filtered results to another location using Advanced Filter"
+        - "Remove all current filters via Data > AutoFilter > Remove Filter"
+    Grouping_and_Outlining:
+      description: "Collapsing and expanding groups of rows or columns"
+      operations:
+        - "Group selected rows via Data > Group and Outline > Group"
+        - "Group selected columns via Data > Group and Outline > Group"
+        - "Ungroup rows or columns via Data > Group and Outline > Ungroup"
+        - "Auto-outline the entire sheet via Data > Group and Outline > AutoOutline"
+        - "Remove all outline groupings via Data > Group and Outline > Remove Outline"
+        - "Collapse a group by clicking the minus icon in the outline border"
+        - "Expand a group by clicking the plus icon in the outline border"
+        - "Show all detail at a specific outline level using the numbered buttons"
+    Subtotals:
+      description: "Generating automatic grouped summaries within a dataset"
+      operations:
+        - "Insert subtotals for a sorted list via Data > Subtotals"
+        - "Choose the grouping column and aggregate function (Sum, Count, Average, etc.)"
+        - "Define up to three nested subtotal arrays in the Subtotals dialog"
+        - "Enable page breaks between groups in the Subtotals options"
+        - "Use the SUBTOTAL function to calculate values that exclude filtered rows"
+        - "Remove all subtotals via Data > Subtotals > Remove"
+    Database_Ranges:
+      description: "Defining and managing named data ranges used for database operations"
+      operations:
+        - "Define a database range via Data > Define Range"
+        - "Edit an existing database range via Data > Select Range"
+        - "Delete a database range definition"
+        - "Attach sort/filter settings to a database range"
+        - "Refresh a database range linked to an external source"
+
+Charts_and_Graphs:
+  description: "Creating, configuring, and formatting charts embedded in spreadsheets"
+  subcategories:
+    Chart_Creation:
+      description: "Inserting a chart object into the spreadsheet"
+      operations:
+        - "Select a data range and insert a chart via Insert > Chart"
+        - "Choose a chart type in the Chart Wizard (step 1)"
+        - "Configure data series orientation (rows vs. columns) in the Chart Wizard"
+        - "Set data ranges for individual series in the Chart Wizard (step 2)"
+        - "Set chart title, subtitle, and axis titles in the Chart Wizard (step 4)"
+        - "Embed the chart inside the current sheet or place it on a separate sheet"
+        - "Double-click a chart to enter edit mode"
+        - "Click outside the chart to exit edit mode"
+    Chart_Types:
+      description: "Selecting and switching between available chart types"
+      operations:
+        - "Use a Bar chart (horizontal bars) for categorical comparisons"
+        - "Use a Column chart (vertical bars) for comparisons over categories"
+        - "Use a Line chart to show trends over time"
+        - "Use a Pie chart to show proportions of a whole"
+        - "Use a Donut chart (ring) as a multi-series pie variant"
+        - "Use an Area chart to emphasize cumulative volume"
+        - "Use an XY (Scatter) chart to show correlation between two numeric variables"
+        - "Use a Bubble chart to add a third dimension to a scatter chart"
+        - "Use a Net (Spider/Radar) chart for multivariate comparison"
+        - "Use a Stock chart (OHLC or candlestick) for financial data"
+        - "Use a Column-and-Line combination chart"
+        - "Enable 3D look for Column, Bar, Pie, or Area charts"
+        - "Switch chart type via Insert > Chart Type (in edit mode)"
+    Chart_Editing_and_Formatting:
+      description: "Modifying chart elements, labels, axes, and appearance"
+      operations:
+        - "Add or remove a legend via Insert > Legend (in chart edit mode)"
+        - "Insert data labels on series points via Insert > Data Labels"
+        - "Add a data table below the chart via Insert > Data Table"
+        - "Format a specific data series by double-clicking it"
+        - "Change the fill color of a data series"
+        - "Format chart axis (scale, intervals, number format) by double-clicking the axis"
+        - "Change axis label orientation/rotation"
+        - "Add or remove major and minor grid lines"
+        - "Add a trend line (linear, logarithmic, exponential, etc.) to a series"
+        - "Add error bars to a data series"
+        - "Format the chart wall and floor for 3D charts"
+        - "Format the chart area background and border"
+        - "Resize and reposition a chart by dragging its handles in non-edit mode"
+        - "Cut, copy, and paste a chart to another sheet or document"
+        - "Delete an embedded chart"
+    Chart_Data_Management:
+      description: "Connecting charts to updated or changed data"
+      operations:
+        - "Edit the chart's data range via Insert > Data Ranges (in edit mode)"
+        - "Add a new data series to an existing chart"
+        - "Remove a data series from a chart"
+        - "Modify series name and data range for individual series"
+        - "Update chart automatically when underlying spreadsheet data changes"
+
+Pivot_Tables:
+  description: "Creating and managing pivot tables (DataPilot) to summarize and analyze large datasets"
+  subcategories:
+    Creating_Pivot_Tables:
+      description: "Setting up a new pivot table from data"
+      operations:
+        - "Insert a pivot table via Insert > Pivot Table"
+        - "Select an internal spreadsheet range as the data source"
+        - "Select a registered external database as the data source"
+        - "Open the pivot table layout dialog to configure fields"
+        - "Drag available fields to Row Fields, Column Fields, Data Fields, or Filters areas"
+        - "Remove a field from the pivot table by dragging it back"
+        - "Place the pivot table on the current sheet at a specific cell"
+        - "Place the pivot table on a new sheet"
+    Configuring_Pivot_Fields:
+      description: "Setting aggregation, layout, and display options for pivot fields"
+      operations:
+        - "Set the aggregate function for a Data Field (Sum, Average, Count, Min, Max, etc.)"
+        - "Change the display value type (Normal, Difference from, % of, Running Total, etc.)"
+        - "Configure a Row/Column field's subtotals (None, Automatic, User-defined function)"
+        - "Set sort order for a Row/Column field (Ascending, Descending, Manual)"
+        - "Set layout mode for a Row field (Tabular, Outline, Compact)"
+        - "Show or hide items without data in a field"
+        - "Add a calculated field via the pivot table options > Add Calculated Field"
+        - "Configure filter fields and apply values using the Filter button"
+        - "Enable drill-to-details (show underlying records) in pivot table options"
+        - "Show expand/collapse buttons in the pivot table layout"
+    Working_with_Pivot_Results:
+      description: "Interacting with and updating an existing pivot table"
+      operations:
+        - "Refresh a pivot table after source data changes (right-click > Refresh)"
+        - "Drill down into a data cell to see underlying records"
+        - "Group numeric values by interval (right-click > Group)"
+        - "Group date/time fields by Days, Months, Quarters, or Years"
+        - "Group text items into manual categories"
+        - "Ungroup a grouped field (right-click > Ungroup)"
+        - "Reorder fields by dragging within the pivot table"
+        - "Filter a pivot table using the Filter button at the top"
+        - "Filter via column dropdown arrows in the pivot table"
+        - "Delete a pivot table (select it, press Delete)"
+        - "Use GETPIVOTDATA() function to extract a specific value from a pivot table"
+    Pivot_Charts:
+      description: "Creating and managing charts linked to a pivot table"
+      operations:
+        - "Insert a pivot chart from a pivot table"
+        - "Change pivot chart type"
+        - "Filter the pivot chart using its field buttons"
+        - "Update the pivot chart when the pivot table is refreshed"
+        - "Delete a pivot chart independently of the pivot table"
+
+Data_Tools:
+  description: "Spreadsheet-level tools for data validation, what-if analysis, and optimization"
+  subcategories:
+    Data_Validation:
+      description: "Restricting what values users can enter in cells"
+      operations:
+        - "Open Data Validation dialog via Data > Validity"
+        - "Allow only whole numbers within a specified range"
+        - "Allow only decimal numbers within a specified range"
+        - "Allow only dates within a specified date range"
+        - "Allow only times within a specified time range"
+        - "Allow only values from a cell list (dropdown list)"
+        - "Allow only text with a maximum character length"
+        - "Define a custom formula as the validation rule"
+        - "Set a user-facing input message to guide data entry"
+        - "Set a custom error alert (Stop, Warning, or Information) on invalid input"
+        - "Mark all cells with invalid data via Tools > Detective > Mark Invalid Data"
+        - "Clear validation from a range via Data > Validity > Remove All"
+    Consolidation:
+      description: "Combining data from multiple sheets or ranges into a single summary"
+      operations:
+        - "Open the Consolidate dialog via Data > Consolidate"
+        - "Add source ranges from multiple sheets to consolidate"
+        - "Select the aggregate function (Sum, Average, Count, Max, Min, etc.)"
+        - "Consolidate by row labels or column labels"
+        - "Enable 'Link to source data' to update consolidated results when sources change"
+        - "Place consolidated results at a specified destination range"
+    Scenarios:
+      description: "Saving and switching between named sets of input values"
+      operations:
+        - "Create a scenario for a selected cell range via Tools > Scenarios"
+        - "Name the scenario and add a description"
+        - "Enable scenario options: Display Border, Copy Back, Prevent Changes, Hide"
+        - "Switch between scenarios using the Navigator"
+        - "Edit a scenario's cell values or properties"
+        - "Delete a scenario"
+        - "Merge scenarios from another document"
+    Multiple_Operations:
+      description: "Computing formula results across a table of variable values"
+      operations:
+        - "Compute a one-variable data table via Data > Multiple Operations (single formula)"
+        - "Compute a two-variable data table via Data > Multiple Operations (two inputs)"
+        - "Define row input cell and column input cell for the data table"
+        - "Use multiple formulas simultaneously in a one-variable data table"
+    Goal_Seek:
+      description: "Finding the input value that produces a desired formula result"
+      operations:
+        - "Open Goal Seek via Tools > Goal Seek"
+        - "Set the formula cell, target value, and variable cell"
+        - "Run Goal Seek and accept or reject the found solution"
+    Solver:
+      description: "Solving optimization problems with constraints and multiple variables"
+      operations:
+        - "Open Solver via Tools > Solver"
+        - "Set the target cell and optimization direction (maximize, minimize, or exact value)"
+        - "Add decision variable cells"
+        - "Add constraints (<=, >=, =) on cell values"
+        - "Choose a solver engine (LibreOffice Linear, CoinMP, DEPS, SCO, Swarm)"
+        - "Run the solver and accept or discard the solution"
+        - "View sensitivity report after solving (where available)"
+    Statistics_Tools:
+      description: "Running statistical analyses via the Data > Statistics submenu"
+      operations:
+        - "Calculate descriptive statistics (mean, median, std dev, etc.) via Data > Statistics > Descriptive Statistics"
+        - "Perform sampling (random or periodic) via Data > Statistics > Sampling"
+        - "Run one-way or two-way ANOVA via Data > Statistics > Analysis of Variance (ANOVA)"
+        - "Calculate the correlation matrix via Data > Statistics > Correlation"
+        - "Calculate the covariance matrix via Data > Statistics > Covariance"
+        - "Apply exponential smoothing via Data > Statistics > Exponential Smoothing"
+        - "Calculate a moving average via Data > Statistics > Moving Average"
+        - "Run linear regression via Data > Statistics > Regression"
+        - "Perform a paired t-test via Data > Statistics > Paired t-test"
+        - "Perform an F-test (variance) via Data > Statistics > F-test"
+        - "Perform a z-test via Data > Statistics > z-test"
+        - "Perform a chi-square test via Data > Statistics > Chi-square Test"
+        - "Run Fourier Analysis (DFT) via Data > Statistics > Fourier Analysis"
+
+Macros_and_Automation:
+  description: "Recording, writing, and running macros to automate repetitive tasks"
+  subcategories:
+    Recording_Macros:
+      description: "Capturing a sequence of user actions as a replayable macro"
+      operations:
+        - "Start recording a macro via Tools > Macros > Record Macro"
+        - "Stop recording and save the macro with a name and location"
+        - "Run a recorded macro via Tools > Macros > Run Macro"
+        - "Assign a recorded macro to a toolbar button"
+        - "Assign a recorded macro to a custom keyboard shortcut"
+        - "Assign a recorded macro to a menu item"
+        - "Delete a recorded macro from the macro organizer"
+    Basic_IDE:
+      description: "Writing and editing LibreOffice Basic macro code in the IDE"
+      operations:
+        - "Open the Basic IDE via Tools > Macros > Edit Macros"
+        - "Create a new module in the Basic IDE"
+        - "Write a Sub or Function procedure in the Editor Window"
+        - "Use the Object Catalog to navigate libraries, modules, and macros"
+        - "Set a breakpoint in the Basic IDE by clicking the margin"
+        - "Run a macro with F5 in the Basic IDE"
+        - "Step through code line by line with F8 (single step)"
+        - "Watch variable values in the Variables window"
+        - "Use the Immediate window to evaluate expressions"
+        - "Sign a macro digitally via Tools > Macros > Digital Signature"
+        - "Manage macro security settings via Tools > Options > LibreOffice > Security > Macro Security"
+    Macro_Libraries:
+      description: "Organizing macros into libraries and modules"
+      operations:
+        - "Open the Macro Organizer via Tools > Macros > Organize Macros > Organize Basic Dialogs"
+        - "Create a new library in the document or user profile"
+        - "Import a macro library from a file"
+        - "Export a macro library to a file"
+        - "Copy a module from one library to another"
+        - "Password-protect a library"
+    Scripting_Languages:
+      description: "Using scripting languages beyond Basic for automation"
+      operations:
+        - "Write a macro in Python via the Python scripting provider"
+        - "Write a macro in JavaScript via the JavaScript scripting provider"
+        - "Write a macro in BeanShell via the BeanShell scripting provider"
+        - "Access the UNO API from a macro to manipulate spreadsheet objects"
+        - "Use the Development Tools (Tools > Development Tools) to inspect UNO objects"
+    Calc_Functions_in_Macros:
+      description: "Calling Calc worksheet functions from macro code"
+      operations:
+        - "Call a built-in Calc function from Basic using the com.sun.star API"
+        - "Define a custom user-defined function (UDF) in Basic to use as a formula"
+        - "Register a UDF so it appears in the Function Wizard"
+
+Collaboration:
+  description: "Tools for commenting, tracking changes, protecting content, and sharing files"
+  subcategories:
+    Comments:
+      description: "Attaching notes and annotations to cells"
+      operations:
+        - "Insert a cell comment via Insert > Comment"
+        - "Edit an existing cell comment by right-clicking > Edit Comment"
+        - "Delete a cell comment by right-clicking > Delete Comment"
+        - "Show or hide all comments via View > Comments"
+        - "Show or hide a specific comment by right-clicking > Show Comment"
+        - "Format a comment (font, border, background) by right-clicking > Format Comment"
+        - "Navigate between comments using the comment arrows in the Edit toolbar"
+        - "Search for comments in Find & Replace with 'Other Options > Comments' scope"
+    Track_Changes:
+      description: "Recording, reviewing, and accepting or rejecting edits"
+      operations:
+        - "Enable change tracking via Edit > Track Changes > Record Changes"
+        - "Disable change tracking via Edit > Track Changes > Record Changes (toggle)"
+        - "Hover over a tracked change indicator to see author, date, and old value"
+        - "Open the Manage Changes dialog via Edit > Track Changes > Manage Track Changes"
+        - "Filter the change list by date, author, or cell range in the Manage Changes dialog"
+        - "Accept a single change from the Manage Changes list"
+        - "Reject a single change from the Manage Changes list"
+        - "Accept all tracked changes via Edit > Track Changes > Accept All"
+        - "Reject all tracked changes via Edit > Track Changes > Reject All"
+        - "Add a comment to a specific tracked change"
+        - "Protect the change record with a password via Edit > Track Changes > Protect Record"
+    Document_Protection:
+      description: "Restricting editing of cells, sheets, and spreadsheet structure"
+      operations:
+        - "Protect a sheet (all cells locked) via Sheet > Sheet Tab > Protect Sheet"
+        - "Set a password for sheet protection"
+        - "Choose which actions are allowed on a protected sheet (select locked/unlocked cells, etc.)"
+        - "Unprotect a sheet via Sheet > Sheet Tab > Unprotect Sheet"
+        - "Mark individual cells as 'Protected' via Format Cells > Protection tab"
+        - "Mark individual cells as 'Hidden' (formula hidden) via Format Cells > Protection tab"
+        - "Protect spreadsheet structure (prevent sheet insert/delete/move) via Tools > Protect Spreadsheet"
+        - "Assign a password to open the document via File > Properties > Security"
+    Sharing_and_Reviewing:
+      description: "Collaborative editing and document version control"
+      operations:
+        - "Enable shared spreadsheet mode via Tools > Share Spreadsheet"
+        - "Save a shared spreadsheet to merge concurrent edits"
+        - "Merge reviewed copies of a document via Edit > Track Changes > Merge Document"
+        - "Compare two document versions via Edit > Track Changes > Compare Document"
+        - "Save a version snapshot via File > Versions > Save New Version"
+        - "View and restore a previous version via File > Versions"
+        - "Delete a specific saved version via File > Versions"
+        - "Prepare document for review by adding instructions in a comment"
+        - "Remove personal data before sharing via File > Properties > General"
+
+Import_and_Export:
+  description: "Opening and saving spreadsheets in various file formats"
+  subcategories:
+    Native_Formats:
+      description: "Working with ODS and other LibreOffice-native formats"
+      operations:
+        - "Save as ODS (OpenDocument Spreadsheet) via File > Save As"
+        - "Open an ODS file via File > Open"
+        - "Set ODS as the default save format via Tools > Options > Load/Save > General"
+        - "Save the document with a password via File > Save As > Password checkbox"
+    Microsoft_Excel_Compatibility:
+      description: "Opening and saving Excel files in XLS and XLSX formats"
+      operations:
+        - "Open an XLS or XLSX file via File > Open"
+        - "Save as XLS (Excel 97-2003) via File > Save As > File Type"
+        - "Save as XLSX (Excel 2007-365) via File > Save As > File Type"
+        - "Keep current (XLSX) format when prompted on save"
+        - "Check compatibility issues before saving as XLSX via the compatibility warning dialog"
+        - "Open XLSM (macro-enabled) Excel files"
+    CSV_and_Text:
+      description: "Importing and exporting plain-text delimited files"
+      operations:
+        - "Open a CSV file via File > Open, selecting Text CSV as the filter"
+        - "Configure delimiter, text enclosure, and character set in the CSV Import dialog"
+        - "Preview column data types and assign specific formats during CSV import"
+        - "Export the current sheet as CSV via File > Save As > Text CSV"
+        - "Choose field delimiter and text enclosure for CSV export"
+        - "Import a fixed-width text file by defining column break positions"
+        - "Export formulas as formula strings rather than computed values in CSV"
+    PDF_Export:
+      description: "Exporting spreadsheets to PDF"
+      operations:
+        - "Export directly as PDF using File > Export Directly as PDF"
+        - "Open the PDF Options dialog via File > Export as PDF"
+        - "Select which sheets or page ranges to include in the PDF"
+        - "Set JPEG image compression quality for the PDF"
+        - "Export as PDF/A-1b, PDF/A-2b, or PDF/A-3b for archival compliance"
+        - "Export as PDF/UA for universal accessibility"
+        - "Create a hybrid PDF (ODF embedded inside PDF)"
+        - "Add a watermark text to the exported PDF"
+        - "Password-protect the PDF (open password and/or permissions password)"
+        - "Apply a digital signature to the exported PDF"
+        - "Set PDF initial view options (zoom level, page layout)"
+        - "Export form fields as fillable PDF form elements"
+    Other_Formats:
+      description: "Importing and exporting in additional formats"
+      operations:
+        - "Export to HTML via File > Save As > HTML Document (Calc)"
+        - "Import data from a web page via Sheet > Insert Sheet from File (HTML)"
+        - "Export to XHTML via File > Export"
+        - "Open a dBASE (.dbf) file"
+        - "Save as dBASE format"
+        - "Open an XML Spreadsheet file"
+        - "Import data from a DIF (Data Interchange Format) file"
+        - "Save as DIF format"
+        - "Export to SYLK (Symbolic Link) format"
+        - "Import a Lotus 1-2-3 (.wk1, .wks) file"
+        - "Email the spreadsheet in current format via File > Send > Email Document"
+        - "Email as ODS via File > Send > Email as OpenDocument Spreadsheet"
+        - "Email as XLSX via File > Send > Email as Microsoft Excel"
+        - "Email as PDF via File > Send > Email as PDF"
+
+Printing_and_Page_Layout:
+  description: "Configuring and executing spreadsheet printing, previewing, and PDF output"
+  subcategories:
+    Print_Ranges:
+      description: "Defining which cells are printed"
+      operations:
+        - "Define a print range via Format > Print Ranges > Define"
+        - "Add to an existing print range via Format > Print Ranges > Add"
+        - "Edit print range boundaries via Format > Print Ranges > Edit"
+        - "Clear all print ranges via Format > Print Ranges > Clear"
+        - "Enter page break preview mode via View > Page Break"
+        - "Drag page break lines in Page Break view to adjust breaks"
+        - "Insert a manual row page break via Sheet > Insert Page Break > Row Break"
+        - "Insert a manual column page break via Sheet > Insert Page Break > Column Break"
+        - "Delete a manual page break via Sheet > Delete Page Break"
+        - "Define rows to repeat on every printed page (Format > Print Ranges > Edit > Rows to repeat)"
+        - "Define columns to repeat on every printed page"
+    Page_Style_Settings:
+      description: "Configuring paper size, orientation, margins, and scale"
+      operations:
+        - "Open Page Style dialog via Format > Page Style"
+        - "Set paper size (A4, Letter, Legal, etc.) in Page Style > Page tab"
+        - "Set page orientation (Portrait or Landscape)"
+        - "Set top, bottom, left, and right margins"
+        - "Set page scaling by percentage (reduce or enlarge print)"
+        - "Scale the print range to fit a specific number of pages wide and/or tall"
+        - "Set page order (top-to-bottom-then-right or left-to-right-then-down)"
+        - "Choose which elements to print: column/row headers, grid lines, comments, charts, objects"
+        - "Choose to print formulas instead of calculated values"
+        - "Print zero values or suppress them"
+        - "Set the first page number for the sheet"
+    Headers_and_Footers:
+      description: "Adding recurring content at the top and bottom of printed pages"
+      operations:
+        - "Enable or disable a header via Format > Page Style > Header tab"
+        - "Edit header content (left/center/right sections) via Edit button"
+        - "Insert auto-filled fields in header: Page Number, Page Count, Date, Time, Sheet Name, File Name"
+        - "Format header text (font, color, bold, italic)"
+        - "Enable or disable a footer via Format > Page Style > Footer tab"
+        - "Edit footer content with separate left/center/right sections"
+        - "Enable a different first-page header/footer"
+        - "Enable different left/right-page headers/footers"
+        - "Set header and footer margins and spacing"
+    Printing:
+      description: "Sending a spreadsheet to a physical printer"
+      operations:
+        - "Print directly to the default printer via File > Print Directly (no dialog)"
+        - "Open the Print dialog via Ctrl+P or File > Print"
+        - "Select a printer from the list"
+        - "Set the number of copies and collation"
+        - "Print all sheets, selected sheets, or a selected cell range"
+        - "Print a subset of pages by page number range"
+        - "Print multiple sheets per page (page layout)"
+        - "Add borders around each printed page"
+        - "Open print preview via File > Print Preview or Ctrl+Shift+O"
+        - "Navigate pages in Print Preview"
+        - "Set grayscale printing via Tools > Options > LibreOffice > Print"
+
+Database_Connectivity:
+  description: "Connecting LibreOffice Calc to external databases and using Calc as a data source"
+  subcategories:
+    Registered_Data_Sources:
+      description: "Accessing databases registered with LibreOffice"
+      operations:
+        - "Open the Data Sources panel via View > Data Sources (F4)"
+        - "Browse registered database tables and queries in the Data Sources panel"
+        - "Drag a table from the Data Sources panel into the spreadsheet"
+        - "Insert data from a query result into the spreadsheet"
+        - "Register a new database via Tools > Options > LibreOffice Base > Databases > New"
+        - "Edit a registered database connection"
+        - "Delete a registered database from the registry"
+    External_Data_Import:
+      description: "Pulling data from external files and web sources"
+      operations:
+        - "Import external data via Sheet > Insert Sheet from File"
+        - "Link to external data via Sheet > External Links"
+        - "Import a web page table via Sheet > External Links using a URL"
+        - "Set automatic refresh interval for an external data link"
+        - "Manage external links via Edit > External Links"
+        - "Manually refresh an external data link"
+        - "Remove an external data link and keep the current values"
+    Calc_as_Database:
+      description: "Using Calc spreadsheet as a data source for other components"
+      operations:
+        - "Register a Calc spreadsheet as a data source for mail merge in Writer"
+        - "Define a named range to use as a data table within Calc"
+        - "Use Calc as the data source for a Base form or report"
+        - "Export a Calc sheet to a Base table via copy/paste or import wizard"
+        - "Connect Calc to MySQL, PostgreSQL, or SQLite via JDBC or ODBC"
+        - "Connect Calc to MS SQL Server via ODBC data source"
+
+Named_Ranges_and_References:
+  description: "Creating and using named cell ranges, expressions, and labels for clearer formulas"
+  subcategories:
+    Defining_Named_Ranges:
+      description: "Creating and managing named ranges and expressions"
+      operations:
+        - "Define a named range via Sheet > Named Ranges and Expressions > Define"
+        - "Type a name in the Name Box and press Enter to quickly name the current selection"
+        - "Open the Manage Named Ranges dialog via Sheet > Named Ranges and Expressions > Manage"
+        - "Edit the reference or scope of an existing named range"
+        - "Delete a named range from the Manage dialog"
+        - "Define a named constant (e.g., TAX_RATE) as a fixed value"
+        - "Define a named formula expression for reuse"
+        - "Create a name from the row/column label using Sheet > Named Ranges and Expressions > Create from Selection"
+        - "Set the scope of a named range to the whole document or a specific sheet"
+    Using_Named_Ranges:
+      description: "Referencing and navigating named ranges in formulas and the UI"
+      operations:
+        - "Use a named range in a formula by typing its name"
+        - "Navigate to a named range using the Name Box dropdown"
+        - "Navigate to a named range using the Navigator (F5)"
+        - "Insert a named range reference into a formula via Sheet > Named Ranges and Expressions > Insert"
+        - "Use a named range as a print range definition"
+        - "Use a named range as a data validation list source"
+        - "Automatically apply column/row labels as range names via Tools > Options > LibreOffice Calc > Formula"
+    Named_Print_Ranges:
+      description: "Defining reusable print area names"
+      operations:
+        - "Define a named print range via Sheet > Named Ranges and Expressions > Define (set to print range)"
+        - "Select a named print range in the Print dialog"
+        - "Clear a named print range"
+
+Worksheet_Operations:
+  description: "Managing individual sheets within a workbook"
+  subcategories:
+    Sheet_CRUD:
+      description: "Creating, deleting, and organizing sheets"
+      operations:
+        - "Insert a new blank sheet via Sheet > Insert Sheet"
+        - "Insert a new sheet at the beginning, before, or after a specific sheet"
+        - "Insert a sheet from an external Calc file"
+        - "Delete the current sheet via Sheet > Delete Sheet"
+        - "Delete multiple selected sheets at once"
+        - "Move a sheet to a new position by dragging its tab"
+        - "Move a sheet via Sheet > Move or Copy Sheet dialog"
+        - "Copy a sheet within the document via Sheet > Move or Copy Sheet (Copy checkbox)"
+        - "Copy a sheet to another open document"
+        - "Rename a sheet by double-clicking its tab"
+        - "Rename a sheet via Sheet > Sheet Tab > Rename Sheet"
+    Sheet_Visibility:
+      description: "Hiding and showing sheets"
+      operations:
+        - "Hide the current sheet via Sheet > Sheet Tab > Hide Sheet"
+        - "Show a hidden sheet via Sheet > Sheet Tab > Show Sheet"
+        - "Navigate to the first/last sheet tab using the sheet navigation arrows"
+    Sheet_Tab_Appearance:
+      description: "Customizing sheet tab color and layout"
+      operations:
+        - "Assign a color to a sheet tab via Sheet > Sheet Tab > Tab Color"
+        - "Remove the tab color to use the default"
+        - "Select multiple sheet tabs by Ctrl+clicking them"
+        - "Deselect all sheet tabs by clicking a non-selected tab"
+    Cell_and_Range_Operations:
+      description: "Inserting, deleting, and shifting cells within a sheet"
+      operations:
+        - "Insert a single row above the current row via Sheet > Insert Rows > Rows Above"
+        - "Insert multiple rows"
+        - "Delete the current row via Sheet > Delete Rows"
+        - "Insert a column to the left via Sheet > Insert Columns > Columns Before"
+        - "Delete the current column via Sheet > Delete Columns"
+        - "Insert cells and shift existing cells down or right via Insert > Cells"
+        - "Delete cells and shift remaining cells up or left via Sheet > Delete Cells"
+        - "Clear only the contents of cells (Delete key)"
+        - "Clear contents, formats, or comments selectively via Sheet > Clear Cells > Clear All"
+        - "Paste Special to paste only values, formats, formulas, or comments (Ctrl+Shift+V)"
+        - "Transpose a copied range during Paste Special"
+
+View_and_Window_Management:
+  description: "Controlling how spreadsheets are displayed on screen and managing multiple windows"
+  subcategories:
+    Zoom_and_Display:
+      description: "Adjusting the view scale and display density"
+      operations:
+        - "Zoom in using the zoom slider in the Status Bar"
+        - "Zoom out using the zoom slider in the Status Bar"
+        - "Set an exact zoom percentage via View > Zoom > Zoom dialog"
+        - "Zoom to fit the entire page in the window via View > Zoom > Entire Page"
+        - "Zoom to fit the selection via View > Zoom > Optimal Width"
+        - "Toggle between Normal and Page Break view via View > Page Break"
+    Freezing_and_Splitting:
+      description: "Locking rows/columns in place while scrolling or splitting the view"
+      operations:
+        - "Freeze rows above and columns to the left of the active cell via View > Freeze Rows and Columns"
+        - "Unfreeze rows and columns via View > Freeze Rows and Columns (toggle)"
+        - "Split the window at the active cell into four panes via View > Split Window"
+        - "Remove the split via View > Split Window (toggle)"
+        - "Drag the split bar to reposition the split boundary"
+    Window_Management:
+      description: "Working with multiple document windows and views"
+      operations:
+        - "Open a new window for the same document via Window > New Window"
+        - "Arrange multiple windows side by side via Window > Tile Windows"
+        - "Switch between open windows via the Window menu"
+        - "Close the current window"
+        - "Open a second LibreOffice Calc instance for comparing documents"
+    Toolbars_and_Sidebar:
+      description: "Customizing which toolbars and panels are visible"
+      operations:
+        - "Show or hide the Standard toolbar via View > Toolbars > Standard"
+        - "Show or hide the Formatting toolbar via View > Toolbars > Formatting"
+        - "Show or hide the Formula Bar via View > Formula Bar"
+        - "Show or hide the Sidebar via View > Sidebar"
+        - "Switch the Sidebar deck (Properties, Styles, Gallery, Navigator, Functions)"
+        - "Add a command to a toolbar via Tools > Customize > Toolbars"
+        - "Create a custom toolbar"
+        - "Reset a toolbar to its default layout"
+    Status_Bar:
+      description: "Reading and customizing the status bar information strip"
+      operations:
+        - "Read the current sum/average/count of selected cells in the Status Bar"
+        - "Change the Status Bar aggregate function (Sum, Average, Max, Min, Count, CountA)"
+        - "Read the current page style name from the Status Bar"
+        - "Toggle Insert/Overwrite mode via the Status Bar indicator"
+        - "Identify the document modification state from the Status Bar"
+
+Styles_and_Templates:
+  description: "Using cell styles and spreadsheet templates to enforce consistent formatting"
+  subcategories:
+    Cell_Styles:
+      description: "Predefined named formatting sets for cells"
+      operations:
+        - "Apply the 'Heading 1' or 'Heading 2' cell style to a title row"
+        - "Apply the 'Good', 'Bad', or 'Neutral' cell styles for status indicators"
+        - "Apply the 'Result' cell style to summary cells"
+        - "Apply the 'Default' style to reset all custom formatting"
+        - "Create a new cell style based on current cell formatting"
+        - "Modify a cell style and have all cells using that style update automatically"
+        - "Import styles from another document via Styles > Load Styles"
+    Templates:
+      description: "Creating and using spreadsheet templates for repeated document structures"
+      operations:
+        - "Save the current document as a template via File > Templates > Save as Template"
+        - "Open a new document from a template via File > New > Templates"
+        - "Set a custom template as the default template for new spreadsheets"
+        - "Edit an existing template via File > Templates > Manage Templates > Edit"
+        - "Delete a template via File > Templates > Manage Templates"
+        - "Organize templates into categories"
+
+Images_and_Graphics:
+  description: "Inserting and managing images, shapes, and other graphical objects in spreadsheets"
+  subcategories:
+    Images:
+      description: "Inserting and formatting raster and vector images"
+      operations:
+        - "Insert an image from file via Insert > Image"
+        - "Insert an image from the Gallery sidebar deck"
+        - "Drag and drop an image file directly onto the spreadsheet"
+        - "Resize an image by dragging its handles"
+        - "Reposition an image by dragging it"
+        - "Crop an image using the image toolbar"
+        - "Set image anchor (to cell, to page, as character)"
+        - "Wrap text around an image"
+        - "Open the Image dialog to set size, position, and wrap precisely"
+        - "Delete an image by selecting it and pressing Delete"
+    Drawing_Shapes:
+      description: "Adding vector drawing elements to a spreadsheet"
+      operations:
+        - "Show the Drawing toolbar via View > Toolbars > Drawing"
+        - "Draw a rectangle, ellipse, or line with the Drawing toolbar tools"
+        - "Insert a text box via Insert > Text Box"
+        - "Group multiple drawing objects via right-click > Group"
+        - "Align multiple objects (left, center, right, top, middle, bottom)"
+        - "Apply fill color and border to a drawing shape"
+        - "Apply a drop shadow to a shape"
+    OLE_Objects:
+      description: "Embedding objects from other applications"
+      operations:
+        - "Insert an OLE object (e.g., a formula or another spreadsheet) via Insert > OLE Object"
+        - "Edit an embedded OLE object in-place by double-clicking"
+        - "Link an OLE object rather than embedding it"
+
+Customization_and_Settings:
+  description: "Configuring LibreOffice Calc behavior, interface, and user preferences"
+  subcategories:
+    Application_Options:
+      description: "Global settings that affect how Calc behaves"
+      operations:
+        - "Change the default file format (ODS vs. XLSX) via Tools > Options > Load/Save > General"
+        - "Set the number of sheets in a new workbook via Tools > Options > LibreOffice Calc > Defaults"
+        - "Change the default font for new documents"
+        - "Enable or disable AutoCorrect via Tools > AutoCorrect Options"
+        - "Set calculation precision and iterative calculation options via Tools > Options > LibreOffice Calc > Calculate"
+        - "Set the date system (1900 or 1904) via Tools > Options > LibreOffice Calc > Calculate"
+        - "Configure grammar checking and spelling via Tools > Options > Language Settings"
+        - "Set the locale and default currency via Tools > Options > Language Settings > Languages"
+        - "Enable multi-threaded calculation via Tools > Options > LibreOffice Calc > Calculate"
+        - "Manage AutoCorrect entries for Calc via Tools > AutoCorrect Options"
+    Keyboard_Shortcuts:
+      description: "Viewing and assigning keyboard shortcuts"
+      operations:
+        - "Open keyboard shortcut assignment via Tools > Customize > Keyboard"
+        - "Assign a new shortcut key to a Calc command"
+        - "Remove an existing shortcut assignment"
+        - "Reset all shortcuts to default"
+        - "Save a custom keyboard shortcut configuration"
+    Custom_Menus_and_Toolbars:
+      description: "Modifying the interface layout"
+      operations:
+        - "Add or remove commands from a menu via Tools > Customize > Menus"
+        - "Create a new custom menu"
+        - "Reorder menu items"
+        - "Add a command to a toolbar via Tools > Customize > Toolbars"
+        - "Create a new custom toolbar"
+        - "Assign a macro to a toolbar button or menu item"
+    Extensions_and_Add-ons:
+      description: "Installing and managing extensions that extend Calc's capabilities"
+      operations:
+        - "Open the Extension Manager via Tools > Extension Manager"
+        - "Install an extension from a local .oxt file"
+        - "Install an extension from the LibreOffice Extension website"
+        - "Enable or disable an installed extension"
+        - "Remove an installed extension"
+        - "Check for extension updates"

@@ -1,0 +1,1054 @@
+# Feature Taxonomy: GIMP (GNU Image Manipulation Program)
+# Scope: Full software — all menus, tools, panels, dialogs, filters, scripting
+# Generated: 2026-06-22
+# Sources:
+#   - https://docs.gimp.org/3.0/en/  (GIMP 3.0 User Manual, full TOC)
+#   - https://docs.gimp.org/2.10/en/filters.html  (Filters chapter)
+#   - https://docs.gimp.org/3.0/en/gimp-colors-menu.html  (Colors menu)
+#   - https://docs.gimp.org/3.0/en/gimp-concepts-main-windows.html  (Dialogs & Panels)
+#   - https://en.wikipedia.org/wiki/GIMP  (Feature overview)
+#   - https://developer.gimp.org/resource/script-fu/scriptfu-tools/  (Scripting)
+#   - https://www.gimp.org/release-notes/gimp-3.0.html  (GIMP 3.0 new features)
+
+# ──────────────────────────────────────────────────────────
+# SELECTION TOOLS
+# ──────────────────────────────────────────────────────────
+SelectionTools:
+  description: "Tools for defining the region of the image that subsequent operations affect."
+  subcategories:
+    BasicSelectionTools:
+      description: "Geometric and freehand selection shapes."
+      operations:
+        - "Draw a rectangular selection with the Rectangle Select tool"
+        - "Draw an elliptical / circular selection with the Ellipse Select tool"
+        - "Draw a freehand selection outline with the Free Select (Lasso) tool"
+        - "Add to an existing selection by holding Shift"
+        - "Subtract from an existing selection by holding Ctrl"
+        - "Intersect selections by holding Shift+Ctrl"
+        - "Feather a selection edge during tool use"
+        - "Set fixed aspect ratio or exact dimensions for rectangle/ellipse selection"
+        - "Round the corners of a rectangular selection"
+        - "Expand selection from center outward"
+
+    SmartSelectionTools:
+      description: "Automatic or semi-automatic selection based on color and edges."
+      operations:
+        - "Select a contiguous color region with the Fuzzy Select (Magic Wand) tool"
+        - "Select all pixels of a given color with the Select by Color tool"
+        - "Trace an object edge with the Scissors (Intelligent Scissors) tool"
+        - "Separate a foreground object from background with the Foreground Select tool"
+        - "Adjust threshold/sample-merged options on Fuzzy Select"
+        - "Anti-alias a selection edge"
+
+    SelectionModification:
+      description: "Transforming or adjusting an existing selection."
+      operations:
+        - "Select All (Select > All)"
+        - "Deselect / Select None"
+        - "Invert selection"
+        - "Feather selection by a pixel radius (Select > Feather)"
+        - "Sharpen (un-feather) a selection"
+        - "Grow selection by N pixels"
+        - "Shrink selection by N pixels"
+        - "Create a border selection of fixed width"
+        - "Float a selection as a floating layer"
+        - "Convert selection to path"
+        - "Save selection to a named channel"
+        - "Restore a selection from a saved channel"
+        - "Toggle Quick Mask (red overlay)"
+
+# ──────────────────────────────────────────────────────────
+# PAINT TOOLS
+# ──────────────────────────────────────────────────────────
+PaintTools:
+  description: "Tools for applying color, texture, or effects to the canvas by hand."
+  subcategories:
+    DrawingPainting:
+      description: "Direct mark-making and painting tools."
+      operations:
+        - "Draw hard-edged marks with the Pencil tool"
+        - "Paint with anti-aliased strokes using the Paintbrush tool"
+        - "Spray paint with falloff using the Airbrush tool"
+        - "Write calligraphic strokes with the Ink tool"
+        - "Paint with natural media dynamics using MyPaint Brush tool"
+        - "Erase pixels to transparency or background color with the Eraser tool"
+        - "Paint along a drawn path (Edit > Stroke Path)"
+        - "Adjust brush size, angle, and aspect ratio in Tool Options"
+        - "Enable brush dynamics (pressure, velocity, tilt) for tablet support"
+        - "Set brush spacing and jitter"
+        - "Paint with a custom brush pattern"
+
+    FillAndGradient:
+      description: "Filling areas with solid color or gradients."
+      operations:
+        - "Flood-fill a selection or contiguous region with the Bucket Fill tool"
+        - "Fill by color similarity threshold"
+        - "Apply a linear gradient with the Blend (Gradient) tool"
+        - "Apply a radial gradient"
+        - "Apply a conical, square, or spiral gradient"
+        - "Apply a shaped gradient following object edges"
+        - "Create a custom gradient in the Gradient Editor"
+        - "Set gradient blend mode and opacity"
+        - "Fill with a pattern instead of a solid color"
+        - "Fill only the selection, ignoring surrounding pixels"
+
+    RetouchingTools:
+      description: "Non-destructive correction and retouching painting tools."
+      operations:
+        - "Clone pixels from a source point with the Clone tool"
+        - "Heal imperfections blending with surroundings using the Heal tool"
+        - "Clone with perspective correction using Perspective Clone tool"
+        - "Blur or sharpen areas by painting with the Blur/Sharpen tool"
+        - "Smear and drag pixels with the Smudge tool"
+        - "Lighten areas with the Dodge tool"
+        - "Darken areas with the Burn tool"
+        - "Set dodge/burn range (shadows, midtones, highlights)"
+
+# ──────────────────────────────────────────────────────────
+# TRANSFORM TOOLS
+# ──────────────────────────────────────────────────────────
+TransformTools:
+  description: "Tools that alter the geometry or position of layers, selections, or paths."
+  subcategories:
+    BasicTransforms:
+      description: "Simple geometric transformations."
+      operations:
+        - "Move a layer, selection, or path with the Move tool"
+        - "Crop the canvas or a layer with the Crop tool"
+        - "Rotate a layer or selection interactively with the Rotate tool"
+        - "Scale a layer or selection with the Scale tool"
+        - "Shear a layer horizontally or vertically with the Shear tool"
+        - "Apply perspective distortion with the Perspective tool"
+        - "Flip a layer horizontally or vertically with the Flip tool"
+        - "Enter exact transform values numerically in the transform dialog"
+        - "Apply a transform and commit or cancel"
+        - "Transform a selection border only (not layer content)"
+
+    AdvancedTransforms:
+      description: "Complex and non-linear geometric operations."
+      operations:
+        - "Warp and liquify pixels non-destructively with the Warp Transform tool"
+        - "Deform an object along a cage mesh with the Cage Transform tool"
+        - "Apply a 3D rotation transform with the 3D Transform tool"
+        - "Combine multiple transforms interactively with the Unified Transform tool"
+        - "Place and drag handles for freeform transform with the Handle Transform tool"
+        - "Align multiple layers relative to canvas or to each other with the Align tool"
+        - "Distribute layers with equal spacing using the Align tool distribute options"
+
+    CanvasTransforms:
+      description: "Whole-image and canvas-level transformations via Image menu."
+      operations:
+        - "Scale image (Image > Scale Image) with resampling method"
+        - "Resize canvas without scaling (Image > Canvas Size)"
+        - "Fit canvas to layers (Image > Fit Canvas to Layers)"
+        - "Flatten image to single layer (Image > Flatten Image)"
+        - "Rotate canvas 90° CW, 90° CCW, or 180° (Image > Transform)"
+        - "Flip canvas horizontally or vertically (Image > Transform)"
+        - "Autocrop image to remove uniform borders"
+        - "Guillotine (slice image into pieces along guides)"
+
+# ──────────────────────────────────────────────────────────
+# PATH & VECTOR TOOLS
+# ──────────────────────────────────────────────────────────
+PathVectorTools:
+  description: "Bezier path creation, editing, and vector-layer operations."
+  subcategories:
+    PathEditing:
+      description: "Drawing and manipulating Bezier curves and vector paths."
+      operations:
+        - "Create a new path with the Paths tool (Bezier Pen)"
+        - "Add anchor points to a path"
+        - "Move anchor points and control handles"
+        - "Delete anchor points from a path"
+        - "Toggle between corner and smooth anchor point types"
+        - "Convert a selection to a path"
+        - "Convert a path to a selection"
+        - "Stroke a path with the current paint tool or a line style"
+        - "Fill a path with a color or pattern"
+        - "Import and export paths as SVG"
+
+    VectorLayers:
+      description: "GIMP 3.x non-destructive vector layer features."
+      operations:
+        - "Create a path layer (Paths tool 'New Layer' option in GIMP 3.2)"
+        - "Set stroke color and fill color on a vector/path layer"
+        - "Adjust stroke width on a path layer non-destructively"
+        - "Apply non-destructive rotation, scale, and transform to path layer"
+        - "Edit path geometry while preserving fill/stroke settings"
+
+# ──────────────────────────────────────────────────────────
+# TEXT TOOLS
+# ──────────────────────────────────────────────────────────
+TextTools:
+  description: "Creating and manipulating text on the canvas."
+  subcategories:
+    TextCreation:
+      description: "Adding and editing text content."
+      operations:
+        - "Create a text layer with the Text tool"
+        - "Type and edit text inline on the canvas"
+        - "Set font family and font face (bold, italic, etc.)"
+        - "Set font size in pixels or points"
+        - "Set text color"
+        - "Enable anti-aliasing on text"
+        - "Open the full Text Editor dialog for multiline text"
+        - "Use dynamic text input with Pango markup"
+
+    TextFormatting:
+      description: "Controlling the layout and appearance of text."
+      operations:
+        - "Adjust line spacing (leading)"
+        - "Adjust letter spacing (tracking/kerning)"
+        - "Set text alignment (left, right, center, justify)"
+        - "Indent text"
+        - "Adjust baseline offset"
+        - "Set text direction (LTR / RTL)"
+        - "Change text language for spell-check"
+
+    TextConversion:
+      description: "Converting text layers to other types."
+      operations:
+        - "Render text to pixels (flatten text layer)"
+        - "Convert text layer to path (for further editing)"
+        - "Apply transform tools to a text layer"
+        - "Add a layer mask to a text layer"
+
+# ──────────────────────────────────────────────────────────
+# COLOR TOOLS
+# ──────────────────────────────────────────────────────────
+ColorTools:
+  description: "Tools and menu commands for measuring, picking, and adjusting color."
+  subcategories:
+    ColorPicking:
+      description: "Sampling and setting colors."
+      operations:
+        - "Pick a foreground or background color from the canvas with the Color Picker tool"
+        - "Sample average color of an area by setting Pick-size radius"
+        - "Toggle between picking foreground and background color"
+        - "Add a sample point for persistent color reading"
+        - "Open the Foreground/Background Color dialog to set color by hex, RGB, HSV, LCH, CMYK"
+        - "Use the color wheel selector"
+        - "Use the watercolor selector"
+        - "Swap foreground and background colors (X key)"
+        - "Reset foreground to black and background to white (D key)"
+
+    TonalAdjustments:
+      description: "Histogram-based tonal and exposure corrections."
+      operations:
+        - "Adjust brightness and contrast (Colors > Brightness-Contrast)"
+        - "Adjust levels with input/output sliders per channel (Colors > Levels)"
+        - "Auto-stretch levels"
+        - "Adjust tonal response with the Curves editor (Colors > Curves)"
+        - "Edit a curve for individual R, G, B, or A channels"
+        - "Adjust shadows and highlights separately (Colors > Shadows-Highlights)"
+        - "Set exposure in stops (Colors > Exposure)"
+        - "Posterize to reduce to N tonal levels (Colors > Posterize)"
+        - "Convert to pure black-and-white with Threshold (Colors > Threshold)"
+        - "Apply local threshold (adaptive) for binarization"
+
+    HueAndSaturation:
+      description: "Color cast and saturation adjustments."
+      operations:
+        - "Shift hue, adjust saturation and lightness (Colors > Hue-Saturation)"
+        - "Adjust per-color-range hue/saturation (Reds, Yellows, Greens, Cyans, Blues, Magentas)"
+        - "Boost or reduce global saturation (Colors > Saturation)"
+        - "Adjust color balance for shadows, midtones, highlights (Colors > Color Balance)"
+        - "Adjust color temperature (warm/cool) (Colors > Color Temperature)"
+        - "Adjust hue and chroma separately (Colors > Hue Chroma)"
+        - "Colorize a grayscale image (Colors > Colorize)"
+
+    ColorInversion:
+      description: "Inverting and negating colors."
+      operations:
+        - "Invert all colors (Colors > Invert)"
+        - "Invert in linear light space (Colors > Linear Invert)"
+        - "Invert only brightness/value (Colors > Value Invert)"
+
+    AutoColorCorrection:
+      description: "One-click automatic color fixes."
+      operations:
+        - "Auto White Balance (Colors > Auto > White Balance)"
+        - "Equalize tonal distribution (Colors > Auto > Equalize)"
+        - "Stretch contrast to full range (Colors > Auto > Stretch Contrast)"
+        - "Stretch contrast in HSV color space (Colors > Auto > Stretch Contrast HSV)"
+        - "Auto enhance color vibrancy (Colors > Auto > Color Enhance)"
+
+    ChannelOperations:
+      description: "Decomposing and composing color channels."
+      operations:
+        - "Mix color channels with weights (Colors > Components > Channel Mixer)"
+        - "Extract a single component (R, G, B, H, S, V, etc.) as grayscale"
+        - "Convert to monochrome with channel weighting (Mono Mixer)"
+        - "Decompose image into component layers (Colors > Components > Decompose)"
+        - "Compose a multi-channel image from grayscale layers (Colors > Components > Compose)"
+        - "Recompose after editing decomposed channels"
+
+    DesaturateAndMap:
+      description: "Converting color to grayscale and mapping palettes."
+      operations:
+        - "Desaturate using luminosity, lightness, or average (Colors > Desaturate)"
+        - "Convert color to grayscale intelligently (Colors > Desaturate > Color to Gray)"
+        - "Apply sepia toning (Colors > Desaturate > Sepia)"
+        - "Map tones through a gradient (Colors > Map > Gradient Map)"
+        - "Map tones through a palette (Colors > Map > Palette Map)"
+        - "Exchange one color for another (Colors > Map > Color Exchange)"
+        - "Rotate hues around the wheel (Colors > Map > Rotate Colors)"
+        - "Apply alien mathematical color mapping (Colors > Map > Alien Map)"
+        - "Colorize based on a reference sample (Colors > Map > Sample Colorize)"
+        - "Make a specific color transparent (Colors > Color to Alpha)"
+
+    ToneMapping:
+      description: "HDR and high-bit-depth tone compression."
+      operations:
+        - "Apply Fattal 2002 tone-mapping algorithm"
+        - "Apply Mantiuk 2006 tone-mapping algorithm"
+        - "Apply Reinhard 2005 tone-mapping algorithm"
+        - "Reduce posterization with STRESS algorithm"
+        - "Apply Retinex (multi-scale) tone compression"
+
+    ColorInfo:
+      description: "Analyzing and exporting color information."
+      operations:
+        - "View histogram of current layer or selection (Colors > Info > Histogram)"
+        - "Export histogram data to a file"
+        - "Calculate border average color of a selection"
+        - "Smooth palette colors"
+        - "View RGB Clip warnings for out-of-gamut pixels"
+        - "Mark 'Hot' overexposed NTSC/PAL colors"
+
+# ──────────────────────────────────────────────────────────
+# LAYER MANAGEMENT
+# ──────────────────────────────────────────────────────────
+LayerManagement:
+  description: "Creating, organizing, compositing, and managing image layers."
+  subcategories:
+    LayerCreation:
+      description: "Adding and duplicating layers."
+      operations:
+        - "Create a new blank layer (Layer > New Layer)"
+        - "Duplicate an existing layer (Layer > Duplicate Layer)"
+        - "Create a layer from a selection (Layer > New Layer from Selection)"
+        - "Copy and paste as a new layer (Edit > Paste As > New Layer)"
+        - "Import external image as a new layer"
+        - "Create a text layer with the Text tool"
+        - "Create a layer group (Layer > New Layer Group)"
+        - "Create a layer set to organize multiple layers (GIMP 3.0)"
+
+    LayerStack:
+      description: "Ordering and navigating the layer stack."
+      operations:
+        - "Move layer up one level in the stack"
+        - "Move layer down one level in the stack"
+        - "Move layer to top of stack"
+        - "Move layer to bottom of stack"
+        - "Reorder layers by dragging in the Layers dialog"
+        - "Select previous or next layer"
+        - "Search for a layer by name (GIMP 3.0)"
+
+    LayerProperties:
+      description: "Setting layer attributes and metadata."
+      operations:
+        - "Rename a layer"
+        - "Set layer opacity (0–100%)"
+        - "Set layer blend mode (Normal, Multiply, Screen, Overlay, Dodge, Burn, Soft Light, Hard Light, Difference, Hue, Saturation, Color, Luminosity, etc.)"
+        - "Toggle layer visibility (eye icon)"
+        - "Lock a layer against edits"
+        - "Lock layer alpha channel"
+        - "Link layers to move together"
+        - "Set layer color tag"
+        - "Resize a layer to a specific size (Layer > Layer Boundary Size)"
+        - "Resize layer to image size (Layer > Layer to Image Size)"
+        - "Scale a layer (Layer > Scale Layer)"
+        - "Offset (shift) a layer (Layer > Offset)"
+
+    LayerMerge:
+      description: "Combining or flattening layers."
+      operations:
+        - "Merge down: merge a layer with the one below it"
+        - "Flatten image: collapse all layers into one"
+        - "Merge visible layers into one"
+        - "Anchor a floating layer to the layer below"
+        - "Merge a layer group into a single layer"
+
+    LayerMasks:
+      description: "Non-destructive masking using grayscale channel attached to a layer."
+      operations:
+        - "Add a layer mask (white, black, from selection, from alpha, from grayscale copy)"
+        - "Apply (commit) a layer mask permanently"
+        - "Delete (discard) a layer mask"
+        - "Enable / disable a layer mask"
+        - "Show the layer mask as a red overlay"
+        - "Invert a layer mask"
+        - "Paint on a layer mask with a brush"
+        - "Copy a layer mask from one layer to another"
+
+    LayerTransparency:
+      description: "Alpha channel and transparency operations."
+      operations:
+        - "Add an alpha channel to a layer"
+        - "Remove the alpha channel from a layer"
+        - "Flatten alpha to background color"
+        - "Select by color range from alpha channel"
+        - "Threshold the alpha channel"
+        - "Semi-flatten layer transparency"
+
+# ──────────────────────────────────────────────────────────
+# CHANNELS
+# ──────────────────────────────────────────────────────────
+Channels:
+  description: "Managing RGB, alpha, and custom selection channels."
+  subcategories:
+    ChannelOperations:
+      description: "Working with color and custom channels."
+      operations:
+        - "View individual R, G, B, or Alpha channels in the Channels dialog"
+        - "Toggle channel visibility"
+        - "Create a custom (selection) channel"
+        - "Convert a selection to a channel"
+        - "Convert a channel back to a selection"
+        - "Rename a channel"
+        - "Duplicate a channel"
+        - "Delete a channel"
+        - "Combine channels using operations (union, intersection, subtract)"
+
+# ──────────────────────────────────────────────────────────
+# IMAGE MANAGEMENT
+# ──────────────────────────────────────────────────────────
+ImageManagement:
+  description: "File operations, image properties, and multi-image management."
+  subcategories:
+    FileOperations:
+      description: "Opening, saving, and exporting image files."
+      operations:
+        - "Create a new image with specified dimensions, resolution, and color mode (File > New)"
+        - "Open an existing image file (File > Open)"
+        - "Open a recent file from history"
+        - "Open image as layers into the current image"
+        - "Open location (URL)"
+        - "Save in GIMP native XCF format (File > Save / Save As)"
+        - "Export image to a non-native format (File > Export As)"
+        - "Overwrite the previously exported file (File > Overwrite)"
+        - "Import a PDF, SVG, or other format as image"
+        - "Print an image (File > Print)"
+        - "Create image from clipboard (File > Create > From Clipboard)"
+        - "Create image from a screenshot (File > Create > Screenshot)"
+        - "Create image from a scanner (File > Create > From Scanner)"
+
+    SupportedFormats:
+      description: "File formats that GIMP can read and write."
+      operations:
+        - "Save/export as JPEG (with quality and metadata options)"
+        - "Save/export as PNG (with compression level)"
+        - "Save/export as GIF (with animation and indexed color)"
+        - "Save/export as TIFF (with layer, compression options)"
+        - "Save/export as WebP (lossy or lossless)"
+        - "Save/export as HEIF/HEIC"
+        - "Save/export as BMP"
+        - "Save/export as PSD (Adobe Photoshop)"
+        - "Save/export as SVG"
+        - "Save/export as PDF"
+        - "Save/export as ICO (icon)"
+        - "Save/export as TGA"
+        - "Save/export as EXR (OpenEXR HDR)"
+        - "Save/export as APNG (animated PNG)"
+
+    ImageProperties:
+      description: "Adjusting image-level properties and modes."
+      operations:
+        - "Change image mode to RGB (Image > Mode > RGB)"
+        - "Change image mode to Grayscale"
+        - "Change image mode to Indexed (palettized) with dithering options"
+        - "Change image precision: 8-bit, 16-bit, 32-bit integer or float (Image > Precision)"
+        - "Set image color profile (Image > Color Management)"
+        - "Set image resolution (DPI) (Image > Print Size)"
+        - "View and edit image metadata (EXIF, IPTC, XMP) via File > Image Properties or filters"
+        - "Duplicate an image into a new window (Image > Duplicate)"
+        - "Merge all visible layers to a new image"
+
+    GuidesAndGrids:
+      description: "Using alignment aids."
+      operations:
+        - "Add a horizontal or vertical guide by dragging from ruler"
+        - "Add guide at exact position (Image > Guides > New Guide)"
+        - "Delete a guide"
+        - "Remove all guides"
+        - "Show/hide guides (View > Show Guides)"
+        - "Enable snap-to-guides"
+        - "Configure and show the grid (View > Show Grid)"
+        - "Enable snap-to-grid"
+        - "Add guides around selection or around margins"
+
+    Metadata:
+      description: "Embedding and reading image metadata."
+      operations:
+        - "View EXIF data (File > Image Properties)"
+        - "Edit IPTC/XMP caption, copyright, author, keywords"
+        - "Strip all metadata on export"
+
+# ──────────────────────────────────────────────────────────
+# FILTERS
+# ──────────────────────────────────────────────────────────
+Filters:
+  description: "Procedural effects and image processing operations accessed via the Filters menu."
+  subcategories:
+    BlurFilters:
+      description: "Softening and defocusing effects."
+      operations:
+        - "Apply Gaussian Blur (variable radius)"
+        - "Apply Focus Blur (simulate depth-of-field)"
+        - "Apply Lens Blur"
+        - "Apply Mean Curvature Blur"
+        - "Apply Median Blur"
+        - "Apply Pixelize (mosaic / pixel art effect)"
+        - "Apply Selective Gaussian Blur (threshold-based)"
+        - "Apply Variable Blur"
+        - "Apply Circular Motion Blur"
+        - "Apply Linear Motion Blur"
+        - "Apply Zoom Motion Blur"
+        - "Apply Tileable Blur (wrapping-safe)"
+
+    EnhanceFilters:
+      description: "Sharpening, denoising, and restoration effects."
+      operations:
+        - "Antialias (smooth staircase artifacts)"
+        - "Deinterlace (remove video scan lines)"
+        - "High Pass filter (for sharpening workflows)"
+        - "Noise Reduction (Gaussian-based)"
+        - "Red Eye Removal"
+        - "Symmetric Nearest Neighbor (noise reduction preserving edges)"
+        - "Sharpen / Unsharp Mask"
+        - "Despeckle (remove dust and scratches)"
+        - "Destripe (remove vertical scan-line banding)"
+        - "NL Filter (non-linear filtering)"
+        - "Wavelet Decompose (frequency-separation workflow)"
+
+    DistortFilters:
+      description: "Warping, bending, and distortion effects."
+      operations:
+        - "Apply Lens Distortion (barrel/pincushion correction)"
+        - "Apply Emboss (raise or depress surface)"
+        - "Apply Engrave (deep groove effect)"
+        - "Apply Spherize (wrap image around sphere)"
+        - "Apply Polar Coordinates (rectangular ↔ polar)"
+        - "Apply Ripple (wave distortion)"
+        - "Apply Waves (2D wave distortion)"
+        - "Apply Shift (row/column offset distortion)"
+        - "Apply Whirl and Pinch"
+        - "Apply Wind (motion streaks)"
+        - "Apply Newsprint (halftone screen simulation)"
+        - "Apply Mosaic (stained-glass tile effect)"
+        - "Apply Kaleidoscope"
+        - "Apply Curve Bend (warp along a drawn curve)"
+        - "Apply Value Propagate"
+        - "Apply Page Curl"
+        - "Apply Video (interlace simulation)"
+
+    LightAndShadowFilters:
+      description: "Lighting effects, glow, flare, and shadow generation."
+      operations:
+        - "Apply Bloom (glow on bright areas)"
+        - "Apply Supernova (star burst)"
+        - "Apply Lens Flare"
+        - "Apply Gradient Flare"
+        - "Apply Lighting Effects (3D point/directional/spot light)"
+        - "Apply Sparkle"
+        - "Apply Drop Shadow"
+        - "Apply Long Shadow"
+        - "Apply Vignette (darken or lighten edges)"
+        - "Apply Xach-Effect (inner highlight)"
+        - "Apply Perspective Shadow"
+
+    NoiseFilters:
+      description: "Adding or manipulating pixel noise."
+      operations:
+        - "Add CIE Lch Noise"
+        - "Add HSV Noise"
+        - "Hurl (randomize each pixel independently)"
+        - "Pick (replace pixel with random neighbor)"
+        - "Add RGB Noise"
+        - "Slur (smear downward randomly)"
+        - "Spread (scatter pixels randomly)"
+
+    EdgeDetectFilters:
+      description: "Finding and highlighting edges and boundaries."
+      operations:
+        - "Difference of Gaussians edge detection"
+        - "Edge (basic gradient-based)"
+        - "Laplace edge detection"
+        - "Neon (colorized edge glow)"
+        - "Sobel edge detection"
+        - "Image Gradient visualization"
+
+    GenericFilters:
+      description: "Low-level mathematical and morphological filters."
+      operations:
+        - "Apply Convolution Matrix (custom kernel)"
+        - "Generate Distance Map"
+        - "Compose a GEGL graph (node-based effect)"
+        - "Generate Normal Map (for bump/normal mapping)"
+        - "Dilate (grow bright areas)"
+        - "Erode (shrink bright areas)"
+
+    CombineFilters:
+      description: "Merging or layering images procedurally."
+      operations:
+        - "Depth Merge (composite by depth map)"
+        - "Filmstrip (composite multiple images in a strip)"
+
+    ArtisticFilters:
+      description: "Stylistic painterly and creative effects."
+      operations:
+        - "Apply Canvas texture"
+        - "Apply Cartoon effect"
+        - "Apply Cubism (pixelated squares)"
+        - "Apply Glass Tile (refracted grid)"
+        - "Apply Oilify (oil painting simulation)"
+        - "Apply Photocopy (high-contrast copy look)"
+        - "Apply SLIC (superpixel segmentation)"
+        - "Apply Softglow"
+        - "Apply Waterpixels (watercolor segmentation)"
+        - "Apply GIMPressionist (multi-brush painting engine)"
+        - "Apply Clothify (fabric texture)"
+        - "Apply Predator (color decomposition effect)"
+        - "Apply Van Gogh LIC (line integral convolution painting)"
+        - "Apply Weave (wicker/fabric weave)"
+
+    DecorFilters:
+      description: "Adding decorative borders, bevels, and overlays."
+      operations:
+        - "Add Bevel (raised or sunken edge bevel)"
+        - "Add Border (solid color border around image)"
+        - "Add Coffee Stain overlay"
+        - "Add Fog overlay"
+        - "Add Fuzzy Border (rough torn-edge look)"
+        - "Apply Old Photo effect (aged, grainy look)"
+        - "Round Corners of the image"
+        - "Slide (photo slide mount frame)"
+        - "Stencil Carve effect"
+        - "Stencil Chrome effect"
+
+    MapFilters:
+      description: "Wrapping and projecting image geometry."
+      operations:
+        - "Apply Bump Map (simulate surface relief using a grayscale map)"
+        - "Apply Displace (warp pixels using a displacement map)"
+        - "Apply Fractal Trace"
+        - "Apply Illusion (interference pattern)"
+        - "Apply Little Planet (stereographic projection)"
+        - "Apply Panorama Projection (rectilinear ↔ equirectangular)"
+        - "Apply Recursive Transform"
+        - "Apply Paper Tile"
+        - "Apply Tile Seamless (make tileable texture)"
+        - "Apply Map Object (wrap image on sphere, box, cylinder, plane)"
+        - "Tile image into a grid"
+
+    RenderingFilters:
+      description: "Generating patterns, textures, and fractal imagery from scratch."
+      operations:
+        - "Render Flame fractal"
+        - "Render Fractal Explorer (Julia/Mandelbrot set)"
+        - "Render IFS Fractal (iterated function system)"
+        - "Render Cell Noise (Voronoi)"
+        - "Render Perlin Noise"
+        - "Render Plasma (colorful cloud noise)"
+        - "Render Simplex Noise"
+        - "Render Solid Noise / Difference Clouds"
+        - "Render Bayer Matrix"
+        - "Render Checkerboard"
+        - "Render Diffraction Patterns"
+        - "Render Grid"
+        - "Render Linear Sinusoid"
+        - "Render Maze"
+        - "Render Sinus (sinusoidal texture)"
+        - "Render Spiral"
+        - "Render Sphere Designer"
+        - "Render Gfig (geometric figure designer)"
+        - "Render Lava"
+        - "Render Line Nova (starburst lines)"
+        - "Render Spyrogimp (spirograph patterns)"
+        - "Render CML Explorer (cellular automaton)"
+        - "Render Jigsaw puzzle pattern"
+        - "Render Qbist (evolutionary texture)"
+        - "Render Circuit board pattern"
+
+    WebFilters:
+      description: "Web-specific image processing."
+      operations:
+        - "Create an image map (clickable regions) with ImageMap plugin"
+        - "Semi-flatten (collapse partial transparency for web GIF)"
+        - "Slice image into grid pieces for web layout"
+
+    AnimationFilters:
+      description: "Creating and optimizing frame-based animations."
+      operations:
+        - "Blend frames with Animation Blend filter"
+        - "Apply Burn-In animation effect"
+        - "Apply Rippling animation across frames"
+        - "Create Spinning Globe animation"
+        - "Apply Waves animation"
+        - "Optimize animation frames for GIF (remove redundant pixels)"
+        - "Preview animation playback with Animation Playback dialog"
+
+    ScriptFuPythonFu:
+      description: "Built-in scripting and plugin execution."
+      operations:
+        - "Open the Script-Fu Console (interactive Scheme REPL)"
+        - "Run a Script-Fu script from file"
+        - "Open the Python-Fu Console (interactive Python REPL)"
+        - "Browse all registered PDB procedures in the Procedure Browser"
+        - "Browse installed plug-ins in the Plug-In Browser"
+        - "Run a filter again with the same settings (Filters > Re-show Last)"
+        - "Run a Script-Fu server for networked scripting"
+
+# ──────────────────────────────────────────────────────────
+# EDIT MENU
+# ──────────────────────────────────────────────────────────
+EditOperations:
+  description: "Core editing operations: undo, clipboard, fill, and stroke."
+  subcategories:
+    UndoRedo:
+      description: "History and undo management."
+      operations:
+        - "Undo last action (Edit > Undo / Ctrl+Z)"
+        - "Redo last undone action (Edit > Redo)"
+        - "Jump to any point in history via the Undo History dialog"
+        - "Clear undo history"
+
+    ClipboardOperations:
+      description: "Cut, copy, paste, and buffer management."
+      operations:
+        - "Cut selection to clipboard"
+        - "Copy selection to clipboard"
+        - "Copy visible (merged composite) selection"
+        - "Paste from clipboard as floating selection"
+        - "Paste as new image"
+        - "Paste as new layer"
+        - "Paste in place (same coordinates)"
+        - "Paste as new brush"
+        - "Paste as new pattern"
+        - "Clear selection (fill with background or transparency)"
+        - "Name and save a selection as a named buffer"
+        - "Paste a named buffer"
+        - "Delete a named buffer"
+
+    FillStroke:
+      description: "Filling and stroking selections and paths."
+      operations:
+        - "Fill selection with foreground color (Edit > Fill with FG Color)"
+        - "Fill selection with background color (Edit > Fill with BG Color)"
+        - "Fill with a custom pattern"
+        - "Stroke a selection border with current tool settings (Edit > Stroke Selection)"
+        - "Stroke a selection with a line of specified style and width"
+        - "Stroke a path"
+
+# ──────────────────────────────────────────────────────────
+# VIEW MENU & NAVIGATION
+# ──────────────────────────────────────────────────────────
+ViewNavigation:
+  description: "Controlling the view, zoom, and canvas display options."
+  subcategories:
+    ZoomAndPan:
+      description: "Navigating the canvas at different zoom levels."
+      operations:
+        - "Zoom in (View > Zoom > Zoom In)"
+        - "Zoom out"
+        - "Zoom to fit image in window (View > Zoom > Fit Image in Window)"
+        - "Zoom to 100% (1:1)"
+        - "Zoom to a custom percentage"
+        - "Use the Zoom tool for click-to-zoom"
+        - "Pan with the hand (middle mouse button or spacebar)"
+        - "Navigate via the Navigation dialog overview"
+        - "Use the Navigation corner popup minimap"
+
+    DisplayOptions:
+      description: "What appears on screen during editing."
+      operations:
+        - "Show/hide the rulers"
+        - "Show/hide the scrollbars"
+        - "Show/hide the status bar"
+        - "Show/hide guides"
+        - "Show/hide the grid"
+        - "Show/hide selection borders (marching ants)"
+        - "Toggle fullscreen mode"
+        - "Show layer boundary border"
+        - "Apply display filters (gamma correction, color proof) (View > Display Filters)"
+        - "Apply color proof (soft-proofing) for CMYK or printer profile"
+        - "Toggle single-window vs multi-window mode"
+
+    CanvasFlipRotate:
+      description: "Rotating and flipping the canvas view (non-destructive display only)."
+      operations:
+        - "Flip view horizontally (View > Flip Horizontally)"
+        - "Rotate view 90° CW (View > Rotate 90° CW)"
+        - "Rotate view 90° CCW"
+        - "Rotate view 180°"
+        - "Rotate view to an arbitrary angle"
+        - "Reset view orientation"
+
+# ──────────────────────────────────────────────────────────
+# DOCKABLE DIALOGS & PANELS
+# ──────────────────────────────────────────────────────────
+DockableDialogs:
+  description: "Persistent panels and floating dialogs accessible via Windows > Dockable Dialogs."
+  subcategories:
+    ImageStructureDialogs:
+      description: "Dialogs for managing image structure."
+      operations:
+        - "Open and use the Layers dialog (create, reorder, set opacity/mode, toggle visibility)"
+        - "Open and use the Channels dialog"
+        - "Open and use the Paths dialog"
+        - "Open and use the Colormap dialog (for indexed images)"
+        - "Open and use the Histogram dialog"
+        - "Open and use the Navigation dialog"
+        - "Open and use the Undo History dialog"
+
+    ResourceDialogs:
+      description: "Dialogs for managing paint resources."
+      operations:
+        - "Open and use the Brushes dialog (browse, filter, select brushes)"
+        - "Open and use the MyPaint Brushes dialog"
+        - "Open and use the Patterns dialog"
+        - "Open and use the Gradients dialog"
+        - "Open and use the Palettes dialog"
+        - "Open and use the Fonts dialog"
+        - "Create a new brush from a selection"
+        - "Create a new pattern from a selection"
+        - "Create or edit a gradient in the Gradient Editor"
+        - "Create or edit a palette in the Palette Editor"
+
+    ManagementDialogs:
+      description: "Dialogs for managing open images and sessions."
+      operations:
+        - "Open the Images dialog (list of all open images)"
+        - "Open the Buffers dialog (named clipboard buffers)"
+        - "Open the Document History dialog"
+        - "Open the Templates dialog"
+        - "Create a new image template"
+
+    MiscDialogs:
+      description: "Utility and diagnostic dialogs."
+      operations:
+        - "Open the Tool Presets dialog"
+        - "Open the Device Status dialog (track input device settings)"
+        - "Open the Error Console"
+        - "Open the Dashboard (GIMP performance monitor)"
+        - "Open the Sample Points dialog"
+        - "View the Welcome screen"
+        - "Open the Pointer Information dialog"
+
+# ──────────────────────────────────────────────────────────
+# RESOURCES & PRESETS
+# ──────────────────────────────────────────────────────────
+ResourcesAndPresets:
+  description: "Managing brushes, gradients, palettes, patterns, fonts, and tool presets."
+  subcategories:
+    BrushManagement:
+      description: "Creating and customizing brushes."
+      operations:
+        - "Select a built-in brush from the Brushes dialog"
+        - "Adjust brush hardness, size, and spacing"
+        - "Create a new pixel brush from a greyscale image"
+        - "Create a brush pipe (animated multi-stroke brush)"
+        - "Import a .gbr or .gih brush file"
+        - "Delete or rename a custom brush"
+        - "Refresh brush list"
+
+    GradientManagement:
+      description: "Creating and editing gradients."
+      operations:
+        - "Select a built-in gradient from the Gradients dialog"
+        - "Duplicate a gradient for editing"
+        - "Add, delete, and move color stops in the Gradient Editor"
+        - "Set a stop color from the color selector"
+        - "Set blending type between stops (linear, curved, sinusoidal, spherical)"
+        - "Set color model for stop (RGB, HSV CW/CCW)"
+        - "Save and name a custom gradient"
+
+    PaletteManagement:
+      description: "Working with color palettes."
+      operations:
+        - "Select a built-in palette (Palette dialog)"
+        - "Create a new empty palette"
+        - "Add the current foreground color to a palette"
+        - "Edit, rename, or delete palette entries"
+        - "Import a palette from an image's colors"
+        - "Export a palette to a .gpl file"
+
+    PatternManagement:
+      description: "Managing fill patterns."
+      operations:
+        - "Select a built-in pattern from the Patterns dialog"
+        - "Create a pattern from a layer or selection (Edit > Copy, then Script-Fu or Paste as Pattern)"
+        - "Import a .pat pattern file"
+        - "Refresh patterns list"
+
+    ToolPresets:
+      description: "Saving and recalling tool configurations."
+      operations:
+        - "Save current tool options as a named preset (Tool Options > Save Preset)"
+        - "Load a saved tool preset from the Tool Presets dialog"
+        - "Delete a tool preset"
+        - "Edit a tool preset's included options"
+
+# ──────────────────────────────────────────────────────────
+# SCRIPTING & AUTOMATION
+# ──────────────────────────────────────────────────────────
+ScriptingAndAutomation:
+  description: "Extending GIMP and automating repetitive tasks via scripting, plugins, and batch processing."
+  subcategories:
+    ScriptFu:
+      description: "GIMP's built-in Scheme (Lisp dialect) scripting environment."
+      operations:
+        - "Write and run a Script-Fu script in the Script-Fu Console"
+        - "Execute a Script-Fu one-liner from the command line using gimp -b"
+        - "Call any GIMP PDB function from Script-Fu"
+        - "Register a new Script-Fu procedure in the PDB"
+        - "Use the Script-Fu Text Console (textual REPL)"
+        - "Start the Script-Fu server and submit scripts over a network"
+        - "Run a batch operation on all files in a folder using Script-Fu"
+
+    PythonFu:
+      description: "Python-based scripting for GIMP automation."
+      operations:
+        - "Write and run a Python-Fu script in the Python-Fu Console"
+        - "Access the gimp module (pdb, image, drawable) from Python"
+        - "Register a Python-Fu plug-in with a menu entry"
+        - "Run a batch operation over a folder using Python-Fu and gimp -b"
+        - "Use the Procedure Browser to discover PDB calls from Python"
+
+    PluginManagement:
+      description: "Installing and managing GIMP plug-ins."
+      operations:
+        - "Browse installed plug-ins in the Plug-In Browser (Filters > Plug-In Browser)"
+        - "Install a GIMP plug-in by copying to the plug-ins folder"
+        - "Refresh plug-in list"
+        - "Configure plug-in search paths in Preferences > Folders > Plug-ins"
+
+    CommandLineBatch:
+      description: "Headless/batch image processing from the terminal."
+      operations:
+        - "Launch GIMP in batch mode: gimp --no-interface -b '(script)' -b '(gimp-quit 0)'"
+        - "Process all images in a directory via a Script-Fu loop from CLI"
+        - "Export processed images automatically in a specified format"
+        - "Resize all images in a folder to a target size via batch script"
+
+# ──────────────────────────────────────────────────────────
+# COLOR MANAGEMENT
+# ──────────────────────────────────────────────────────────
+ColorManagement:
+  description: "ICC profile assignment, proofing, and color-space operations."
+  subcategories:
+    ProfileAssignment:
+      description: "Assigning and converting ICC color profiles."
+      operations:
+        - "Assign an ICC color profile to the image without converting pixel values"
+        - "Convert image to a different ICC profile (Image > Color Management > Convert to Color Profile)"
+        - "Set the working color space in Preferences > Color Management"
+        - "Set monitor profile in Preferences > Color Management"
+        - "Set the rendering intent (perceptual, relative colorimetric, etc.)"
+
+    SoftProofing:
+      description: "Simulating print output on screen."
+      operations:
+        - "Enable soft-proofing for a target printer profile (View > Color Management)"
+        - "Toggle proof colors on/off"
+        - "Show out-of-gamut colors highlighted"
+        - "Set black-point compensation for proofing"
+
+    GEGLAndPrecision:
+      description: "High-bit-depth and linear-light processing with GEGL."
+      operations:
+        - "Change image precision to 16-bit linear float (Image > Precision)"
+        - "Change image precision to 32-bit linear float"
+        - "Enable GEGL hardware acceleration in Preferences"
+        - "Apply a GEGL operation directly via the GEGL Operation tool"
+        - "Use the GEGL graph filter (Filters > Generic > GEGL Graph)"
+
+# ──────────────────────────────────────────────────────────
+# PREFERENCES & CONFIGURATION
+# ──────────────────────────────────────────────────────────
+PreferencesAndConfiguration:
+  description: "Customizing GIMP's behavior, interface, and system settings."
+  subcategories:
+    InterfacePreferences:
+      description: "Appearance and usability settings."
+      operations:
+        - "Set interface language"
+        - "Choose a theme (light, dark, etc.)"
+        - "Enable/disable toolbox icon text labels"
+        - "Customize which tools appear in the toolbox"
+        - "Set default image window size"
+        - "Configure keyboard shortcuts (Edit > Keyboard Shortcuts)"
+        - "Configure mouse button assignments"
+        - "Enable single-window mode"
+
+    SystemResourcePreferences:
+      description: "Memory, cache, and performance settings."
+      operations:
+        - "Set the tile cache size (RAM for image data)"
+        - "Set the number of undo levels"
+        - "Set the max undo memory"
+        - "Set swap file location for large images"
+        - "Enable or disable thumbnail caching"
+
+    InputDevicePreferences:
+      description: "Tablet and input device configuration."
+      operations:
+        - "Configure a drawing tablet pressure curve"
+        - "Set tablet mode (screen vs. window)"
+        - "Assign tool switching to tablet buttons"
+        - "Configure mouse scroll wheel behavior"
+
+    FolderPreferences:
+      description: "Configuring resource and plug-in directories."
+      operations:
+        - "Set custom brush folder paths"
+        - "Set custom pattern folder paths"
+        - "Set custom gradient folder paths"
+        - "Set custom palette folder paths"
+        - "Set custom plug-in folder paths"
+        - "Set custom script folder paths"
+
+    ImportExportPreferences:
+      description: "Default settings for file import and export."
+      operations:
+        - "Set default JPEG export quality"
+        - "Set default PNG compression level"
+        - "Configure metadata export behavior (strip or embed)"
+        - "Set default interpolation method for scaling"
+        - "Confirm overwrite on export"
+
+# ──────────────────────────────────────────────────────────
+# WINDOWS MENU
+# ──────────────────────────────────────────────────────────
+WindowsMenu:
+  description: "Managing open images, docks, and workspace layout."
+  subcategories:
+    WorkspaceManagement:
+      description: "Arranging and saving workspace layouts."
+      operations:
+        - "Show the Toolbox window (Windows > Toolbox)"
+        - "Open any dockable dialog from Windows > Dockable Dialogs"
+        - "Switch to a specific open image from the Windows menu list"
+        - "Dock and undock dialog panels"
+        - "Create and save a custom workspace layout"
+        - "Load a saved workspace layout"
+        - "Hide all docks (Tab key toggle)"
+        - "Hide just floating dialogs"
+
+# ──────────────────────────────────────────────────────────
+# HELP MENU
+# ──────────────────────────────────────────────────────────
+HelpMenu:
+  description: "Accessing documentation, tips, and application information."
+  subcategories:
+    Documentation:
+      description: "Built-in and online help resources."
+      operations:
+        - "Open context-sensitive help for the current tool or dialog (F1)"
+        - "Open the full GIMP User Manual in browser (Help > User Manual)"
+        - "View the Tip of the Day"
+        - "Browse the Procedure Database (Help > Procedure Browser)"
+        - "Browse installed Plug-ins (Help > Plug-In Browser)"
+        - "View the About GIMP dialog (version, credits)"
+        - "Report a bug via Help > Report a Bug"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnostic Batch Planner"
+  short_description: "Plan rounds and aggregate capability reports."
+  default_prompt: "Plan the next diagnostic evolution round."

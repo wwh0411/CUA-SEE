@@ -1,0 +1,1010 @@
+# Feature Taxonomy: Visual Studio Code
+# Scope: full
+# Generated: 2026-06-23
+# Sources:
+#   - https://code.visualstudio.com/docs
+#   - https://code.visualstudio.com/docs/getstarted/userinterface
+#   - https://code.visualstudio.com/docs/editing/tips-and-tricks
+#   - https://code.visualstudio.com/docs/sourcecontrol/overview
+#   - https://code.visualstudio.com/docs/debugtest/tasks
+#   - https://code.visualstudio.com/docs/editing/userdefinedsnippets
+#   - https://code.visualstudio.com/docs/configure/keybindings
+#   - https://code.visualstudio.com/docs/terminal/basics
+#   - https://code.visualstudio.com/docs/editing/editingevolved
+#   - https://code.visualstudio.com/docs/getstarted/settings
+#   - https://code.visualstudio.com/docs/remote/remote-overview
+#   - https://code.visualstudio.com/docs/editor/extension-marketplace
+#   - https://code.visualstudio.com/docs/editing/workspaces/multi-root-workspaces
+#   - https://code.visualstudio.com/docs/copilot/copilot-chat
+#   - https://en.wikipedia.org/wiki/Visual_Studio_Code
+
+Editor:
+  description: "Core text editing surface — opening files, manipulating text, navigating code, and managing editor layout"
+  subcategories:
+    File_Operations:
+      description: "Opening, closing, saving, and managing files and folders"
+      operations:
+        - "Open a file via File > Open File"
+        - "Open a folder as a workspace via File > Open Folder"
+        - "Open a recent file or folder from File > Open Recent"
+        - "Save the active file with Ctrl+S"
+        - "Save the active file under a new name with Save As"
+        - "Save all open files with Save All"
+        - "Revert a file to its last saved state"
+        - "Close the active editor tab with Ctrl+W"
+        - "Close all open editors"
+        - "Reopen the last closed editor tab with Ctrl+Shift+T"
+        - "Pin an editor tab to prevent it from being replaced"
+        - "Compare two files using File > Compare Active File With"
+        - "Set end-of-line sequence (CRLF / LF) via Status Bar"
+        - "Change file encoding (UTF-8, UTF-16, etc.) via Status Bar"
+        - "Auto-save files on focus change or after a delay"
+
+    Text_Editing:
+      description: "Direct text manipulation operations inside the editor"
+      operations:
+        - "Type and delete characters in the editor"
+        - "Undo the last edit with Ctrl+Z"
+        - "Redo an undone edit with Ctrl+Y"
+        - "Cut selected text with Ctrl+X"
+        - "Copy selected text with Ctrl+C"
+        - "Paste from clipboard with Ctrl+V"
+        - "Select all text in the file with Ctrl+A"
+        - "Select the current line with Ctrl+L"
+        - "Move the current line up or down with Alt+Up/Down"
+        - "Copy the current line up or down with Shift+Alt+Up/Down"
+        - "Delete the current line with Ctrl+Shift+K"
+        - "Insert a blank line below the current line"
+        - "Indent or outdent a selection with Tab / Shift+Tab"
+        - "Toggle line comment with Ctrl+/"
+        - "Toggle block comment with Shift+Alt+A"
+        - "Trim trailing whitespace with Ctrl+K Ctrl+X"
+        - "Join lines (merge selected lines into one)"
+        - "Transpose characters around the cursor"
+        - "Change word case to uppercase or lowercase"
+
+    Multi_Cursor_and_Selection:
+      description: "Multi-cursor editing and advanced selection techniques"
+      operations:
+        - "Add an additional cursor with Alt+Click"
+        - "Add cursors above or below with Ctrl+Alt+Up/Down"
+        - "Add next occurrence of selection as cursor with Ctrl+D"
+        - "Select all occurrences of the current word with Ctrl+Shift+L"
+        - "Column (box) selection by holding Shift+Alt and dragging"
+        - "Expand selection to enclosing bracket scope with Shift+Alt+Right"
+        - "Shrink selection one scope with Shift+Alt+Left"
+        - "Use regular expression in Find to select matches and edit simultaneously"
+
+    Code_Navigation:
+      description: "Moving through code symbols, definitions, and file structure"
+      operations:
+        - "Go to a specific line number with Ctrl+G"
+        - "Quick Open any file by name with Ctrl+P"
+        - "Go to Symbol in the current file with Ctrl+Shift+O"
+        - "Go to Symbol across the workspace with Ctrl+T"
+        - "Go to Definition of a symbol with F12"
+        - "Peek Definition inline without leaving current file with Alt+F12"
+        - "Go to Type Definition via Command Palette"
+        - "Go to Implementation of an interface or abstract method with Ctrl+F12"
+        - "Find All References for a symbol with Shift+F12"
+        - "Navigate backward in cursor history with Alt+Left"
+        - "Navigate forward in cursor history with Alt+Right"
+        - "Use Breadcrumbs bar to navigate file path and symbol hierarchy"
+        - "Expand or collapse the Outline view symbol tree"
+        - "Jump to matching bracket with Ctrl+Shift+\\"
+        - "Navigate to next or previous error or warning with F8 / Shift+F8"
+
+    Code_Folding:
+      description: "Collapsing and expanding code regions"
+      operations:
+        - "Fold the innermost code block at the cursor with Ctrl+Shift+["
+        - "Unfold the innermost code block with Ctrl+Shift+]"
+        - "Fold all regions in the file with Ctrl+K Ctrl+0"
+        - "Unfold all regions in the file with Ctrl+K Ctrl+J"
+        - "Fold block comments with Ctrl+K Ctrl+/"
+        - "Fold regions at a specific indentation level (Ctrl+K Ctrl+2, etc.)"
+        - "Add a folding range marker comment (#region / #endregion)"
+
+    Search_and_Replace:
+      description: "Finding and replacing text within a file or across the workspace"
+      operations:
+        - "Open Find widget in the current file with Ctrl+F"
+        - "Open Find and Replace widget with Ctrl+H"
+        - "Toggle case-sensitive matching in Find"
+        - "Toggle whole-word matching in Find"
+        - "Toggle regular expression matching in Find"
+        - "Replace the current match"
+        - "Replace all matches in the file"
+        - "Open global Search panel with Ctrl+Shift+F"
+        - "Open global Search and Replace with Ctrl+Shift+H"
+        - "Include or exclude specific file patterns in global search"
+        - "Use capturing groups ($1, $2) in regex replace"
+        - "Cycle through search results with F3 / Shift+F3"
+        - "Search within a selection only"
+
+    Formatting_and_Code_Quality:
+      description: "Auto-formatting, linting, and code action operations"
+      operations:
+        - "Format the entire document with Shift+Alt+F"
+        - "Format selected text only with Ctrl+K Ctrl+F"
+        - "Enable format on save for automatic formatting"
+        - "Enable format on type (format after semicolon or closing brace)"
+        - "Apply a Quick Fix (lightbulb code action) with Ctrl+."
+        - "View all code actions for the current line"
+        - "Fix all auto-fixable problems in the file"
+        - "Organize imports (remove unused, sort)"
+        - "View errors and warnings in the Problems panel"
+        - "Navigate to next or previous problem with F8 / Shift+F8"
+
+    IntelliSense:
+      description: "Code completion, signature help, hover information, and inline suggestions"
+      operations:
+        - "Trigger IntelliSense suggestions with Ctrl+Space"
+        - "Accept the top suggestion with Tab or Enter"
+        - "Cycle through suggestion list with Up/Down arrow keys"
+        - "Trigger parameter hints / signature help with Ctrl+Shift+Space"
+        - "Hover over a symbol to see documentation and type info"
+        - "View inlay hints showing inferred types and parameter names"
+        - "Toggle inlay hints display"
+        - "Use CodeLens to see reference counts above functions"
+        - "Rename a symbol across the project with F2"
+        - "View bracket pair colorization for nested brackets"
+
+    Editor_Layout:
+      description: "Arranging and customizing the editor area"
+      operations:
+        - "Split the editor vertically with Ctrl+\\"
+        - "Split the editor horizontally via View > Editor Layout"
+        - "Switch focus between editor groups with Ctrl+1 / Ctrl+2 / Ctrl+3"
+        - "Move a tab to another editor group by dragging"
+        - "Enable grid editor layout with multiple rows and columns"
+        - "Toggle Zen Mode (distraction-free full screen) with Ctrl+K Z"
+        - "Toggle Centered Editor Layout via View menu"
+        - "Open an editor in a floating window"
+        - "Split the current editor in the same group (Split in Group)"
+        - "Lock scrolling across side-by-side editors"
+        - "Toggle the Minimap with View > Minimap"
+        - "Toggle Sticky Scroll to pin scope headers at the top"
+        - "Toggle word wrap with Alt+Z"
+        - "Show or hide line numbers"
+        - "Show or hide indent guides"
+        - "Configure vertical ruler columns in settings"
+
+Explorer:
+  description: "File and folder tree panel for browsing, creating, and managing project files"
+  subcategories:
+    File_Tree_Navigation:
+      description: "Browsing and navigating the file and folder tree"
+      operations:
+        - "Open Explorer view with Ctrl+Shift+E"
+        - "Expand a folder node to reveal its children"
+        - "Collapse a folder node"
+        - "Collapse all folders in Explorer with Collapse All button"
+        - "Click a file to open it in preview (italicized) tab"
+        - "Double-click a file to open it in a permanent tab"
+        - "Navigate the file tree with arrow keys"
+        - "Reveal the active file in Explorer (Ctrl+Shift+E then locate)"
+        - "Filter files in Explorer by typing in Filter box"
+
+    File_and_Folder_Management:
+      description: "Creating, renaming, moving, copying, and deleting files and folders"
+      operations:
+        - "Create a new file in the Explorer via New File icon"
+        - "Create a new folder via New Folder icon"
+        - "Rename a file or folder with F2"
+        - "Delete a file or folder (move to Trash) with Delete key"
+        - "Permanently delete a file bypassing Trash with Shift+Delete"
+        - "Copy a file with Ctrl+C and paste with Ctrl+V"
+        - "Cut and move a file with Ctrl+X and Ctrl+V"
+        - "Drag and drop a file to move it to another folder"
+        - "Duplicate a file via right-click context menu"
+        - "Open a file in the OS file manager via Reveal in Explorer/Finder"
+        - "Copy the file path to clipboard via context menu"
+        - "Copy the relative path to clipboard"
+
+    Open_Editors_Panel:
+      description: "Viewing and managing currently open editor tabs from Explorer"
+      operations:
+        - "Expand the Open Editors section in Explorer"
+        - "Click an entry in Open Editors to focus that editor"
+        - "Close an editor from Open Editors list"
+        - "Save all editors from Open Editors toolbar"
+        - "Close all editors from Open Editors toolbar"
+
+    Outline_View:
+      description: "Browsing the symbol structure of the active file"
+      operations:
+        - "Open the Outline view in Explorer sidebar"
+        - "Click a symbol in Outline to jump to it in the editor"
+        - "Sort Outline entries by position, name, or type"
+        - "Filter Outline entries by typing"
+        - "Follow the cursor position in Outline view"
+
+    Timeline_View:
+      description: "Viewing file history and local save events"
+      operations:
+        - "Open Timeline view for the active file"
+        - "View Git commits in the Timeline"
+        - "View local file saves in the Timeline"
+        - "Click a Timeline entry to open a diff against the current version"
+        - "Filter Timeline entries by source (Git, local history)"
+
+Search:
+  description: "Project-wide text search, symbol search, and result navigation"
+  subcategories:
+    Global_Text_Search:
+      description: "Searching for text across all files in the workspace"
+      operations:
+        - "Open Search panel with Ctrl+Shift+F"
+        - "Enter a search query and view results grouped by file"
+        - "Toggle case-sensitive search"
+        - "Toggle whole-word search"
+        - "Toggle regular expression search"
+        - "Expand or collapse file groups in search results"
+        - "Click a search result to open the file at that line"
+        - "Dismiss individual search results"
+        - "Clear all search results"
+
+    Global_Search_and_Replace:
+      description: "Replacing text across all files in the workspace"
+      operations:
+        - "Open Search and Replace panel with Ctrl+Shift+H"
+        - "Replace a single match across files"
+        - "Replace all matches across files with Replace All"
+        - "Preserve case when replacing text"
+        - "Undo a multi-file replace operation"
+
+    Search_Scoping:
+      description: "Filtering and limiting search scope"
+      operations:
+        - "Include specific files or glob patterns in search (files to include)"
+        - "Exclude specific files or glob patterns from search"
+        - "Limit search to a specific root folder in a multi-root workspace using ./ prefix"
+        - "Toggle search in open editors only"
+        - "Toggle search in the current file only"
+
+Source_Control:
+  description: "Integrated Git and version control operations"
+  subcategories:
+    Staging_and_Committing:
+      description: "Preparing and recording changes in the repository"
+      operations:
+        - "Open Source Control view with Ctrl+Shift+G"
+        - "Stage a single changed file"
+        - "Stage all changed files at once"
+        - "Stage selected lines or hunks from the diff editor"
+        - "Unstage a staged file"
+        - "Unstage all staged files"
+        - "Discard changes to a file (revert to HEAD)"
+        - "Write a commit message in the message box"
+        - "Generate a commit message with AI assistance"
+        - "Commit staged changes with Ctrl+Enter"
+        - "Amend the previous commit"
+        - "Undo the last commit (soft reset to HEAD~1)"
+
+    Branch_Management:
+      description: "Creating, switching, and managing branches"
+      operations:
+        - "Switch to an existing branch via Status Bar branch selector"
+        - "Create a new branch from the Status Bar"
+        - "Create a branch from a specific commit"
+        - "Delete a local branch"
+        - "Rename a branch"
+        - "Checkout a remote tracking branch"
+        - "Work with Git worktrees for parallel branch development"
+
+    Remote_Synchronization:
+      description: "Fetching, pulling, and pushing changes to remotes"
+      operations:
+        - "Fetch changes from the remote"
+        - "Pull changes from the remote with Sync"
+        - "Push commits to the remote"
+        - "Sync (pull then push) from the Status Bar sync button"
+        - "View incoming and outgoing commit counts in the Status Bar"
+        - "Add a new remote repository"
+        - "Manage remote URLs"
+
+    Diff_and_History:
+      description: "Viewing differences and commit history"
+      operations:
+        - "Open a diff editor for a changed file"
+        - "View an inline diff for a changed file"
+        - "Navigate diff hunks with F7 / Shift+F7"
+        - "Open the Source Control Graph to view commit history"
+        - "View a file's history in the Timeline view"
+        - "Open a specific historical version of a file"
+        - "View gutter decorations indicating added, modified, and removed lines"
+        - "View Git blame annotations for the current line"
+
+    Stash_and_Conflict_Resolution:
+      description: "Stashing work and resolving merge conflicts"
+      operations:
+        - "Stash current changes via Source Control menu"
+        - "Apply a stash"
+        - "Pop a stash (apply and drop)"
+        - "Drop a stash"
+        - "Open the 3-way merge editor to resolve a conflict"
+        - "Accept current, incoming, or both changes in a conflict"
+        - "Use AI-assisted conflict resolution"
+        - "Mark a conflict as resolved"
+
+    GitHub_Integration:
+      description: "GitHub-specific operations via the GitHub Pull Requests extension"
+      operations:
+        - "Create a pull request from the current branch"
+        - "Review open pull requests in the PR panel"
+        - "Checkout a PR branch locally"
+        - "Leave inline comments on a PR diff"
+        - "Merge a pull request"
+        - "Manage GitHub Issues from the Issues panel"
+        - "Link commits to GitHub issues"
+
+Run_and_Debug:
+  description: "Launching, debugging, and inspecting running applications"
+  subcategories:
+    Debug_Session_Control:
+      description: "Starting, stopping, and stepping through debug sessions"
+      operations:
+        - "Open Run and Debug view with Ctrl+Shift+D"
+        - "Start debugging with F5"
+        - "Start without debugging with Ctrl+F5"
+        - "Stop the debug session with Shift+F5"
+        - "Restart the debug session with Ctrl+Shift+F5"
+        - "Step over the current line with F10"
+        - "Step into a function call with F11"
+        - "Step out of the current function with Shift+F11"
+        - "Continue execution to the next breakpoint with F5"
+        - "Pause a running debug session"
+
+    Breakpoints:
+      description: "Setting and configuring breakpoints"
+      operations:
+        - "Toggle a line breakpoint by clicking the editor gutter or pressing F9"
+        - "Set a conditional breakpoint (expression-based)"
+        - "Set a hit-count breakpoint"
+        - "Set a logpoint (log message without pausing) via right-click gutter"
+        - "Set a triggered breakpoint (activates when another breakpoint hits)"
+        - "Enable or disable an individual breakpoint"
+        - "Enable or disable all breakpoints"
+        - "Remove all breakpoints"
+        - "View all breakpoints in the Breakpoints section of the Debug view"
+
+    Debug_Inspection:
+      description: "Inspecting program state during a debug session"
+      operations:
+        - "Hover over a variable in the editor to see its current value"
+        - "Expand nested objects in the Variables panel"
+        - "Pin a variable value to keep it visible"
+        - "Add a variable to the Watch panel"
+        - "Evaluate an expression in the Debug Console"
+        - "View the call stack in the Call Stack panel"
+        - "Switch between frames in the call stack"
+        - "Inspect loaded scripts in the Loaded Scripts view"
+
+    Launch_Configuration:
+      description: "Creating and managing debug launch configurations"
+      operations:
+        - "Create or open launch.json for the workspace"
+        - "Add a new launch configuration via the configuration dropdown"
+        - "Set launch type (launch vs attach)"
+        - "Configure preLaunchTask and postDebugTask"
+        - "Set program path, args, and environment variables in launch.json"
+        - "Add platform-specific property overrides (windows, linux, osx)"
+        - "Create a compound launch configuration to start multiple sessions"
+        - "Use variable substitution (${workspaceFolder}, ${file}, etc.) in launch.json"
+        - "Generate a launch configuration with AI (Copilot)"
+        - "Configure serverReadyAction to auto-open a browser when server starts"
+
+Terminal:
+  description: "Integrated terminal for running shell commands within VSCode"
+  subcategories:
+    Terminal_Management:
+      description: "Creating, organizing, and switching between terminal instances"
+      operations:
+        - "Open a new integrated terminal with Ctrl+` "
+        - "Create an additional terminal instance with Ctrl+Shift+`"
+        - "Split the current terminal into a side-by-side pane"
+        - "Rename a terminal tab"
+        - "Switch between terminal instances using the terminal tab list"
+        - "Close the active terminal"
+        - "Kill all terminals"
+        - "Change the default terminal shell profile"
+        - "Launch a terminal with a specific shell profile"
+        - "Move a terminal to an editor tab"
+        - "Open a terminal in a new VS Code window"
+        - "Drag and reorder terminal tabs"
+
+    Terminal_Interaction:
+      description: "Sending commands, text, and files to the terminal"
+      operations:
+        - "Type and run shell commands in the terminal"
+        - "Copy terminal output with Ctrl+Shift+C"
+        - "Paste into the terminal with Ctrl+Shift+V"
+        - "Run selected editor text in the terminal"
+        - "Run the current line in the terminal (no selection needed)"
+        - "Drop a file into the terminal to insert its escaped path"
+        - "Use Ctrl+I for Copilot inline chat inside the terminal"
+        - "Clear the terminal output"
+        - "Scroll terminal buffer up or down"
+        - "Jump to the start of the previous command output"
+
+    Terminal_Navigation:
+      description: "Finding content and navigating within terminal output"
+      operations:
+        - "Search within terminal output with Ctrl+F"
+        - "Jump between command outputs with Ctrl+Up/Down"
+        - "Scroll to the top or bottom of the buffer"
+        - "Click a detected file link to open it in the editor"
+        - "Open all detected links with Ctrl+Shift+G"
+        - "Click a URL to open it in the browser"
+
+Testing:
+  description: "Running, debugging, and managing automated tests"
+  subcategories:
+    Test_Discovery_and_Navigation:
+      description: "Discovering and browsing tests in the project"
+      operations:
+        - "Open Test Explorer view from the Activity Bar"
+        - "Refresh the test list to discover new tests"
+        - "Expand test suites to view individual test cases"
+        - "Navigate to the test source file by clicking a test item"
+        - "Filter tests by status (passed, failed, skipped)"
+
+    Test_Execution:
+      description: "Running tests individually or in bulk"
+      operations:
+        - "Run all tests with Run All Tests button"
+        - "Run a single test by clicking its Run icon"
+        - "Run a specific test suite"
+        - "Debug a single test with the Debug icon"
+        - "Run tests matching a name filter"
+        - "Rerun only the last failed tests"
+        - "Run tests on file save (continuous run mode)"
+
+    Test_Results:
+      description: "Viewing and analyzing test results"
+      operations:
+        - "View test pass / fail status in the Test Explorer tree"
+        - "Open the Test Results output panel"
+        - "View inline test failure messages in the editor gutter"
+        - "View code coverage highlights in the editor"
+        - "View coverage summary in the Test Coverage panel"
+        - "Use AI to generate test cases for a function (Test with AI)"
+
+Extensions:
+  description: "Discovering, installing, and managing VSCode extensions"
+  subcategories:
+    Marketplace_and_Discovery:
+      description: "Browsing and finding extensions in the Marketplace"
+      operations:
+        - "Open Extensions view with Ctrl+Shift+X"
+        - "Search extensions by name, ID, or keyword"
+        - "Filter extensions by category (e.g., @category:themes)"
+        - "Filter to installed extensions with @installed"
+        - "Filter to recommended extensions with @recommended"
+        - "Filter to outdated extensions with @outdated"
+        - "View extension details, changelog, and ratings"
+        - "Browse popular extensions list"
+
+    Installation_and_Updates:
+      description: "Installing, updating, and removing extensions"
+      operations:
+        - "Install an extension from the Marketplace"
+        - "Install a specific older version of an extension"
+        - "Install a pre-release version of an extension"
+        - "Install an extension from a VSIX file"
+        - "Install an extension from the command line with --install-extension"
+        - "Update a specific extension manually"
+        - "Enable automatic extension updates"
+        - "Uninstall an extension"
+
+    Extension_Management:
+      description: "Enabling, disabling, and configuring installed extensions"
+      operations:
+        - "Disable an extension globally"
+        - "Disable an extension for the current workspace only"
+        - "Enable a disabled extension"
+        - "Enable or disable all extensions"
+        - "Configure extension settings in the Settings editor"
+        - "Add workspace extension recommendations to extensions.json"
+        - "Report an extension to the Marketplace"
+        - "View extension output logs in the Output panel"
+
+Settings_and_Configuration:
+  description: "Customizing VSCode behavior through settings, profiles, and sync"
+  subcategories:
+    Settings_Editor:
+      description: "Viewing and modifying settings via the UI or JSON"
+      operations:
+        - "Open Settings editor with Ctrl+,"
+        - "Search for a setting by keyword"
+        - "Modify a setting value in the UI"
+        - "Open settings.json for direct JSON editing"
+        - "Filter to only modified settings with @modified"
+        - "Filter to extension settings with @ext:<extension-id>"
+        - "Filter to experimental settings with @tag:experimental"
+        - "Reset a setting to its default value"
+        - "View workspace settings vs user settings side by side"
+        - "Set language-specific settings for a particular language"
+
+    Profiles:
+      description: "Creating and managing configuration profiles"
+      operations:
+        - "Create a new profile with a custom name and icon"
+        - "Create a profile from a predefined template (Python, Node.js, etc.)"
+        - "Switch to a different profile via the Profiles menu"
+        - "Set a profile as the default for new windows"
+        - "Associate a profile with a specific folder or workspace"
+        - "Edit a profile's extensions, settings, and keybindings"
+        - "Export a profile to a GitHub Gist"
+        - "Export a profile to a local .code-profile file"
+        - "Import a profile from a GitHub Gist URL"
+        - "Import a profile from a local file"
+        - "Delete a profile"
+        - "Create a temporary (session-only) profile"
+
+    Settings_Sync:
+      description: "Synchronizing settings across machines"
+      operations:
+        - "Enable Settings Sync via Account menu"
+        - "Sign in with a GitHub or Microsoft account for sync"
+        - "Choose which items to sync (settings, keybindings, extensions, profiles)"
+        - "Manually trigger a sync"
+        - "View sync activity log"
+        - "Resolve a sync conflict"
+        - "Turn off Settings Sync"
+
+Keybindings:
+  description: "Viewing, customizing, and managing keyboard shortcuts"
+  subcategories:
+    Keyboard_Shortcuts_Editor:
+      description: "Browsing and editing keybindings via the UI"
+      operations:
+        - "Open Keyboard Shortcuts editor with Ctrl+K Ctrl+S"
+        - "Search for a command by name in the shortcuts editor"
+        - "Search for commands by their current keybinding"
+        - "Filter to user-modified shortcuts with @source:user"
+        - "Add a new keybinding to a command"
+        - "Change an existing keybinding"
+        - "Remove a keybinding"
+        - "Reset a command's keybinding to its default"
+        - "Detect keybinding conflicts by right-clicking a binding"
+        - "Configure a keybinding for a specific Code Action"
+        - "Configure a keybinding for inserting a snippet"
+
+    Advanced_Keybinding_Customization:
+      description: "Direct JSON editing and advanced binding features"
+      operations:
+        - "Open keybindings.json for direct JSON editing"
+        - "Create a chord (two-step) keybinding"
+        - "Add a when clause to make a binding context-sensitive"
+        - "Use a scan code for a layout-independent binding"
+        - "Chain multiple commands into one keybinding using runCommands"
+        - "Disable a default keybinding by adding a removal rule"
+        - "Install a keymap extension (Vim, Sublime, Emacs, etc.)"
+        - "Enable keyboard shortcut logging to diagnose binding issues"
+
+Snippets:
+  description: "Creating, managing, and inserting reusable code templates"
+  subcategories:
+    Snippet_Creation_and_Management:
+      description: "Defining and organizing snippets"
+      operations:
+        - "Open Configure Snippets via File > Preferences > Configure Snippets"
+        - "Create a new language-specific snippet file"
+        - "Create a new global snippets file (.code-snippets)"
+        - "Define a snippet with prefix, body, and description"
+        - "Add tabstop placeholders ($1, $2, $0) to a snippet"
+        - "Add a default value placeholder (${1:default})"
+        - "Add a choice list to a placeholder (${1|option1,option2|})"
+        - "Use context variables (TM_SELECTED_TEXT, CLIPBOARD, etc.) in snippets"
+        - "Use date/time variables (CURRENT_YEAR, CURRENT_MONTH_NAME) in snippets"
+        - "Add a transformation to a variable using regex"
+        - "Create a project-scoped snippet in the .vscode folder for team sharing"
+        - "Mark a snippet as a file template with isFileTemplate"
+        - "Install an extension that provides snippets from the Marketplace"
+
+    Snippet_Usage:
+      description: "Inserting and navigating snippets during editing"
+      operations:
+        - "Trigger a snippet by typing its prefix and pressing Tab"
+        - "Select and insert a snippet from the Insert Snippet command"
+        - "Trigger snippet suggestions via IntelliSense (Ctrl+Space)"
+        - "Navigate between tabstops after inserting a snippet with Tab"
+        - "Exit a snippet session by pressing Escape"
+        - "Fill an entire new file with a file-template snippet"
+        - "Bind a snippet to a custom keyboard shortcut"
+        - "Hide a snippet from IntelliSense suggestions"
+
+Tasks:
+  description: "Automating build, test, and shell commands through the tasks system"
+  subcategories:
+    Task_Configuration:
+      description: "Defining and configuring tasks in tasks.json"
+      operations:
+        - "Open tasks.json via Terminal > Configure Tasks"
+        - "Auto-detect tasks from build tools (npm, Gulp, Grunt, Jake, tsc)"
+        - "Create a custom shell task with a label and command"
+        - "Create a custom process task"
+        - "Set a task's group (build or test)"
+        - "Configure task presentation (reveal, panel, focus, clear)"
+        - "Set environment variables for a task"
+        - "Set a working directory for a task"
+        - "Override task settings per platform (windows, linux, osx)"
+        - "Chain tasks using dependsOn"
+        - "Configure a problem matcher for parsing compiler output"
+        - "Set a background/watch task with isBackground flag"
+        - "Create a User-level task that works across all workspaces"
+        - "Bind a keyboard shortcut to a specific task"
+
+    Task_Execution:
+      description: "Running and monitoring tasks"
+      operations:
+        - "Run a task via Terminal > Run Task"
+        - "Run the default build task with Ctrl+Shift+B"
+        - "Run the default test task"
+        - "Select and run a task from the task picker"
+        - "Terminate a running task via Terminal > Terminate Task"
+        - "Restart a task"
+        - "Configure a task to run automatically on folder open"
+        - "View task output in the Terminal panel"
+        - "View task problem output in the Problems panel"
+
+Workspace:
+  description: "Managing workspace structure, multi-root setups, and workspace-level configuration"
+  subcategories:
+    Single_Folder_Workspace:
+      description: "Working with a single folder opened in VSCode"
+      operations:
+        - "Open a folder as the workspace root"
+        - "Close the current folder"
+        - "View and edit .vscode/settings.json for workspace-specific settings"
+        - "View and edit .vscode/launch.json for workspace debug configurations"
+        - "View and edit .vscode/tasks.json for workspace tasks"
+        - "View and edit .vscode/extensions.json for workspace extension recommendations"
+
+    Multi_Root_Workspace:
+      description: "Managing workspaces with multiple root folders"
+      operations:
+        - "Add a folder to the workspace via File > Add Folder to Workspace"
+        - "Remove a folder from the workspace"
+        - "Drag and drop a folder into Explorer to add it"
+        - "Reorder root folders by dragging them in Explorer"
+        - "Save the current workspace configuration as a .code-workspace file"
+        - "Open a .code-workspace file to restore a multi-root workspace"
+        - "Close the multi-root workspace"
+        - "Set per-folder settings in each root's .vscode/settings.json"
+        - "Move files between root folders via drag and drop"
+        - "Search across all root folders using global search"
+        - "Use ./ prefix in search to target a specific root folder"
+
+    Workspace_Trust:
+      description: "Managing trust settings for workspaces"
+      operations:
+        - "Grant trust to a workspace when prompted on first open"
+        - "View and manage trusted workspaces in the Trust Manager"
+        - "Add a folder to the trusted paths list"
+        - "Open a workspace in Restricted Mode (untrusted)"
+        - "Configure which extensions are allowed in Restricted Mode"
+
+Remote_Development:
+  description: "Developing on remote machines, containers, and cloud environments"
+  subcategories:
+    Remote_SSH:
+      description: "Connecting to remote machines via SSH"
+      operations:
+        - "Install the Remote - SSH extension"
+        - "Add a new SSH host via Remote Explorer"
+        - "Connect to an SSH host and open a remote folder"
+        - "Open a terminal on the remote machine"
+        - "Install VSCode Server on the remote host automatically"
+        - "Forward a remote port to localhost"
+        - "Edit the SSH config file (~/.ssh/config)"
+        - "Use jump host or proxy configuration for SSH connections"
+        - "Disconnect from the remote SSH host"
+
+    Dev_Containers:
+      description: "Developing inside Docker containers"
+      operations:
+        - "Install the Dev Containers extension"
+        - "Open the current folder in a Dev Container (Reopen in Container)"
+        - "Open a GitHub repository in a Dev Container"
+        - "Create a devcontainer.json configuration file"
+        - "Rebuild the Dev Container after configuration changes"
+        - "Install extensions inside the container"
+        - "Forward a container port to localhost"
+        - "Attach VSCode to a running Docker container"
+        - "Close the remote connection and return to local"
+
+    WSL:
+      description: "Developing within the Windows Subsystem for Linux"
+      operations:
+        - "Install the WSL extension"
+        - "Open a WSL folder in VSCode (Reopen in WSL)"
+        - "Connect to a specific WSL distribution"
+        - "Open a terminal in the WSL environment"
+        - "Install extensions in the WSL context"
+        - "Disconnect from WSL"
+
+    Remote_Tunnels:
+      description: "Connecting to remote machines via secure tunnels without SSH"
+      operations:
+        - "Install the Remote - Tunnels extension or VS Code CLI"
+        - "Create a tunnel on the remote machine with 'code tunnel'"
+        - "Connect to a tunnel from the Remote Explorer"
+        - "Manage active tunnels in the Remote Explorer"
+        - "Connect to a tunnel from VSCode for the Web"
+
+    GitHub_Codespaces:
+      description: "Using cloud-hosted development environments"
+      operations:
+        - "Create a new Codespace from a GitHub repository"
+        - "Open an existing Codespace in VSCode desktop"
+        - "Open a Codespace in the browser (vscode.dev)"
+        - "Commit and push changes from a Codespace"
+        - "Port forward a running service from a Codespace"
+        - "Stop and restart a Codespace"
+        - "Delete a Codespace"
+        - "Change Codespace machine type (CPU / RAM)"
+
+    VSCode_for_the_Web:
+      description: "Using VSCode entirely in the browser"
+      operations:
+        - "Open vscode.dev in a browser to edit local files"
+        - "Open a GitHub repository in vscode.dev (github.dev)"
+        - "Edit and commit files in a GitHub repo from vscode.dev"
+        - "Connect to a Remote Tunnel from vscode.dev"
+        - "Install extensions in the web version"
+
+AI_and_Copilot:
+  description: "AI-powered coding assistance via GitHub Copilot and agent features"
+  subcategories:
+    Inline_Completions:
+      description: "AI-generated code suggestions directly in the editor"
+      operations:
+        - "Receive inline (ghost text) code completion suggestions as you type"
+        - "Accept an inline suggestion with Tab"
+        - "Accept the next word of a suggestion with Ctrl+Right"
+        - "Dismiss an inline suggestion with Escape"
+        - "Cycle through alternative suggestions with Alt+[ and Alt+]"
+        - "Enable or disable inline completions in settings"
+
+    Chat_View:
+      description: "Conversational AI assistant in the sidebar chat panel"
+      operations:
+        - "Open the Chat view in the Secondary Sidebar"
+        - "Send a question or coding request in Ask mode"
+        - "Switch to Edit mode to make targeted code edits"
+        - "Switch to Agent mode for autonomous multi-step tasks"
+        - "Attach a file to the chat as context with #file"
+        - "Attach a folder to the chat as context"
+        - "Attach a code symbol to the chat as context with #symbol"
+        - "Reference the entire codebase with #codebase"
+        - "Reference terminal selection with #terminalSelection"
+        - "Reference the last terminal command with #terminalLastCommand"
+        - "Attach an image to the chat message"
+        - "Navigate chat history with Up/Down arrows"
+        - "Stop a running chat response"
+        - "Queue follow-up messages while a response is streaming"
+
+    Inline_Chat:
+      description: "AI chat triggered directly inside the editor or terminal"
+      operations:
+        - "Open inline chat in the editor with Ctrl+I"
+        - "Ask Copilot to generate or explain code inline"
+        - "Accept inline chat changes"
+        - "Discard inline chat changes"
+        - "Open inline chat in the terminal with Ctrl+I"
+        - "Run a terminal command suggested by inline chat"
+
+    Edit_and_Agent_Mode:
+      description: "Multi-file editing and autonomous agent operations"
+      operations:
+        - "Use Edit mode to apply AI-suggested edits across multiple files"
+        - "Review and accept or discard individual file edits"
+        - "Create a checkpoint snapshot before applying agent edits"
+        - "Revert to a checkpoint after unsatisfactory agent edits"
+        - "View pending agent actions and approve or deny tool calls"
+        - "Configure allowed tools for agent mode"
+
+    Copilot_Customization:
+      description: "Customizing AI behavior and models"
+      operations:
+        - "Switch the active language model (Claude, GPT-4o, Gemini, etc.)"
+        - "Add additional language model providers via extensions or settings"
+        - "Create a .github/copilot-instructions.md file to add custom instructions"
+        - "Create a prompt file (.prompt.md) for reusable prompts"
+        - "Install and manage agent plugins from the Plugins page"
+        - "Configure MCP (Model Context Protocol) servers"
+        - "Enable or disable Copilot for specific languages"
+
+    Code_Actions_AI:
+      description: "AI-powered code actions and reviews"
+      operations:
+        - "Use Copilot to explain selected code"
+        - "Use Copilot to fix an error or warning"
+        - "Use Copilot to generate unit tests for a function"
+        - "Use Copilot to generate documentation (JSDoc, docstring)"
+        - "Use Copilot to review the current file or diff"
+        - "Use Copilot to suggest a commit message"
+        - "Use Copilot to resolve a merge conflict"
+
+Language_Support:
+  description: "Language-specific features, IntelliSense, and runtime integration"
+  subcategories:
+    Language_Mode_and_Association:
+      description: "Configuring which language mode applies to files"
+      operations:
+        - "Change the language mode for the current file via Status Bar"
+        - "Set a file extension to always use a specific language mode"
+        - "Set the default language for untitled new files"
+        - "Install a language extension for an unsupported language"
+
+    Built_in_Language_Features:
+      description: "Language-specific editing features for supported languages"
+      operations:
+        - "Use JavaScript/TypeScript IntelliSense with automatic type acquisition"
+        - "Use jsconfig.json or tsconfig.json to configure project-wide TS/JS"
+        - "Run TypeScript compiler errors in the Problems panel"
+        - "Format Python code with Black or autopep8"
+        - "Run Python files in the integrated terminal"
+        - "Select the active Python interpreter via Status Bar"
+        - "Manage Python virtual environments"
+        - "Lint Python code with Pylint or Flake8"
+        - "Format HTML/CSS with built-in formatters"
+        - "Validate JSON against a schema"
+        - "Use Emmet abbreviation expansion in HTML and CSS files"
+        - "Preview Markdown rendered output with Ctrl+Shift+V"
+        - "Open side-by-side Markdown preview with Ctrl+K V"
+
+    Extensions_for_Languages:
+      description: "Language-specific extension workflows"
+      operations:
+        - "Install a language pack extension for localization"
+        - "Install a linter extension (ESLint, Pylint, RuboCop, etc.)"
+        - "Install a formatter extension (Prettier, Black, etc.)"
+        - "Install a debugger extension for a language"
+        - "Configure an extension's language-specific settings"
+
+Appearance_and_UI:
+  description: "Customizing the visual appearance and layout of the VSCode interface"
+  subcategories:
+    Themes:
+      description: "Changing color and icon themes"
+      operations:
+        - "Open theme picker with Ctrl+K Ctrl+T"
+        - "Select a different color theme"
+        - "Browse and install color themes from the Marketplace"
+        - "Select a file icon theme"
+        - "Browse and install icon themes from the Marketplace"
+        - "Select a product icon theme"
+        - "Customize specific token colors in settings.json"
+
+    Layout_Customization:
+      description: "Moving and toggling UI panels and sidebars"
+      operations:
+        - "Toggle the Primary Sidebar visibility with Ctrl+B"
+        - "Move the Primary Sidebar to the right"
+        - "Toggle the Secondary Sidebar"
+        - "Toggle the Panel (terminal/output area) with Ctrl+J"
+        - "Move the Panel to the left, right, or top"
+        - "Maximize the Panel area"
+        - "Toggle the Activity Bar visibility"
+        - "Toggle the Status Bar visibility"
+        - "Drag and reorder Activity Bar icons"
+        - "Add or remove views from the sidebar via right-click"
+
+    Zoom_and_Font:
+      description: "Adjusting zoom level and font settings"
+      operations:
+        - "Increase UI zoom level with Ctrl+="
+        - "Decrease UI zoom level with Ctrl+-"
+        - "Reset UI zoom level with Ctrl+0"
+        - "Change the editor font family in settings"
+        - "Change the editor font size in settings"
+        - "Change the editor font weight in settings"
+        - "Change the terminal font in settings"
+        - "Toggle font ligatures"
+
+    Accessibility_Display:
+      description: "Adjusting display for accessibility needs"
+      operations:
+        - "Switch to a High Contrast color theme"
+        - "Switch to a color-blind-friendly theme"
+        - "Enable screen reader mode"
+        - "Configure accessibility signal sounds for errors and warnings"
+        - "Set minimum contrast ratio for terminal colors"
+        - "Dim unfocused editors and terminals"
+
+Command_Palette_and_Quick_Access:
+  description: "Accessing all VSCode commands and navigation features quickly"
+  subcategories:
+    Command_Palette:
+      description: "Running any command from the Command Palette"
+      operations:
+        - "Open Command Palette with Ctrl+Shift+P"
+        - "Type to filter and run any VSCode command"
+        - "Run a recently used command"
+        - "Run a command with arguments from the Command Palette"
+        - "Open the Command Palette in a specific mode (e.g., > for commands, @ for symbols)"
+
+    Quick_Open:
+      description: "Fast file and symbol navigation via Quick Open"
+      operations:
+        - "Open Quick Open with Ctrl+P"
+        - "Type a filename to open it quickly"
+        - "Navigate recently opened files in Quick Open"
+        - "Type @ in Quick Open to go to a symbol in the current file"
+        - "Type # in Quick Open to search symbols across the workspace"
+        - "Type : in Quick Open to go to a specific line"
+        - "Type ? in Quick Open to see all available Quick Open modes"
+
+    Notifications:
+      description: "Managing VSCode notifications"
+      operations:
+        - "View a notification popup"
+        - "Dismiss a notification"
+        - "Open the Notifications Center to review all notifications"
+        - "Enable Do Not Disturb mode to suppress notifications"
+        - "Act on a notification action button"
+
+Port_Forwarding:
+  description: "Forwarding ports from remote or local dev environments to localhost"
+  subcategories:
+    Port_Management:
+      description: "Creating and managing forwarded ports"
+      operations:
+        - "Open the Ports panel in the bottom Panel area"
+        - "Add a port to forward via the Forward a Port button"
+        - "View the local address for a forwarded port"
+        - "Open the forwarded port in the browser"
+        - "Set a port's visibility to private or public (in Codespaces)"
+        - "Label a forwarded port with a friendly name"
+        - "Stop forwarding a port"
+        - "Configure a port to automatically forward based on running processes"
+
+Accessibility:
+  description: "Features supporting users with visual, motor, or auditory needs"
+  subcategories:
+    Keyboard_and_Navigation_Accessibility:
+      description: "Keyboard-based navigation and screen reader support"
+      operations:
+        - "Navigate between workbench parts with keyboard using Focus Next Part"
+        - "Toggle Tab trapping mode with Ctrl+Shift+M"
+        - "Use Anchor Selection commands for keyboard-based text selection"
+        - "Open the Accessible Diff Viewer for keyboard-navigable diffs"
+        - "Use Go to Next/Previous Error announcements with screen readers"
+        - "Open Accessible View with Alt+F1 for character-level inspection"
+        - "Navigate Status Bar items with arrow keys"
+        - "Navigate Open Editors and Explorer entirely with keyboard"
+
+    Accessibility_Settings:
+      description: "Configuring accessibility-related settings"
+      operations:
+        - "Set editor accessibility mode to optimized for screen readers"
+        - "Configure accessibility signal sounds (enable/disable individual signals)"
+        - "Configure accessibility announcements for screen readers"
+        - "Resize table columns with keyboard in data grids"
+        - "Enable cursor blinking and cursor smoothing settings"
+
+Enterprise_and_Administration:
+  description: "Settings and controls for enterprise deployments of VSCode"
+  subcategories:
+    Enterprise_Policies:
+      description: "Centrally managing VSCode for organizations"
+      operations:
+        - "Configure enterprise policies via system registry (Windows) or plist (macOS)"
+        - "Restrict or allow specific extensions via policy"
+        - "Configure AI and Copilot settings via enterprise policy"
+        - "Configure telemetry levels via policy"
+        - "Manage update behavior via policy"
+        - "Host a private extension marketplace for the organization"
+
+    Telemetry_and_Updates:
+      description: "Managing telemetry reporting and software updates"
+      operations:
+        - "Set telemetry level (off, error, crash, all) in settings"
+        - "View the telemetry data being sent"
+        - "Configure automatic update channel (stable, insiders, none)"
+        - "Manually check for updates via Help > Check for Updates"
+        - "Enable or disable automatic update downloads"
